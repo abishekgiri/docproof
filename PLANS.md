@@ -1,0 +1,37 @@
+# Execution plan
+
+## Phase 0 acceptance
+
+1. Inspect empty workspace, OS, tools and all blueprint pages. Record source digest, uncertainties, standards, choices and gates.
+2. Initialize local Git only. Ignore private inputs before creating a virtual environment. Use src layout, metadata entry point and locked development tools.
+3. From the repository root run every command in README. Require frozen installation, consistent dependencies, working help and matching installed version, exit 2 for unsupported requests, passing tests, zero lint, formatting and strict typing failures.
+4. Repeat installation from a clean source copy. Inspect Git status for private artifacts and verify unchanged PDF digest. Record results and stop for review.
+
+## First 30 days
+
+Budget 16 hours per full week plus up to four optional hours for repeat measurements or study. Include four hours of study, eight building, three testing and one documenting in each base week. Plan zero spend. Keep total prototype spend below $500, requiring prior approval for any costs. Only Phase 0 and Phase 1A have been authorized.
+
+|Days|Hours|Work and exit evidence|
+|---|---:|---|
+|1–2|5|Setup, smoke tests, scope and claims review|
+|3|3|Study five examples of grouping and script reading. Review Phase 0|
+|4–5|4|After Phase 1 approval author five known equations, expand to 20 cases, save rights and references|
+|6–7|4|Bounded ingestion and hash, invalid and boundary tests|
+|8–9|5|Page boxes, rotation and text block records, compare to page render|
+|10–11|5|Crop transforms, draw overlays, inspect rotated and two-column examples|
+|12–14|6|Expand to ten documents, check corrupt, encrypted, mixed and oversized cases. Review Phase 1|
+|15–16|4|After Phase 2 approval isolate baseline environment, pin model and inspect ten structured items|
+|17–19|7|Label inline and display regions toward 100, independently inspect references|
+|20–21|5|Cache raw results, count misses, record time and memory, rerun|
+|22–24|6|Finish annotation audit, test metrics on hand-counted cases|
+|25–26|5|Compare aligned source, categorize five common errors, investigate omissions|
+|27–28|5|Repeat baseline, freeze development protocol, document competitor gaps and costs|
+|29–30|4|Two-page decision memo with counts, uncertainty, budget and go/narrow/stop recommendation|
+
+If approvals or labels lag, pause dependent work and report the shortfall. Do not tune against test data. See [protocol](docs/research/assessment.md) and [contracts](docs/architecture/prototype.md).
+
+## Phase 1A acceptance and Phase 1B proposal
+
+Phase 1A requires Phase 0 reproduction, actual local fixture ingestion, deterministic JSON, matching source and image hashes, selected rendering, explicit failures and no overwrites. Rebuild and run README checks in both the working tree and a fresh environment. Inspect both overlays. Run the CLI example, compare stdout with file JSON using cmp, verify PNG size and compare SHA-256 before and after.
+
+Stop for review. Proposed 1B requires separate approval. First create a labeled two-column text page, then extract glyphs and group blocks with source page references. Require ten permitted documents including rotated, cropped, blank, scanned and mixed examples. Require every block to have a valid page and bounded box, record unmappable glyphs and unknown classification, review overlays for each document and count ordering errors against manual labels. Preserve 1A tests and document uncertainty. No formula recognition.

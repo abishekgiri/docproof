@@ -1,0 +1,37 @@
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[project]
+name = "docproof"
+version = "0.1.0"
+description = "Local research foundation for mathematical transcription review"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pillow>=12,<14",
+    "pypdfium2==5.15.2",
+]
+
+[project.scripts]
+docproof = "docproof.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<10",
+    "ruff>=0.11,<1",
+    "mypy>=1.15,<2",
+    "reportlab>=4,<5",
+    "types-reportlab>=5.1.0.20261217",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+strict = true
+mypy_path = "stubs"
