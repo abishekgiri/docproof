@@ -1,5 +1,6 @@
 """Render one displayed page. Use PDFium's actual device mapping."""
 
+from collections.abc import Callable
 from contextlib import closing
 from hashlib import sha256
 from io import BytesIO
@@ -7,6 +8,7 @@ from itertools import product
 from math import ceil
 
 import pypdfium2 as pdf
+from PIL.Image import Image
 
 from .evidence import (
     Box,
@@ -43,6 +45,8 @@ def render(
     info: Document,
     number: int,
     config: RenderConfig = DEFAULT_CONFIG,
+    *,
+    annotate: Callable[[Image, pdf.PdfPosConv], None] | None = None,
 ) -> tuple[Rendered, bytes]:
     if not 1 <= number <= info.page_count:
         raise ProcessingError("page", f"Choose page 1 through {info.page_count}.")
@@ -64,6 +68,8 @@ def render(
             mapping.to_page(0, 0), mapping.to_page(w, 0), mapping.to_page(0, h)
         )
         with bitmap.to_pil() as image, BytesIO() as buffer:
+            if annotate:
+                annotate(image, mapping)
             image.save(buffer, format="PNG", dpi=(config.dpi, config.dpi))
             data = buffer.getvalue()
     return Rendered(

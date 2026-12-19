@@ -9,7 +9,7 @@
 
 ## First 30 days
 
-Budget 16 hours per full week plus up to four optional hours for repeat measurements or study. Include four hours of study, eight building, three testing and one documenting in each base week. Plan zero spend. Keep total prototype spend below $500, requiring prior approval for any costs. Only Phase 0 and Phase 1A have been authorized.
+Budget 16 hours per full week plus up to four optional hours for repeat measurements or study. Include four hours of study, eight building, three testing and one documenting in each base week. Plan zero spend. Keep total prototype spend below $500, requiring prior approval for any costs. Work through Phase 2A has been authorized.
 
 |Days|Hours|Work and exit evidence|
 |---|---:|---|
@@ -30,8 +30,18 @@ Budget 16 hours per full week plus up to four optional hours for repeat measurem
 
 If approvals or labels lag, pause dependent work and report the shortfall. Do not tune against test data. See [protocol](docs/research/assessment.md) and [contracts](docs/architecture/prototype.md).
 
-## Phase 1A acceptance and Phase 1B proposal
+## Phase 1A and Phase 1B acceptance
 
 Phase 1A requires Phase 0 reproduction, actual local fixture ingestion, deterministic JSON, matching source and image hashes, selected rendering, explicit failures and no overwrites. Rebuild and run README checks in both the working tree and a fresh environment. Inspect both overlays. Run the CLI example, compare stdout with file JSON using cmp, verify PNG size and compare SHA-256 before and after.
 
-Stop for review. Proposed 1B requires separate approval. First create a labeled two-column text page, then extract glyphs and group blocks with source page references. Require ten permitted documents including rotated, cropped, blank, scanned and mixed examples. Require every block to have a valid page and bounded box, record unmappable glyphs and unknown classification, review overlays for each document and count ordering errors against manual labels. Preserve 1A tests and document uncertainty. No formula recognition.
+Phase 1B was approved following Phase 1A review. First create a labeled two-column text page, then extract glyphs and group blocks with source page references. Require ten permitted documents including rotated, cropped, blank, scanned and mixed examples. Require every block to have a valid page and bounded box, record unmappable glyphs and unknown classification, review overlays for each document and count ordering errors against manual labels. Preserve 1A tests and document uncertainty. No formula recognition.
+
+### Phase 1B verification
+
+Rebuild and run the README suite. Run the text example in a new folder. Inspect review.png, compare against scripts/text_cases.py, verify source hashes and byte-repeat JSON and PNG, then rerun the suite in a fresh environment. Preserve failures, denominators and machine-readable observations. Stop for review.
+
+### Phase 2A approved scope
+
+Start with a human-labeled inventory of inline and displayed candidate regions, including difficult pages and text-only negatives. Record source rights, hashes, page IDs, normalized boxes, presentation type and ambiguous labels. Freeze one-to-one matching at IoU ≥0.5 before tuning. Require a replayable local candidate baseline, region overlays, omission/duplicate counts and precision and recall by layout with explicit denominators. Include every in-scope reference even if no text was extracted. Preserve both evidence schemas and all regression tests. Review the evidence before recognition work. No performance threshold is implied.
+
+Phase 2A exit check uses the README validation commands, git diff --check, the freeze checksum and experiment replay in docs/research/phase2a.md. Review both IoU thresholds, critical components, neighboring content, unsupported cases and negative pages. Stop for review. The synthetic numeric gate passed. Proposed next step is a separate localization validation study on new manually annotated permitted documents. Predeclare a contamination tolerance and minimum acceptable strict overlap, include crowded inline and multiline examples, measure independent agreement, and confirm the 0.50 targets before authorizing recognition.

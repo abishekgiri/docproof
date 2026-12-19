@@ -1,0 +1,7251 @@
+{
+  "dev": {
+    "baseline": {
+      "mean_ms": 201.8443,
+      "metrics": {
+        "50": {
+          "candidates_per_page": 5.9,
+          "complete_matched": 1.0,
+          "complete_overall": 0.5,
+          "counts": {
+            "classified": 37,
+            "complete": 40,
+            "correct_DISPLAY": 37,
+            "critical": 40,
+            "critical_matched": 0,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 40,
+            "fp": 19,
+            "free_fp": 4,
+            "free_pages": 2,
+            "hits_DISPLAY": 37,
+            "hits_INLINE": 3,
+            "hits_complex": 0,
+            "hits_image": 0,
+            "hits_simple": 40,
+            "hits_supported": 40,
+            "hits_text": 40,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 59,
+            "pred_DISPLAY": 59,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 0,
+            "tp": 40
+          },
+          "critical_lost": 40,
+          "critical_lost_matched": 0,
+          "f1": 0.5755395683453237,
+          "fp_per_page": 1.9,
+          "group_recall": {
+            "DISPLAY": 0.6166666666666667,
+            "INLINE": 0.15,
+            "broken": null,
+            "complex": 0.0,
+            "image": 0.0,
+            "simple": 0.5797101449275363,
+            "supported": 0.5263157894736842,
+            "text": 0.5263157894736842,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.37906497865486943,
+            "iou": 0.7701299688681634
+          },
+          "precision": 0.6779661016949152,
+          "recall": 0.5,
+          "type_accuracy": 0.925,
+          "typed_precision": {
+            "DISPLAY": 0.6271186440677966,
+            "INLINE": null,
+            "UNCERTAIN": null
+          }
+        },
+        "75": {
+          "candidates_per_page": 5.9,
+          "complete_matched": 1.0,
+          "complete_overall": 0.1625,
+          "counts": {
+            "classified": 13,
+            "complete": 13,
+            "correct_DISPLAY": 13,
+            "critical": 40,
+            "critical_matched": 0,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 67,
+            "fp": 46,
+            "free_fp": 4,
+            "free_pages": 2,
+            "hits_DISPLAY": 13,
+            "hits_INLINE": 0,
+            "hits_complex": 0,
+            "hits_image": 0,
+            "hits_simple": 13,
+            "hits_supported": 13,
+            "hits_text": 13,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 59,
+            "pred_DISPLAY": 59,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 0,
+            "tp": 13
+          },
+          "critical_lost": 40,
+          "critical_lost_matched": 0,
+          "f1": 0.18705035971223022,
+          "fp_per_page": 4.6,
+          "group_recall": {
+            "DISPLAY": 0.21666666666666667,
+            "INLINE": 0.0,
+            "broken": null,
+            "complex": 0.0,
+            "image": 0.0,
+            "simple": 0.18840579710144928,
+            "supported": 0.17105263157894737,
+            "text": 0.17105263157894737,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.4267425091050188,
+            "iou": 0.8977334143369513
+          },
+          "precision": 0.22033898305084745,
+          "recall": 0.1625,
+          "type_accuracy": 1.0,
+          "typed_precision": {
+            "DISPLAY": 0.22033898305084745,
+            "INLINE": null,
+            "UNCERTAIN": null
+          }
+        }
+      },
+      "pages": {
+        "algebra": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8628762260298766,
+              "iou": 8.433783108145274
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "pairs": {
+              "1": 1,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "8": 8
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.4191148394603075,
+              "iou": 5.535619093181273
+            }
+          },
+          "ms": 352.23
+        },
+        "columns": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 5,
+              "2": 1,
+              "3": 6,
+              "4": 2,
+              "5": 7,
+              "6": 3,
+              "7": 8,
+              "8": 4,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8592096417411965,
+              "iou": 7.546289230300728
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 8,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              9
+            ],
+            "pairs": {
+              "3": 6,
+              "7": 8
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.9195874699341979,
+              "iou": 1.7985230008296627
+            }
+          },
+          "ms": 185.395
+        },
+        "ledger": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 3,
+              "free_fp": 3,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 3,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 3,
+              "free_fp": 3,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 3,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 183.707
+        },
+        "media": {
+          "50": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_image": 0,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pairs": {
+              "0": 4,
+              "1": 5,
+              "2": 6,
+              "3": 7,
+              "4": 8,
+              "5": 9
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.3263668492440104,
+              "iou": 4.351944039420187
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 6,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_image": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 187.276
+        },
+        "notices": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 1,
+              "free_fp": 1,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 1,
+              "pred_DISPLAY": 1,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 1,
+              "free_fp": 1,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 1,
+              "pred_DISPLAY": 1,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 187.46
+        },
+        "pairs": {
+          "50": {
+            "counts": {
+              "complete": 3,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 7,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 3,
+              "hits_simple": 3,
+              "hits_supported": 3,
+              "hits_text": 3,
+              "pages": 1,
+              "pred": 7,
+              "pred_DISPLAY": 7,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 3
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              2,
+              4,
+              6
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "1": 1,
+              "3": 3,
+              "5": 5
+            },
+            "sums": {
+              "coverage": 3.0,
+              "excess": 1.235488159884705,
+              "iou": 2.1543572687033032
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 7,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 7,
+              "pred_DISPLAY": 7,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 187.337
+        },
+        "sentences": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 4,
+              "pred_DISPLAY": 4,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 4,
+              "pred_DISPLAY": 4,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 178.606
+        },
+        "stacks": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "critical": 22,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 3,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_complex": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 3,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 22,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 3,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_complex": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 3,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 188.085
+        },
+        "structures": {
+          "50": {
+            "counts": {
+              "classified": 4,
+              "complete": 4,
+              "correct_DISPLAY": 4,
+              "critical": 18,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 6,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 4,
+              "hits_complex": 0,
+              "hits_simple": 4,
+              "hits_supported": 4,
+              "hits_text": 4,
+              "pages": 1,
+              "pred": 8,
+              "pred_DISPLAY": 8,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 4
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "pairs": {
+              "4": 6,
+              "5": 7,
+              "6": 8,
+              "7": 9
+            },
+            "sums": {
+              "coverage": 4.0,
+              "excess": 1.8131982551992685,
+              "iou": 3.559545574489812
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 4,
+              "complete": 4,
+              "correct_DISPLAY": 4,
+              "critical": 18,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 6,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 4,
+              "hits_complex": 0,
+              "hits_simple": 4,
+              "hits_supported": 4,
+              "hits_text": 4,
+              "pages": 1,
+              "pred": 8,
+              "pred_DISPLAY": 8,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 4
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "pairs": {
+              "4": 6,
+              "5": 7,
+              "6": 8,
+              "7": 9
+            },
+            "sums": {
+              "coverage": 4.0,
+              "excess": 1.8131982551992685,
+              "iou": 3.559545574489812
+            }
+          },
+          "ms": 180.607
+        },
+        "turn": {
+          "50": {
+            "counts": {
+              "classified": 7,
+              "complete": 7,
+              "correct_DISPLAY": 7,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 3,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 7,
+              "hits_simple": 7,
+              "hits_supported": 7,
+              "hits_text": 7,
+              "pages": 1,
+              "pred": 7,
+              "pred_DISPLAY": 7,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 7
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              2,
+              5,
+              8
+            ],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 3,
+              "3": 4,
+              "4": 6,
+              "5": 7,
+              "6": 9
+            },
+            "sums": {
+              "coverage": 7.0,
+              "excess": 2.0654600140957204,
+              "iou": 4.759279533667233
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 1,
+              "complete": 1,
+              "correct_DISPLAY": 1,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 9,
+              "fp": 6,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 1,
+              "hits_simple": 1,
+              "hits_supported": 1,
+              "hits_text": 1,
+              "pages": 1,
+              "pred": 7,
+              "pred_DISPLAY": 7,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 1
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "2": 3
+            },
+            "sums": {
+              "coverage": 1.0,
+              "excess": 0.3957520537714705,
+              "iou": 0.7768467178796192
+            }
+          },
+          "ms": 187.74
+        }
+      },
+      "posthoc_nonmember_intersections_50": []
+    },
+    "combined": {
+      "mean_ms": 184.1209,
+      "metrics": {
+        "50": {
+          "candidates_per_page": 7.6,
+          "complete_matched": 1.0,
+          "complete_overall": 0.95,
+          "counts": {
+            "classified": 75,
+            "complete": 76,
+            "correct_DISPLAY": 56,
+            "correct_INLINE": 19,
+            "critical": 40,
+            "critical_matched": 40,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 4,
+            "fp": 0,
+            "free_fp": 0,
+            "free_pages": 2,
+            "hits_DISPLAY": 56,
+            "hits_INLINE": 20,
+            "hits_complex": 11,
+            "hits_image": 0,
+            "hits_simple": 65,
+            "hits_supported": 76,
+            "hits_text": 76,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 76,
+            "pred_DISPLAY": 56,
+            "pred_INLINE": 19,
+            "pred_UNCERTAIN": 1,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 40,
+            "tp": 76
+          },
+          "critical_lost": 0,
+          "critical_lost_matched": 0,
+          "f1": 0.9743589743589743,
+          "fp_per_page": 0.0,
+          "group_recall": {
+            "DISPLAY": 0.9333333333333333,
+            "INLINE": 1.0,
+            "broken": null,
+            "complex": 1.0,
+            "image": 0.0,
+            "simple": 0.9420289855072463,
+            "supported": 1.0,
+            "text": 1.0,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.40414384488227345,
+            "iou": 0.783570648334071
+          },
+          "precision": 1.0,
+          "recall": 0.95,
+          "type_accuracy": 0.9868421052631579,
+          "typed_precision": {
+            "DISPLAY": 1.0,
+            "INLINE": 1.0,
+            "UNCERTAIN": 0.0
+          }
+        },
+        "75": {
+          "candidates_per_page": 7.6,
+          "complete_matched": 1.0,
+          "complete_overall": 0.4375,
+          "counts": {
+            "classified": 35,
+            "complete": 35,
+            "correct_DISPLAY": 27,
+            "correct_INLINE": 8,
+            "critical": 40,
+            "critical_matched": 37,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 45,
+            "fp": 41,
+            "free_fp": 0,
+            "free_pages": 2,
+            "hits_DISPLAY": 27,
+            "hits_INLINE": 8,
+            "hits_complex": 11,
+            "hits_image": 0,
+            "hits_simple": 24,
+            "hits_supported": 35,
+            "hits_text": 35,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 76,
+            "pred_DISPLAY": 56,
+            "pred_INLINE": 19,
+            "pred_UNCERTAIN": 1,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 37,
+            "tp": 35
+          },
+          "critical_lost": 3,
+          "critical_lost_matched": 0,
+          "f1": 0.44871794871794873,
+          "fp_per_page": 4.1,
+          "group_recall": {
+            "DISPLAY": 0.45,
+            "INLINE": 0.4,
+            "broken": null,
+            "complex": 1.0,
+            "image": 0.0,
+            "simple": 0.34782608695652173,
+            "supported": 0.4605263157894737,
+            "text": 0.4605263157894737,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.4118448953370672,
+            "iou": 0.8726302965726028
+          },
+          "precision": 0.4605263157894737,
+          "recall": 0.4375,
+          "type_accuracy": 1.0,
+          "typed_precision": {
+            "DISPLAY": 0.48214285714285715,
+            "INLINE": 0.42105263157894735,
+            "UNCERTAIN": 0.0
+          }
+        }
+      },
+      "pages": {
+        "algebra": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8628762260298766,
+              "iou": 8.433783108145274
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "pairs": {
+              "1": 1,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "8": 8
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.4191148394603075,
+              "iou": 5.535619093181273
+            }
+          },
+          "ms": 180.343
+        },
+        "columns": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 5,
+              "1": 0,
+              "2": 1,
+              "3": 6,
+              "4": 2,
+              "5": 7,
+              "6": 3,
+              "7": 8,
+              "8": 4,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8592096417411965,
+              "iou": 7.546289230300728
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 8,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              9
+            ],
+            "pairs": {
+              "3": 6,
+              "7": 8
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.9195874699341979,
+              "iou": 1.7985230008296627
+            }
+          },
+          "ms": 182.984
+        },
+        "ledger": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 187.79
+        },
+        "media": {
+          "50": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_image": 0,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pairs": {
+              "0": 4,
+              "1": 5,
+              "2": 6,
+              "3": 7,
+              "4": 8,
+              "5": 9
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.3263668492440104,
+              "iou": 4.351944039420187
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 6,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_image": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 183.319
+        },
+        "notices": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 186.335
+        },
+        "pairs": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_INLINE": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 10,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 1,
+              "1": 0,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 4.309572441994324,
+              "iou": 7.6553718912184445
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 3,
+              "complete": 3,
+              "correct_INLINE": 3,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 7,
+              "fp": 7,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 3,
+              "hits_simple": 3,
+              "hits_supported": 3,
+              "hits_text": 3,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 10,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 3
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "pairs": {
+              "6": 6,
+              "7": 7,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 3.0,
+              "excess": 1.4196612770441774,
+              "iou": 2.6619937231373627
+            }
+          },
+          "ms": 183.933
+        },
+        "sentences": {
+          "50": {
+            "counts": {
+              "classified": 9,
+              "complete": 10,
+              "correct_INLINE": 9,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 9,
+              "pred_UNCERTAIN": 1,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 5.8147251899999555,
+              "iou": 7.622926042984335
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 5,
+              "complete": 5,
+              "correct_INLINE": 5,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 5,
+              "fp": 5,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 5,
+              "hits_simple": 5,
+              "hits_supported": 5,
+              "hits_text": 5,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 9,
+              "pred_UNCERTAIN": 1,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 5
+            },
+            "duplicates": [],
+            "false_positives": [
+              3,
+              4,
+              5,
+              7,
+              8
+            ],
+            "incomplete": [],
+            "misses": [
+              3,
+              4,
+              5,
+              7,
+              8
+            ],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "6": 6,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 5.0,
+              "excess": 3.069549512003537,
+              "iou": 4.2506380781709545
+            }
+          },
+          "ms": 184.518
+        },
+        "stacks": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 22,
+              "critical_matched": 22,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_complex": 5,
+              "hits_simple": 5,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 22,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 4.172930987588527,
+              "iou": 8.108859817592165
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 7,
+              "complete": 7,
+              "correct_DISPLAY": 7,
+              "critical": 22,
+              "critical_matched": 19,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 3,
+              "fp": 3,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 7,
+              "hits_complex": 5,
+              "hits_simple": 2,
+              "hits_supported": 7,
+              "hits_text": 7,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 19,
+              "tp": 7
+            },
+            "duplicates": [],
+            "false_positives": [
+              5,
+              6,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              5,
+              6,
+              9
+            ],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "7": 7,
+              "8": 8
+            },
+            "sums": {
+              "coverage": 7.0,
+              "excess": 2.6870870555503856,
+              "iou": 5.882198864603558
+            }
+          },
+          "ms": 182.15
+        },
+        "structures": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 18,
+              "critical_matched": 18,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_complex": 6,
+              "hits_simple": 4,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 18,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.094007326800421,
+              "iou": 8.751943395522348
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 18,
+              "critical_matched": 18,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_complex": 6,
+              "hits_simple": 4,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 18,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.094007326800421,
+              "iou": 8.751943395522348
+            }
+          },
+          "ms": 184.549
+        },
+        "turn": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.275243547654472,
+              "iou": 7.080251748205913
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 8,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "2": 2,
+              "3": 3
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.8055638560043247,
+              "iou": 1.6611442245959398
+            }
+          },
+          "ms": 185.288
+        }
+      },
+      "posthoc_nonmember_intersections_50": [
+        [
+          "sentences",
+          "p1-c1",
+          [
+            27,
+            31
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c2",
+          [
+            53,
+            57
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c3",
+          [
+            87
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c4",
+          [
+            109
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c5",
+          [
+            137,
+            145
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c7",
+          [
+            197
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c8",
+          [
+            228
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c9",
+          [
+            259
+          ]
+        ]
+      ]
+    },
+    "spatial": {
+      "mean_ms": 184.017,
+      "metrics": {
+        "50": {
+          "candidates_per_page": 7.7,
+          "complete_matched": 1.0,
+          "complete_overall": 0.925,
+          "counts": {
+            "classified": 73,
+            "complete": 74,
+            "correct_DISPLAY": 56,
+            "correct_INLINE": 17,
+            "critical": 40,
+            "critical_matched": 40,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 6,
+            "fp": 3,
+            "free_fp": 3,
+            "free_pages": 2,
+            "hits_DISPLAY": 56,
+            "hits_INLINE": 18,
+            "hits_complex": 11,
+            "hits_image": 0,
+            "hits_simple": 63,
+            "hits_supported": 74,
+            "hits_text": 74,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 77,
+            "pred_DISPLAY": 58,
+            "pred_INLINE": 18,
+            "pred_UNCERTAIN": 1,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 40,
+            "tp": 74
+          },
+          "critical_lost": 0,
+          "critical_lost_matched": 0,
+          "f1": 0.9426751592356688,
+          "fp_per_page": 0.3,
+          "group_recall": {
+            "DISPLAY": 0.9333333333333333,
+            "INLINE": 0.9,
+            "broken": null,
+            "complex": 1.0,
+            "image": 0.0,
+            "simple": 0.9130434782608695,
+            "supported": 0.9736842105263158,
+            "text": 0.9736842105263158,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.3945370451925023,
+            "iou": 0.7835898556266031
+          },
+          "precision": 0.961038961038961,
+          "recall": 0.925,
+          "type_accuracy": 0.9864864864864865,
+          "typed_precision": {
+            "DISPLAY": 0.9655172413793104,
+            "INLINE": 0.9444444444444444,
+            "UNCERTAIN": 0.0
+          }
+        },
+        "75": {
+          "candidates_per_page": 7.7,
+          "complete_matched": 1.0,
+          "complete_overall": 0.4125,
+          "counts": {
+            "classified": 33,
+            "complete": 33,
+            "correct_DISPLAY": 27,
+            "correct_INLINE": 6,
+            "critical": 40,
+            "critical_matched": 37,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 47,
+            "fp": 44,
+            "free_fp": 3,
+            "free_pages": 2,
+            "hits_DISPLAY": 27,
+            "hits_INLINE": 6,
+            "hits_complex": 11,
+            "hits_image": 0,
+            "hits_simple": 22,
+            "hits_supported": 33,
+            "hits_text": 33,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 77,
+            "pred_DISPLAY": 58,
+            "pred_INLINE": 18,
+            "pred_UNCERTAIN": 1,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 37,
+            "tp": 33
+          },
+          "critical_lost": 3,
+          "critical_lost_matched": 0,
+          "f1": 0.42038216560509556,
+          "fp_per_page": 4.4,
+          "group_recall": {
+            "DISPLAY": 0.45,
+            "INLINE": 0.3,
+            "broken": null,
+            "complex": 1.0,
+            "image": 0.0,
+            "simple": 0.3188405797101449,
+            "supported": 0.4342105263157895,
+            "text": 0.4342105263157895,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.39076910515120417,
+            "iou": 0.8780709219097071
+          },
+          "precision": 0.42857142857142855,
+          "recall": 0.4125,
+          "type_accuracy": 1.0,
+          "typed_precision": {
+            "DISPLAY": 0.46551724137931033,
+            "INLINE": 0.3333333333333333,
+            "UNCERTAIN": 0.0
+          }
+        }
+      },
+      "pages": {
+        "algebra": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8628762260298766,
+              "iou": 8.433783108145274
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "pairs": {
+              "1": 1,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "8": 8
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.4191148394603075,
+              "iou": 5.535619093181273
+            }
+          },
+          "ms": 184.383
+        },
+        "columns": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 5,
+              "1": 0,
+              "2": 1,
+              "3": 6,
+              "4": 2,
+              "5": 7,
+              "6": 3,
+              "7": 8,
+              "8": 4,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8592096417411965,
+              "iou": 7.546289230300728
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 8,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              9
+            ],
+            "pairs": {
+              "3": 6,
+              "7": 8
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.9195874699341979,
+              "iou": 1.7985230008296627
+            }
+          },
+          "ms": 181.947
+        },
+        "ledger": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 3,
+              "free_fp": 3,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 2,
+              "pred_INLINE": 1,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 3,
+              "free_fp": 3,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 2,
+              "pred_INLINE": 1,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 187.565
+        },
+        "media": {
+          "50": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_image": 0,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pairs": {
+              "0": 4,
+              "1": 5,
+              "2": 6,
+              "3": 7,
+              "4": 8,
+              "5": 9
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.3263668492440104,
+              "iou": 4.351944039420187
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 6,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_image": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 184.086
+        },
+        "notices": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 187.726
+        },
+        "pairs": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_INLINE": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 10,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 1,
+              "1": 0,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 4.309572441994324,
+              "iou": 7.6553718912184445
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 3,
+              "complete": 3,
+              "correct_INLINE": 3,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 7,
+              "fp": 7,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 3,
+              "hits_simple": 3,
+              "hits_supported": 3,
+              "hits_text": 3,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 10,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 3
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "pairs": {
+              "6": 6,
+              "7": 7,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 3.0,
+              "excess": 1.4196612770441774,
+              "iou": 2.6619937231373627
+            }
+          },
+          "ms": 184.558
+        },
+        "sentences": {
+          "50": {
+            "counts": {
+              "classified": 7,
+              "complete": 8,
+              "correct_INLINE": 7,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 2,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 8,
+              "hits_simple": 8,
+              "hits_supported": 8,
+              "hits_text": 8,
+              "pages": 1,
+              "pred": 8,
+              "pred_INLINE": 7,
+              "pred_UNCERTAIN": 1,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 8
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              0,
+              1
+            ],
+            "pairs": {
+              "0": 2,
+              "1": 3,
+              "2": 4,
+              "3": 5,
+              "4": 6,
+              "5": 7,
+              "6": 8,
+              "7": 9
+            },
+            "sums": {
+              "coverage": 8.0,
+              "excess": 4.295534323192342,
+              "iou": 6.057206085963573
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 3,
+              "complete": 3,
+              "correct_INLINE": 3,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 7,
+              "fp": 5,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 3,
+              "hits_simple": 3,
+              "hits_supported": 3,
+              "hits_text": 3,
+              "pages": 1,
+              "pred": 8,
+              "pred_INLINE": 7,
+              "pred_UNCERTAIN": 1,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 3
+            },
+            "duplicates": [],
+            "false_positives": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              7,
+              8
+            ],
+            "pairs": {
+              "0": 2,
+              "4": 6,
+              "7": 9
+            },
+            "sums": {
+              "coverage": 3.0,
+              "excess": 1.5503586451959226,
+              "iou": 2.6849181211501922
+            }
+          },
+          "ms": 185.12
+        },
+        "stacks": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 22,
+              "critical_matched": 22,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_complex": 5,
+              "hits_simple": 5,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 22,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 4.172930987588527,
+              "iou": 8.108859817592165
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 7,
+              "complete": 7,
+              "correct_DISPLAY": 7,
+              "critical": 22,
+              "critical_matched": 19,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 3,
+              "fp": 3,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 7,
+              "hits_complex": 5,
+              "hits_simple": 2,
+              "hits_supported": 7,
+              "hits_text": 7,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 19,
+              "tp": 7
+            },
+            "duplicates": [],
+            "false_positives": [
+              5,
+              6,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              5,
+              6,
+              9
+            ],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "7": 7,
+              "8": 8
+            },
+            "sums": {
+              "coverage": 7.0,
+              "excess": 2.6870870555503856,
+              "iou": 5.882198864603558
+            }
+          },
+          "ms": 183.429
+        },
+        "structures": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 18,
+              "critical_matched": 18,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_complex": 6,
+              "hits_simple": 4,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 18,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.094007326800421,
+              "iou": 8.751943395522348
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 18,
+              "critical_matched": 18,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_complex": 6,
+              "hits_simple": 4,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 18,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.094007326800421,
+              "iou": 8.751943395522348
+            }
+          },
+          "ms": 179.895
+        },
+        "turn": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.275243547654472,
+              "iou": 7.080251748205913
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 8,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "2": 2,
+              "3": 3
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.8055638560043247,
+              "iou": 1.6611442245959398
+            }
+          },
+          "ms": 181.461
+        }
+      },
+      "posthoc_nonmember_intersections_50": [
+        [
+          "sentences",
+          "p1-c1",
+          [
+            87
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c2",
+          [
+            109
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c3",
+          [
+            137,
+            145
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c5",
+          [
+            197
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c6",
+          [
+            228
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c7",
+          [
+            259
+          ]
+        ]
+      ]
+    },
+    "symbols": {
+      "mean_ms": 183.3073,
+      "metrics": {
+        "50": {
+          "candidates_per_page": 6.9,
+          "complete_matched": 1.0,
+          "complete_overall": 0.7125,
+          "counts": {
+            "classified": 57,
+            "complete": 57,
+            "correct_DISPLAY": 40,
+            "correct_INLINE": 17,
+            "critical": 40,
+            "critical_matched": 0,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 23,
+            "fp": 12,
+            "free_fp": 3,
+            "free_pages": 2,
+            "hits_DISPLAY": 40,
+            "hits_INLINE": 17,
+            "hits_complex": 0,
+            "hits_image": 0,
+            "hits_simple": 57,
+            "hits_supported": 57,
+            "hits_text": 57,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 69,
+            "pred_DISPLAY": 51,
+            "pred_INLINE": 18,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 0,
+            "tp": 57
+          },
+          "critical_lost": 40,
+          "critical_lost_matched": 0,
+          "f1": 0.7651006711409396,
+          "fp_per_page": 1.2,
+          "group_recall": {
+            "DISPLAY": 0.6666666666666666,
+            "INLINE": 0.85,
+            "broken": null,
+            "complex": 0.0,
+            "image": 0.0,
+            "simple": 0.8260869565217391,
+            "supported": 0.75,
+            "text": 0.75,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.4040861955354492,
+            "iou": 0.7711792674179331
+          },
+          "precision": 0.8260869565217391,
+          "recall": 0.7125,
+          "type_accuracy": 1.0,
+          "typed_precision": {
+            "DISPLAY": 0.7843137254901961,
+            "INLINE": 0.9444444444444444,
+            "UNCERTAIN": null
+          }
+        },
+        "75": {
+          "candidates_per_page": 6.9,
+          "complete_matched": 1.0,
+          "complete_overall": 0.25,
+          "counts": {
+            "classified": 20,
+            "complete": 20,
+            "correct_DISPLAY": 14,
+            "correct_INLINE": 6,
+            "critical": 40,
+            "critical_matched": 0,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 60,
+            "fp": 49,
+            "free_fp": 3,
+            "free_pages": 2,
+            "hits_DISPLAY": 14,
+            "hits_INLINE": 6,
+            "hits_complex": 0,
+            "hits_image": 0,
+            "hits_simple": 20,
+            "hits_supported": 20,
+            "hits_text": 20,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 69,
+            "pred_DISPLAY": 51,
+            "pred_INLINE": 18,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 0,
+            "tp": 20
+          },
+          "critical_lost": 40,
+          "critical_lost_matched": 0,
+          "f1": 0.2684563758389262,
+          "fp_per_page": 4.9,
+          "group_recall": {
+            "DISPLAY": 0.23333333333333334,
+            "INLINE": 0.3,
+            "broken": null,
+            "complex": 0.0,
+            "image": 0.0,
+            "simple": 0.2898550724637681,
+            "supported": 0.2631578947368421,
+            "text": 0.2631578947368421,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.44637421714190995,
+            "iou": 0.8950871868692122
+          },
+          "precision": 0.2898550724637681,
+          "recall": 0.25,
+          "type_accuracy": 1.0,
+          "typed_precision": {
+            "DISPLAY": 0.27450980392156865,
+            "INLINE": 0.3333333333333333,
+            "UNCERTAIN": null
+          }
+        }
+      },
+      "pages": {
+        "algebra": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8628762260298766,
+              "iou": 8.433783108145274
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "pairs": {
+              "1": 1,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "8": 8
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.4191148394603075,
+              "iou": 5.535619093181273
+            }
+          },
+          "ms": 179.555
+        },
+        "columns": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 5,
+              "1": 0,
+              "2": 1,
+              "3": 6,
+              "4": 2,
+              "5": 7,
+              "6": 3,
+              "7": 8,
+              "8": 4,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8592096417411965,
+              "iou": 7.546289230300728
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 8,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              9
+            ],
+            "pairs": {
+              "3": 6,
+              "7": 8
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.9195874699341979,
+              "iou": 1.7985230008296627
+            }
+          },
+          "ms": 186.949
+        },
+        "ledger": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 3,
+              "free_fp": 3,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 2,
+              "pred_INLINE": 1,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 3,
+              "free_fp": 3,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 2,
+              "pred_INLINE": 1,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 179.471
+        },
+        "media": {
+          "50": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_image": 0,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pairs": {
+              "0": 4,
+              "1": 5,
+              "2": 6,
+              "3": 7,
+              "4": 8,
+              "5": 9
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.3263668492440104,
+              "iou": 4.351944039420187
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 6,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_image": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 181.363
+        },
+        "notices": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 178.919
+        },
+        "pairs": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_INLINE": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 10,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 1,
+              "1": 0,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 4.309572441994324,
+              "iou": 7.6553718912184445
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 3,
+              "complete": 3,
+              "correct_INLINE": 3,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 7,
+              "fp": 7,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 3,
+              "hits_simple": 3,
+              "hits_supported": 3,
+              "hits_text": 3,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 10,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 3
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "pairs": {
+              "6": 6,
+              "7": 7,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 3.0,
+              "excess": 1.4196612770441774,
+              "iou": 2.6619937231373627
+            }
+          },
+          "ms": 186.658
+        },
+        "sentences": {
+          "50": {
+            "counts": {
+              "classified": 7,
+              "complete": 7,
+              "correct_INLINE": 7,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 3,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 7,
+              "hits_simple": 7,
+              "hits_supported": 7,
+              "hits_text": 7,
+              "pages": 1,
+              "pred": 7,
+              "pred_INLINE": 7,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 7
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              7
+            ],
+            "pairs": {
+              "0": 2,
+              "1": 3,
+              "2": 4,
+              "3": 5,
+              "4": 6,
+              "5": 8,
+              "6": 9
+            },
+            "sums": {
+              "coverage": 7.0,
+              "excess": 3.5864461836574586,
+              "iou": 5.330032651041828
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 3,
+              "complete": 3,
+              "correct_INLINE": 3,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 7,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 3,
+              "hits_simple": 3,
+              "hits_supported": 3,
+              "hits_text": 3,
+              "pages": 1,
+              "pred": 7,
+              "pred_INLINE": 7,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 3
+            },
+            "duplicates": [],
+            "false_positives": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              7,
+              8
+            ],
+            "pairs": {
+              "0": 2,
+              "4": 6,
+              "6": 9
+            },
+            "sums": {
+              "coverage": 3.0,
+              "excess": 1.5503586451959226,
+              "iou": 2.6849181211501922
+            }
+          },
+          "ms": 186.742
+        },
+        "stacks": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "critical": 22,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 3,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_complex": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 3,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 22,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 3,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_complex": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 3,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 185.601
+        },
+        "structures": {
+          "50": {
+            "counts": {
+              "classified": 4,
+              "complete": 4,
+              "correct_DISPLAY": 4,
+              "critical": 18,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 6,
+              "fp": 6,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 4,
+              "hits_complex": 0,
+              "hits_simple": 4,
+              "hits_supported": 4,
+              "hits_text": 4,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 4
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "pairs": {
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 4.0,
+              "excess": 1.8131982551992685,
+              "iou": 3.559545574489812
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 4,
+              "complete": 4,
+              "correct_DISPLAY": 4,
+              "critical": 18,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 6,
+              "fp": 6,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 4,
+              "hits_complex": 0,
+              "hits_simple": 4,
+              "hits_supported": 4,
+              "hits_text": 4,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 4
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "pairs": {
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 4.0,
+              "excess": 1.8131982551992685,
+              "iou": 3.559545574489812
+            }
+          },
+          "ms": 184.032
+        },
+        "turn": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.275243547654472,
+              "iou": 7.080251748205913
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 8,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "2": 2,
+              "3": 3
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.8055638560043247,
+              "iou": 1.6611442245959398
+            }
+          },
+          "ms": 183.783
+        }
+      },
+      "posthoc_nonmember_intersections_50": [
+        [
+          "sentences",
+          "p1-c1",
+          [
+            87
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c2",
+          [
+            109
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c3",
+          [
+            137,
+            145
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c5",
+          [
+            197
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c6",
+          [
+            259
+          ]
+        ]
+      ]
+    },
+    "typography": {
+      "mean_ms": 182.9433,
+      "metrics": {
+        "50": {
+          "candidates_per_page": 6.2,
+          "complete_matched": 1.0,
+          "complete_overall": 0.7125,
+          "counts": {
+            "classified": 57,
+            "complete": 57,
+            "correct_DISPLAY": 40,
+            "correct_INLINE": 17,
+            "critical": 40,
+            "critical_matched": 0,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 23,
+            "fp": 5,
+            "free_fp": 0,
+            "free_pages": 2,
+            "hits_DISPLAY": 40,
+            "hits_INLINE": 17,
+            "hits_complex": 0,
+            "hits_image": 0,
+            "hits_simple": 57,
+            "hits_supported": 57,
+            "hits_text": 57,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 62,
+            "pred_DISPLAY": 45,
+            "pred_INLINE": 17,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 0,
+            "tp": 57
+          },
+          "critical_lost": 40,
+          "critical_lost_matched": 0,
+          "f1": 0.8028169014084507,
+          "fp_per_page": 0.5,
+          "group_recall": {
+            "DISPLAY": 0.6666666666666666,
+            "INLINE": 0.85,
+            "broken": null,
+            "complex": 0.0,
+            "image": 0.0,
+            "simple": 0.8260869565217391,
+            "supported": 0.75,
+            "text": 0.75,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.4040861955354492,
+            "iou": 0.7711792674179331
+          },
+          "precision": 0.9193548387096774,
+          "recall": 0.7125,
+          "type_accuracy": 1.0,
+          "typed_precision": {
+            "DISPLAY": 0.8888888888888888,
+            "INLINE": 1.0,
+            "UNCERTAIN": null
+          }
+        },
+        "75": {
+          "candidates_per_page": 6.2,
+          "complete_matched": 1.0,
+          "complete_overall": 0.25,
+          "counts": {
+            "classified": 20,
+            "complete": 20,
+            "correct_DISPLAY": 14,
+            "correct_INLINE": 6,
+            "critical": 40,
+            "critical_matched": 0,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 60,
+            "fp": 42,
+            "free_fp": 0,
+            "free_pages": 2,
+            "hits_DISPLAY": 14,
+            "hits_INLINE": 6,
+            "hits_complex": 0,
+            "hits_image": 0,
+            "hits_simple": 20,
+            "hits_supported": 20,
+            "hits_text": 20,
+            "hits_unsupported": 0,
+            "hits_vector": 0,
+            "pages": 10,
+            "pred": 62,
+            "pred_DISPLAY": 45,
+            "pred_INLINE": 17,
+            "refs": 80,
+            "refs_DISPLAY": 60,
+            "refs_INLINE": 20,
+            "refs_complex": 11,
+            "refs_image": 3,
+            "refs_simple": 69,
+            "refs_supported": 76,
+            "refs_text": 76,
+            "refs_unsupported": 4,
+            "refs_vector": 1,
+            "retained": 0,
+            "tp": 20
+          },
+          "critical_lost": 40,
+          "critical_lost_matched": 0,
+          "f1": 0.28169014084507044,
+          "fp_per_page": 4.2,
+          "group_recall": {
+            "DISPLAY": 0.23333333333333334,
+            "INLINE": 0.3,
+            "broken": null,
+            "complex": 0.0,
+            "image": 0.0,
+            "simple": 0.2898550724637681,
+            "supported": 0.2631578947368421,
+            "text": 0.2631578947368421,
+            "unsupported": 0.0,
+            "vector": 0.0
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.44637421714190995,
+            "iou": 0.8950871868692122
+          },
+          "precision": 0.3225806451612903,
+          "recall": 0.25,
+          "type_accuracy": 1.0,
+          "typed_precision": {
+            "DISPLAY": 0.3111111111111111,
+            "INLINE": 0.35294117647058826,
+            "UNCERTAIN": null
+          }
+        }
+      },
+      "pages": {
+        "algebra": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8628762260298766,
+              "iou": 8.433783108145274
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              2,
+              7,
+              9
+            ],
+            "pairs": {
+              "1": 1,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "8": 8
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.4191148394603075,
+              "iou": 5.535619093181273
+            }
+          },
+          "ms": 186.196
+        },
+        "columns": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 5,
+              "1": 0,
+              "2": 1,
+              "3": 6,
+              "4": 2,
+              "5": 7,
+              "6": 3,
+              "7": 8,
+              "8": 4,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.8592096417411965,
+              "iou": 7.546289230300728
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 8,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              9
+            ],
+            "pairs": {
+              "3": 6,
+              "7": 8
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.9195874699341979,
+              "iou": 1.7985230008296627
+            }
+          },
+          "ms": 179.7
+        },
+        "ledger": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 173.639
+        },
+        "media": {
+          "50": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_image": 0,
+              "hits_simple": 6,
+              "hits_supported": 6,
+              "hits_text": 6,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pairs": {
+              "0": 4,
+              "1": 5,
+              "2": 6,
+              "3": 7,
+              "4": 8,
+              "5": 9
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.3263668492440104,
+              "iou": 4.351944039420187
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 6,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_image": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "hits_unsupported": 0,
+              "hits_vector": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_image": 3,
+              "refs_simple": 10,
+              "refs_supported": 6,
+              "refs_text": 6,
+              "refs_unsupported": 4,
+              "refs_vector": 1,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 182.525
+        },
+        "notices": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 0,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 184.182
+        },
+        "pairs": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_INLINE": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 10,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 1,
+              "1": 0,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 4.309572441994324,
+              "iou": 7.6553718912184445
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 3,
+              "complete": 3,
+              "correct_INLINE": 3,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 7,
+              "fp": 7,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 3,
+              "hits_simple": 3,
+              "hits_supported": 3,
+              "hits_text": 3,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 10,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 3
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "pairs": {
+              "6": 6,
+              "7": 7,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 3.0,
+              "excess": 1.4196612770441774,
+              "iou": 2.6619937231373627
+            }
+          },
+          "ms": 185.368
+        },
+        "sentences": {
+          "50": {
+            "counts": {
+              "classified": 7,
+              "complete": 7,
+              "correct_INLINE": 7,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 3,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 7,
+              "hits_simple": 7,
+              "hits_supported": 7,
+              "hits_text": 7,
+              "pages": 1,
+              "pred": 7,
+              "pred_INLINE": 7,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 7
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              7
+            ],
+            "pairs": {
+              "0": 2,
+              "1": 3,
+              "2": 4,
+              "3": 5,
+              "4": 6,
+              "5": 8,
+              "6": 9
+            },
+            "sums": {
+              "coverage": 7.0,
+              "excess": 3.5864461836574586,
+              "iou": 5.330032651041828
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 3,
+              "complete": 3,
+              "correct_INLINE": 3,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 7,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 3,
+              "hits_simple": 3,
+              "hits_supported": 3,
+              "hits_text": 3,
+              "pages": 1,
+              "pred": 7,
+              "pred_INLINE": 7,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 3
+            },
+            "duplicates": [],
+            "false_positives": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              7,
+              8
+            ],
+            "pairs": {
+              "0": 2,
+              "4": 6,
+              "6": 9
+            },
+            "sums": {
+              "coverage": 3.0,
+              "excess": 1.5503586451959226,
+              "iou": 2.6849181211501922
+            }
+          },
+          "ms": 179.783
+        },
+        "stacks": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "critical": 22,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 3,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_complex": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 3,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 22,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 3,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 0,
+              "hits_complex": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 3,
+              "pred_DISPLAY": 3,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 5,
+              "refs_simple": 5,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 181.671
+        },
+        "structures": {
+          "50": {
+            "counts": {
+              "classified": 4,
+              "complete": 4,
+              "correct_DISPLAY": 4,
+              "critical": 18,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 6,
+              "fp": 2,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 4,
+              "hits_complex": 0,
+              "hits_simple": 4,
+              "hits_supported": 4,
+              "hits_text": 4,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 4
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "pairs": {
+              "2": 6,
+              "3": 7,
+              "4": 8,
+              "5": 9
+            },
+            "sums": {
+              "coverage": 4.0,
+              "excess": 1.8131982551992685,
+              "iou": 3.559545574489812
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 4,
+              "complete": 4,
+              "correct_DISPLAY": 4,
+              "critical": 18,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 6,
+              "fp": 2,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 4,
+              "hits_complex": 0,
+              "hits_simple": 4,
+              "hits_supported": 4,
+              "hits_text": 4,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_complex": 6,
+              "refs_simple": 4,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 4
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "pairs": {
+              "2": 6,
+              "3": 7,
+              "4": 8,
+              "5": 9
+            },
+            "sums": {
+              "coverage": 4.0,
+              "excess": 1.8131982551992685,
+              "iou": 3.559545574489812
+            }
+          },
+          "ms": 188.522
+        },
+        "turn": {
+          "50": {
+            "counts": {
+              "classified": 10,
+              "complete": 10,
+              "correct_DISPLAY": 10,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 3.275243547654472,
+              "iou": 7.080251748205913
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 8,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 10,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "2": 2,
+              "3": 3
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.8055638560043247,
+              "iou": 1.6611442245959398
+            }
+          },
+          "ms": 187.847
+        }
+      },
+      "posthoc_nonmember_intersections_50": [
+        [
+          "sentences",
+          "p1-c1",
+          [
+            87
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c2",
+          [
+            109
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c3",
+          [
+            137,
+            145
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c5",
+          [
+            197
+          ]
+        ],
+        [
+          "sentences",
+          "p1-c6",
+          [
+            259
+          ]
+        ]
+      ]
+    }
+  },
+  "held": {
+    "baseline": {
+      "mean_ms": 183.20024999999998,
+      "metrics": {
+        "50": {
+          "candidates_per_page": 4.75,
+          "complete_matched": 1.0,
+          "complete_overall": 0.3333333333333333,
+          "counts": {
+            "classified": 10,
+            "complete": 10,
+            "correct_DISPLAY": 10,
+            "critical": 7,
+            "critical_matched": 0,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 20,
+            "fp": 9,
+            "free_fp": 2,
+            "free_pages": 1,
+            "hits_DISPLAY": 10,
+            "hits_INLINE": 0,
+            "hits_broken": 1,
+            "hits_complex": 0,
+            "hits_image": 0,
+            "hits_simple": 10,
+            "hits_supported": 9,
+            "hits_text": 9,
+            "hits_unsupported": 1,
+            "pages": 4,
+            "pred": 19,
+            "pred_DISPLAY": 19,
+            "refs": 30,
+            "refs_DISPLAY": 19,
+            "refs_INLINE": 11,
+            "refs_broken": 1,
+            "refs_complex": 2,
+            "refs_image": 1,
+            "refs_simple": 28,
+            "refs_supported": 28,
+            "refs_text": 28,
+            "refs_unsupported": 2,
+            "retained": 0,
+            "tp": 10
+          },
+          "critical_lost": 7,
+          "critical_lost_matched": 0,
+          "f1": 0.40816326530612246,
+          "fp_per_page": 2.25,
+          "group_recall": {
+            "DISPLAY": 0.5263157894736842,
+            "INLINE": 0.0,
+            "broken": 1.0,
+            "complex": 0.0,
+            "image": 0.0,
+            "simple": 0.35714285714285715,
+            "supported": 0.32142857142857145,
+            "text": 0.32142857142857145,
+            "unsupported": 0.5,
+            "vector": null
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.392526463459263,
+            "iou": 0.7799470584917567
+          },
+          "precision": 0.5263157894736842,
+          "recall": 0.3333333333333333,
+          "type_accuracy": 1.0,
+          "typed_precision": {
+            "DISPLAY": 0.5263157894736842,
+            "INLINE": null,
+            "UNCERTAIN": null
+          }
+        },
+        "75": {
+          "candidates_per_page": 4.75,
+          "complete_matched": 1.0,
+          "complete_overall": 0.1,
+          "counts": {
+            "classified": 3,
+            "complete": 3,
+            "correct_DISPLAY": 3,
+            "critical": 7,
+            "critical_matched": 0,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 27,
+            "fp": 16,
+            "free_fp": 2,
+            "free_pages": 1,
+            "hits_DISPLAY": 3,
+            "hits_INLINE": 0,
+            "hits_broken": 0,
+            "hits_complex": 0,
+            "hits_image": 0,
+            "hits_simple": 3,
+            "hits_supported": 3,
+            "hits_text": 3,
+            "hits_unsupported": 0,
+            "pages": 4,
+            "pred": 19,
+            "pred_DISPLAY": 19,
+            "refs": 30,
+            "refs_DISPLAY": 19,
+            "refs_INLINE": 11,
+            "refs_broken": 1,
+            "refs_complex": 2,
+            "refs_image": 1,
+            "refs_simple": 28,
+            "refs_supported": 28,
+            "refs_text": 28,
+            "refs_unsupported": 2,
+            "retained": 0,
+            "tp": 3
+          },
+          "critical_lost": 7,
+          "critical_lost_matched": 0,
+          "f1": 0.12244897959183673,
+          "fp_per_page": 4.0,
+          "group_recall": {
+            "DISPLAY": 0.15789473684210525,
+            "INLINE": 0.0,
+            "broken": 0.0,
+            "complex": 0.0,
+            "image": 0.0,
+            "simple": 0.10714285714285714,
+            "supported": 0.10714285714285714,
+            "text": 0.10714285714285714,
+            "unsupported": 0.0,
+            "vector": null
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.44898138505871293,
+            "iou": 0.9088964911923316
+          },
+          "precision": 0.15789473684210525,
+          "recall": 0.1,
+          "type_accuracy": 1.0,
+          "typed_precision": {
+            "DISPLAY": 0.15789473684210525,
+            "INLINE": null,
+            "UNCERTAIN": null
+          }
+        }
+      },
+      "pages": {
+        "appendix": {
+          "50": {
+            "counts": {
+              "classified": 6,
+              "complete": 6,
+              "correct_DISPLAY": 6,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 4,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 6,
+              "hits_broken": 1,
+              "hits_simple": 6,
+              "hits_supported": 5,
+              "hits_text": 5,
+              "hits_unsupported": 1,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_broken": 1,
+              "refs_simple": 10,
+              "refs_supported": 9,
+              "refs_text": 9,
+              "refs_unsupported": 1,
+              "retained": 0,
+              "tp": 6
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              3,
+              4,
+              7,
+              8
+            ],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 5,
+              "4": 6,
+              "5": 9
+            },
+            "sums": {
+              "coverage": 6.0,
+              "excess": 2.548200215814302,
+              "iou": 4.498720331313958
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 1,
+              "complete": 1,
+              "correct_DISPLAY": 1,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 9,
+              "fp": 5,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 1,
+              "hits_broken": 0,
+              "hits_simple": 1,
+              "hits_supported": 1,
+              "hits_text": 1,
+              "hits_unsupported": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_broken": 1,
+              "refs_simple": 10,
+              "refs_supported": 9,
+              "refs_text": 9,
+              "refs_unsupported": 1,
+              "retained": 0,
+              "tp": 1
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "3": 5
+            },
+            "sums": {
+              "coverage": 1.0,
+              "excess": 0.5328614399999994,
+              "iou": 0.9037870205952833
+            }
+          },
+          "ms": 184.541
+        },
+        "directory": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 2,
+              "free_fp": 2,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 2,
+              "pred_DISPLAY": 2,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 2,
+              "free_fp": 2,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 2,
+              "pred_DISPLAY": 2,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 185.385
+        },
+        "seminar": {
+          "50": {
+            "counts": {
+              "classified": 4,
+              "complete": 4,
+              "correct_DISPLAY": 4,
+              "critical": 7,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 6,
+              "fp": 2,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 4,
+              "hits_INLINE": 0,
+              "hits_complex": 0,
+              "hits_image": 0,
+              "hits_simple": 4,
+              "hits_supported": 4,
+              "hits_text": 4,
+              "hits_unsupported": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 9,
+              "refs_INLINE": 1,
+              "refs_complex": 2,
+              "refs_image": 1,
+              "refs_simple": 8,
+              "refs_supported": 9,
+              "refs_text": 9,
+              "refs_unsupported": 1,
+              "retained": 0,
+              "tp": 4
+            },
+            "duplicates": [],
+            "false_positives": [
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3
+            },
+            "sums": {
+              "coverage": 4.0,
+              "excess": 1.3770644187783283,
+              "iou": 3.300750253603609
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 2,
+              "correct_DISPLAY": 2,
+              "critical": 7,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 8,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 2,
+              "hits_INLINE": 0,
+              "hits_complex": 0,
+              "hits_image": 0,
+              "hits_simple": 2,
+              "hits_supported": 2,
+              "hits_text": 2,
+              "hits_unsupported": 0,
+              "pages": 1,
+              "pred": 6,
+              "pred_DISPLAY": 6,
+              "refs": 10,
+              "refs_DISPLAY": 9,
+              "refs_INLINE": 1,
+              "refs_complex": 2,
+              "refs_image": 1,
+              "refs_simple": 8,
+              "refs_supported": 9,
+              "refs_text": 9,
+              "refs_unsupported": 1,
+              "retained": 0,
+              "tp": 2
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "2": 2,
+              "3": 3
+            },
+            "sums": {
+              "coverage": 2.0,
+              "excess": 0.8140827151761393,
+              "iou": 1.8229024529817117
+            }
+          },
+          "ms": 185.336
+        },
+        "workbook": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 5,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 5,
+              "pred_DISPLAY": 5,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "critical": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 10,
+              "fp": 5,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 0,
+              "hits_simple": 0,
+              "hits_supported": 0,
+              "hits_text": 0,
+              "pages": 1,
+              "pred": 5,
+              "pred_DISPLAY": 5,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 177.539
+        }
+      },
+      "posthoc_nonmember_intersections_50": []
+    },
+    "combined": {
+      "mean_ms": 183.6035,
+      "metrics": {
+        "50": {
+          "candidates_per_page": 7.5,
+          "complete_matched": 1.0,
+          "complete_overall": 0.9666666666666667,
+          "counts": {
+            "classified": 27,
+            "complete": 29,
+            "correct_DISPLAY": 17,
+            "correct_INLINE": 10,
+            "critical": 7,
+            "critical_matched": 7,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 1,
+            "fp": 1,
+            "free_fp": 1,
+            "free_pages": 1,
+            "hits_DISPLAY": 18,
+            "hits_INLINE": 11,
+            "hits_broken": 1,
+            "hits_complex": 2,
+            "hits_image": 0,
+            "hits_simple": 27,
+            "hits_supported": 28,
+            "hits_text": 28,
+            "hits_unsupported": 1,
+            "pages": 4,
+            "pred": 30,
+            "pred_DISPLAY": 17,
+            "pred_INLINE": 11,
+            "pred_UNCERTAIN": 2,
+            "refs": 30,
+            "refs_DISPLAY": 19,
+            "refs_INLINE": 11,
+            "refs_broken": 1,
+            "refs_complex": 2,
+            "refs_image": 1,
+            "refs_simple": 28,
+            "refs_supported": 28,
+            "refs_text": 28,
+            "refs_unsupported": 2,
+            "retained": 7,
+            "tp": 29
+          },
+          "critical_lost": 0,
+          "critical_lost_matched": 0,
+          "f1": 0.9666666666666667,
+          "fp_per_page": 0.25,
+          "group_recall": {
+            "DISPLAY": 0.9473684210526315,
+            "INLINE": 1.0,
+            "broken": 1.0,
+            "complex": 1.0,
+            "image": 0.0,
+            "simple": 0.9642857142857143,
+            "supported": 1.0,
+            "text": 1.0,
+            "unsupported": 0.5,
+            "vector": null
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.43433723755749054,
+            "iou": 0.7746479186640595
+          },
+          "precision": 0.9666666666666667,
+          "recall": 0.9666666666666667,
+          "type_accuracy": 0.9310344827586207,
+          "typed_precision": {
+            "DISPLAY": 1.0,
+            "INLINE": 0.9090909090909091,
+            "UNCERTAIN": 0.0
+          }
+        },
+        "75": {
+          "candidates_per_page": 7.5,
+          "complete_matched": 1.0,
+          "complete_overall": 0.4,
+          "counts": {
+            "classified": 11,
+            "complete": 12,
+            "correct_DISPLAY": 9,
+            "correct_INLINE": 2,
+            "critical": 7,
+            "critical_matched": 6,
+            "duplicates": 0,
+            "failed_crops": 0,
+            "fn": 18,
+            "fp": 18,
+            "free_fp": 1,
+            "free_pages": 1,
+            "hits_DISPLAY": 9,
+            "hits_INLINE": 3,
+            "hits_broken": 0,
+            "hits_complex": 2,
+            "hits_image": 0,
+            "hits_simple": 10,
+            "hits_supported": 12,
+            "hits_text": 12,
+            "hits_unsupported": 0,
+            "pages": 4,
+            "pred": 30,
+            "pred_DISPLAY": 17,
+            "pred_INLINE": 11,
+            "pred_UNCERTAIN": 2,
+            "refs": 30,
+            "refs_DISPLAY": 19,
+            "refs_INLINE": 11,
+            "refs_broken": 1,
+            "refs_complex": 2,
+            "refs_image": 1,
+            "refs_simple": 28,
+            "refs_supported": 28,
+            "refs_text": 28,
+            "refs_unsupported": 2,
+            "retained": 6,
+            "tp": 12
+          },
+          "critical_lost": 1,
+          "critical_lost_matched": 0,
+          "f1": 0.4,
+          "fp_per_page": 4.5,
+          "group_recall": {
+            "DISPLAY": 0.47368421052631576,
+            "INLINE": 0.2727272727272727,
+            "broken": 0.0,
+            "complex": 1.0,
+            "image": 0.0,
+            "simple": 0.35714285714285715,
+            "supported": 0.42857142857142855,
+            "text": 0.42857142857142855,
+            "unsupported": 0.0,
+            "vector": null
+          },
+          "means": {
+            "coverage": 1.0,
+            "excess": 0.45628575013210715,
+            "iou": 0.8650164936896614
+          },
+          "precision": 0.4,
+          "recall": 0.4,
+          "type_accuracy": 0.9166666666666666,
+          "typed_precision": {
+            "DISPLAY": 0.5294117647058824,
+            "INLINE": 0.18181818181818182,
+            "UNCERTAIN": 0.0
+          }
+        }
+      },
+      "pages": {
+        "appendix": {
+          "50": {
+            "counts": {
+              "classified": 9,
+              "complete": 10,
+              "correct_DISPLAY": 9,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 10,
+              "hits_broken": 1,
+              "hits_simple": 10,
+              "hits_supported": 9,
+              "hits_text": 9,
+              "hits_unsupported": 1,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 9,
+              "pred_UNCERTAIN": 1,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_broken": 1,
+              "refs_simple": 10,
+              "refs_supported": 9,
+              "refs_text": 9,
+              "refs_unsupported": 1,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 4.473051054685775,
+              "iou": 7.854629289492378
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 4,
+              "complete": 4,
+              "correct_DISPLAY": 4,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 6,
+              "fp": 6,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 4,
+              "hits_broken": 0,
+              "hits_simple": 4,
+              "hits_supported": 4,
+              "hits_text": 4,
+              "hits_unsupported": 0,
+              "pages": 1,
+              "pred": 10,
+              "pred_DISPLAY": 9,
+              "pred_UNCERTAIN": 1,
+              "refs": 10,
+              "refs_DISPLAY": 10,
+              "refs_broken": 1,
+              "refs_simple": 10,
+              "refs_supported": 9,
+              "refs_text": 9,
+              "refs_unsupported": 1,
+              "retained": 0,
+              "tp": 4
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              2,
+              6,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              2,
+              6,
+              8,
+              9
+            ],
+            "pairs": {
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "7": 7
+            },
+            "sums": {
+              "coverage": 4.0,
+              "excess": 2.0242239612121193,
+              "iou": 3.530451466462175
+            }
+          },
+          "ms": 184.226
+        },
+        "directory": {
+          "50": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 1,
+              "free_fp": 1,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 1,
+              "pred_INLINE": 1,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "75": {
+            "counts": {
+              "complete": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 1,
+              "free_fp": 1,
+              "free_pages": 1,
+              "pages": 1,
+              "pred": 1,
+              "pred_INLINE": 1,
+              "refs": 0,
+              "tp": 0
+            },
+            "duplicates": [],
+            "false_positives": [
+              0
+            ],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {},
+            "sums": {
+              "coverage": 0.0,
+              "excess": 0.0,
+              "iou": 0.0
+            }
+          },
+          "ms": 181.718
+        },
+        "seminar": {
+          "50": {
+            "counts": {
+              "classified": 9,
+              "complete": 9,
+              "correct_DISPLAY": 8,
+              "correct_INLINE": 1,
+              "critical": 7,
+              "critical_matched": 7,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 1,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 8,
+              "hits_INLINE": 1,
+              "hits_complex": 2,
+              "hits_image": 0,
+              "hits_simple": 7,
+              "hits_supported": 9,
+              "hits_text": 9,
+              "hits_unsupported": 0,
+              "pages": 1,
+              "pred": 9,
+              "pred_DISPLAY": 8,
+              "pred_INLINE": 1,
+              "refs": 10,
+              "refs_DISPLAY": 9,
+              "refs_INLINE": 1,
+              "refs_complex": 2,
+              "refs_image": 1,
+              "refs_simple": 8,
+              "refs_supported": 9,
+              "refs_text": 9,
+              "refs_unsupported": 1,
+              "retained": 7,
+              "tp": 9
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [
+              9
+            ],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 7,
+              "7": 6,
+              "8": 8
+            },
+            "sums": {
+              "coverage": 9.0,
+              "excess": 3.280265462997046,
+              "iou": 7.251792381469417
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 5,
+              "complete": 5,
+              "correct_DISPLAY": 5,
+              "critical": 7,
+              "critical_matched": 6,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 5,
+              "fp": 4,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_DISPLAY": 5,
+              "hits_INLINE": 0,
+              "hits_complex": 2,
+              "hits_image": 0,
+              "hits_simple": 3,
+              "hits_supported": 5,
+              "hits_text": 5,
+              "hits_unsupported": 0,
+              "pages": 1,
+              "pred": 9,
+              "pred_DISPLAY": 8,
+              "pred_INLINE": 1,
+              "refs": 10,
+              "refs_DISPLAY": 9,
+              "refs_INLINE": 1,
+              "refs_complex": 2,
+              "refs_image": 1,
+              "refs_simple": 8,
+              "refs_supported": 9,
+              "refs_text": 9,
+              "refs_unsupported": 1,
+              "retained": 6,
+              "tp": 5
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              6,
+              8
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "7": 6
+            },
+            "sums": {
+              "coverage": 5.0,
+              "excess": 1.6871320480938112,
+              "iou": 4.32876629843512
+            }
+          },
+          "ms": 184.08
+        },
+        "workbook": {
+          "50": {
+            "counts": {
+              "classified": 9,
+              "complete": 10,
+              "correct_INLINE": 9,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 0,
+              "fp": 0,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 10,
+              "hits_simple": 10,
+              "hits_supported": 10,
+              "hits_text": 10,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 9,
+              "pred_UNCERTAIN": 1,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 10
+            },
+            "duplicates": [],
+            "false_positives": [],
+            "incomplete": [],
+            "misses": [],
+            "pairs": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9
+            },
+            "sums": {
+              "coverage": 10.0,
+              "excess": 4.842463371484404,
+              "iou": 7.35836797029593
+            }
+          },
+          "75": {
+            "counts": {
+              "classified": 2,
+              "complete": 3,
+              "correct_INLINE": 2,
+              "critical": 0,
+              "critical_matched": 0,
+              "duplicates": 0,
+              "failed_crops": 0,
+              "fn": 7,
+              "fp": 7,
+              "free_fp": 0,
+              "free_pages": 0,
+              "hits_INLINE": 3,
+              "hits_simple": 3,
+              "hits_supported": 3,
+              "hits_text": 3,
+              "pages": 1,
+              "pred": 10,
+              "pred_INLINE": 9,
+              "pred_UNCERTAIN": 1,
+              "refs": 10,
+              "refs_INLINE": 10,
+              "refs_simple": 10,
+              "refs_supported": 10,
+              "refs_text": 10,
+              "retained": 0,
+              "tp": 3
+            },
+            "duplicates": [],
+            "false_positives": [
+              0,
+              1,
+              4,
+              5,
+              7,
+              8,
+              9
+            ],
+            "incomplete": [],
+            "misses": [
+              0,
+              1,
+              4,
+              5,
+              7,
+              8,
+              9
+            ],
+            "pairs": {
+              "2": 2,
+              "3": 3,
+              "6": 6
+            },
+            "sums": {
+              "coverage": 3.0,
+              "excess": 1.7640729922793554,
+              "iou": 2.520980159378641
+            }
+          },
+          "ms": 184.39
+        }
+      },
+      "posthoc_nonmember_intersections_50": [
+        [
+          "seminar",
+          "p1-c9",
+          [
+            175
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c1",
+          [
+            34,
+            43
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c2",
+          [
+            81,
+            92
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c3",
+          [
+            130,
+            136
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c4",
+          [
+            174,
+            177
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c5",
+          [
+            215,
+            222
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c6",
+          [
+            260,
+            268
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c7",
+          [
+            306,
+            314
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c8",
+          [
+            352,
+            360
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c9",
+          [
+            398,
+            402
+          ]
+        ],
+        [
+          "workbook",
+          "p1-c10",
+          [
+            441,
+            452
+          ]
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "algebra": {
+    "annotations_sha256": "865a32d6114dbdecba8ccb30605bdfa84f3713a3ccefd604ebc718e0c0742dd0",
+    "count": 10,
+    "sha256": "73b97990b717ca71ac30fba4fd7b1dec056322c7b6af1bce4f87d3a8efd25d34",
+    "split": "dev"
+  },
+  "appendix": {
+    "annotations_sha256": "77a289049697313db4ea2ca341e8fa05cadaea8d133e0a0fe8247a2cdf00d11f",
+    "count": 10,
+    "sha256": "eaa941031f39e10befb724bc88cae418d909b470be9c2f23c438b99906a222b0",
+    "split": "held"
+  },
+  "columns": {
+    "annotations_sha256": "8300c16ac00c126f12ef57ce2358bdce523659c67bf20081a9bff241e4d5cbe4",
+    "count": 10,
+    "sha256": "43dbc980c017f1111f0bc90a125219c55d326de87173ad0db792c2c9b5bf54a7",
+    "split": "dev"
+  },
+  "directory": {
+    "annotations_sha256": "6100b0d386d6b5f5600965d25d942038617bcdf79fe8127693dc39bb026981ad",
+    "count": 0,
+    "sha256": "3d7bccdce39f251223b9504e5f41eb3c34a04487a7e8f662f7cff3459ba818d2",
+    "split": "held"
+  },
+  "ledger": {
+    "annotations_sha256": "74fc83d60b1135c7c2ef50053e5b3120a4b51718495698792664a1a22eeef913",
+    "count": 0,
+    "sha256": "c065382e5ab4b45566fb05c0cacd78939f23ce4f0eb0696a7cc804e0b7a3d947",
+    "split": "dev"
+  },
+  "media": {
+    "annotations_sha256": "23c18af1606b30ab1bea3bbad8decf5caae91d56aad0de4773452a0befe516b0",
+    "count": 10,
+    "sha256": "a02c14e0a33636de106449cc47e03bb598110904fa86d54e400d53f496a1d0f0",
+    "split": "dev"
+  },
+  "notices": {
+    "annotations_sha256": "06c7e48969637ff15ed0e7aa9ce1a27ab567f791983f206235ef45cad0c3b8ec",
+    "count": 0,
+    "sha256": "1d304ef815467f28119fed14e0d140e76a830518801e9e56dc10182e7d911c63",
+    "split": "dev"
+  },
+  "pairs": {
+    "annotations_sha256": "ce49705be4f4d46300654301e3156c471634e3ced2114846ff3b545a5bcd182a",
+    "count": 10,
+    "sha256": "27f8625903b9bf1421515073270071210445051147c12869afd56c8cfafe3a28",
+    "split": "dev"
+  },
+  "seminar": {
+    "annotations_sha256": "1182c3c535080840c9b5c39f8264a9ba88cb60bb9709d37b5e619d14db1e147a",
+    "count": 10,
+    "sha256": "cd18f97b8f71d242c9b3b0143374f6a070f3e6429ddf5188fec2aeb49ae53c40",
+    "split": "held"
+  },
+  "sentences": {
+    "annotations_sha256": "557ba273ee355d9b895b57516a34c3394fc999818113f571120c84b8799b7914",
+    "count": 10,
+    "sha256": "f3f9185a5631bf9bf574ebf3e0ee292d8c7439ae9a0d57a77239b0286c5d135b",
+    "split": "dev"
+  },
+  "stacks": {
+    "annotations_sha256": "fa632e38455d2661698283c2ccaf4954a519556071bd2391a056123d6d306d35",
+    "count": 10,
+    "sha256": "193ec8af56be51863fe71609faba49f1091469aa2a55d7c07f582413f6b8d498",
+    "split": "dev"
+  },
+  "structures": {
+    "annotations_sha256": "f6fb49b550732cf926109266bb3a4bb1e67de9a968b8af3d7ff81632fb8d1629",
+    "count": 10,
+    "sha256": "873a9662d533eb4c0f340f4fb2b32a2638c5446ff70e74b4960040d63f818c26",
+    "split": "dev"
+  },
+  "turn": {
+    "annotations_sha256": "a0a94ee9f8b79ad6c4b4ba35555127098fa6dbc894a4d99792de0b54792cf067",
+    "count": 10,
+    "sha256": "21c61041a5ade8e9db6869d1812d04d4f92bb00cc90b0d6762eead7c3d230acb",
+    "split": "dev"
+  },
+  "workbook": {
+    "annotations_sha256": "926622bfac627885f5239cf3506666181c98721fbb5aab8346a3498743e49b50",
+    "count": 10,
+    "sha256": "505091aafdecc9f22987215a92736167026cee224fabf83a2af9dcd1c2c196af",
+    "split": "held"
+  }
+}
