@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 218" width="960" height="218" role="img" aria-labelledby="title desc">
+  <title id="title">One operator changes the meaning</title>
+  <desc id="desc">An illustration of DocProof pilot case register-1. The source says A minus B. The recognition model predicted A times B in both crop conditions.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#91afc7" stroke-opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="218" rx="18" fill="#102039"/>
+  <rect width="960" height="218" rx="18" fill="url(#grid)"/>
+  <path d="M380 105H576m-13-13 13 13-13 13" fill="none" stroke="#8ca4c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" letter-spacing="2">
+    <text x="212" y="40" fill="#79ead9">PDF SOURCE</text>
+    <text x="748" y="40" fill="#ffc076">OCR PREDICTION</text>
+  </g>
+  <g fill="#f8fafc" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="84" text-anchor="middle">
+    <text x="129" y="133">A</text><text x="291" y="133">B</text>
+    <text x="665" y="133">A</text><text x="827" y="133">B</text>
+  </g>
+  <rect x="178" y="69" width="68" height="72" rx="12" stroke="#60dcca" fill="#163f4d" stroke-width="2"/>
+  <rect x="714" y="69" width="68" height="72" rx="12" stroke="#ffc076" fill="#493736" stroke-width="2"/>
+  <path d="M193 105h38" stroke="#79ead9" stroke-width="6"/>
+  <circle cx="748" cy="105" r="6" fill="#ffc076"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#e2ebf6" text-anchor="middle">
+    <text x="212" y="185">Subtraction</text>
+    <text x="748" y="185">Multiplication</text>
+  </g>
+</svg>

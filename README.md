@@ -1,100 +1,99 @@
 # DocProof
 
-A local research project investigating whether reviewers can catch more mathematical transcription errors in STEM documents at a fixed review workload.
+**Trace a mathematical transcription back to the PDF it came from.**
 
-Phase 2A locates candidate mathematical regions using local PDF text, layout and path evidence. It also supports inspection, rendering and positioned text extraction. No OCR, formula recognition, verification, accessibility assessment or certification. Use permitted inputs in a trusted local folder. The native worker has a timeout but no OS sandbox.
+DocProof is a local Python research toolkit for finding equations in PDFs, extracting image crops and studying where mathematical OCR goes wrong. It keeps the original page coordinates, image hashes, crop warnings and candidate LaTeX together so reviewers can investigate a suspicious symbol.
 
-## Run on macOS
+[Quick start](#quick-start) · [Recognition pilot](#what-the-pilot-found) · [Command guide](docs/cli.md) · [Research roadmap](ROADMAP.md)
 
-From the repository root with Python 3.12 and [uv](https://docs.astral.sh/uv/getting-started/installation/) installed, run the following. The first sync may download packages. Activation is unnecessary.
+![In the DocProof pilot, the PDF showed A minus B. The OCR model predicted A times B.](docs/assets/operator-example.svg)
+
+In [pilot case `register-1`](docs/research/phase2b-results.json), the model turned a minus sign into a multiplication dot. It made the same mistake on a carefully prepared reference crop and an automatic crop. Both predictions looked plausible.
+
+For a blind or low-vision reader using a transcription, that one symbol changes the problem. **Which source evidence helps a reviewer catch more errors in the same amount of time?**
+
+## What you can do today
+
+| Task | Evidence you get |
+| --- | --- |
+| Inspect and render a PDF | Document SHA-256, page dimensions, rotation and a reproducible PNG |
+| Extract positioned text | Native character indices, glyph boxes, inferred reading order and overlays |
+| Locate candidate equations | Inline and display regions, source links and reasons for each proposal |
+| Compare crop boundaries | Fixed or adaptive margins, nearby characters and possible clipping or contamination |
+| Try local mathematical OCR | Candidate LaTeX, token IDs, model revision, image hashes and timing |
+| Reproduce the experiments | Authored fixtures, frozen protocols, paired predictions and reviewed errors |
+
+**Research status** · Recognition is experimental. DocProof does not yet verify mathematical correctness, generate MathML or certify accessibility. Formulas embedded in images or drawn entirely as paths can escape the PDF-native detector.
+
+## Quick start
+
+Tested on Apple Silicon macOS with Python 3.12 and [uv](https://docs.astral.sh/uv/getting-started/installation/). The demo uses a synthetic PDF with five equations. It needs no model weights, API key or TeX installation.
 
 ```sh
+git clone https://github.com/abishekgiri/docproof.git
+cd docproof
 uv sync --locked --no-editable --reinstall-package docproof --python 3.12
-.venv/bin/docproof
-.venv/bin/docproof --help
-.venv/bin/docproof --version
+
+# Generate the example files once. Existing outputs are protected.
+test -d outputs/fixtures || .venv/bin/python -m scripts.fixtures
+run=$(mktemp -d outputs/demo.XXXXXXXX)
+
+.venv/bin/docproof localize outputs/fixtures/math.pdf \
+  --page 1 --detector combined-v2 --adaptive \
+  --overlay "$run/regions.png" --crops-dir "$run/crops" \
+  --output "$run/evidence.json"
+
+printf 'Demo saved in %s\n' "$run"
 ```
 
-## Try a local example
+Start with **`regions.png`** to see the proposed boundaries. Compare **`crops/p1-c1.png`** with the first equation, then find `p1-c1` in **`evidence.json`** to inspect how DocProof chose the margins. The tested setup produced five crops.
 
-On a fresh checkout run `.venv/bin/python -m scripts.fixtures` once from the root. Skip generation if outputs/fixtures already exists. The generator refuses to overwrite files. Create a new directory for each run.
+### Optional CPU recognition
+
+Follow the [isolated environment and model setup](docs/research/phase2b.md#commands) for the pinned Pix2Text MFR 1.5 model (about 120 MB). Then try a single formula from the demo, using its output directory as `run`.
 
 ```sh
-mkdir -p outputs
-run=$(mktemp -d outputs/run.XXXXXXXX)
-.venv/bin/docproof inspect outputs/fixtures/math.pdf
-.venv/bin/docproof inspect outputs/fixtures/math.pdf --output "$run/document.json"
-.venv/bin/docproof render outputs/fixtures/math.pdf --page 1 --dpi 144 --output "$run/page.png"
+.venv/bin/python -m docproof.recognize "$run/crops/p1-c1.png" \
+  --model pix2text --output "$run/prediction.json"
 ```
 
-Inspect writes JSON to stdout or a new file. Render writes only the selected PNG to a new file and prints render evidence to stdout. Avoid shell redirects to existing paths because the shell can truncate them before the command starts. Use local filesystems that support hard links. Do not share outputs containing private filenames or page content.
+The recognizer runs locally in a separate worker. A successful prediction carries the status `RECOGNIZED_UNVERIFIED`. The PDF commands work independently of the recognition environment.
 
-Both accept `--max-pages` (20) and `--max-bytes` (20,000,000). Render requires a one-based page and accepts `--dpi` (144) and `--max-pixels` (16,000,000). Exit codes are 0 for success, 1 for processing or output errors and 2 for argument errors. See [PDF fundamentals](docs/learning/pdf.md) and [evidence schema](docs/architecture/prototype.md).
+## What the pilot found
 
-## Extract positioned text
+We compared the same recognizer on two versions of each expression. The reference crop used inspected boundaries. The automatic crop used the detector output unchanged, including clipped symbols and extra content.
 
-From the project root after installation, generate 17 synthetic examples, record measurements and inspect the right-column-first example. Use a new run directory each time.
+| Across 24 selected expressions | Reference crops | Automatic crops |
+| --- | ---: | ---: |
+| Crops available | 24/24 | 22/24 |
+| Exact matches after conservative whitespace normalization | 10/24 | 8/22 |
+| Judged faithful among available crops | 22/24 | 18/22 |
+| Judged faithful including missed detections | 22/24 | 18/24 |
 
-```sh
-mkdir -p outputs
-run=$(mktemp -d outputs/text.XXXXXXXX)
-.venv/bin/python -m scripts.evaluate_text "$run"
-pdf="$run/sources/columns.pdf"
-.venv/bin/docproof extract "$pdf"
-.venv/bin/docproof extract "$pdf" --page 1 --output "$run/text.json" --overlay "$run/boxes.png"
-cmp "$run/columns.json" "$run/text.json"
-```
+**Why the gap?** A nested fraction can be written several ways in LaTeX. A string comparison can reject a faithful transcription. In another example, clipping the bottom of a sum changed its lower limit from `j=0` to `1=0`. That single-character change earned a small edit distance despite changing the notation.
 
-Without --output, extract prints a small JSON summary. Full JSON includes raw text, native indices, glyph geometry when available, both orders, content observations and warnings. Omit --page for all pages. An overlay requires a single --page and uses the render DPI and pixel limits. Blue outlines mark character records, green indicates line candidates, burgundy numbers show inferred block order. Existing files are refused. Use separate new names. Both outputs are individually protected but a filesystem failure during the second write can leave the first file.
+These are observations from 14 self-authored documents. The same coding agent prepared the cases and reviewed the predictions. Independent human review is pending. The sample cannot establish accuracy on other documents.
 
-Text includes hidden material and can extend beyond the visible crop. Handle it like the original document. The default 20,000-record budget spans selected pages. Lower it with --max-chars or select a smaller subset by page. See [the text guide](docs/learning/text-extraction.md), [architecture](docs/architecture/prototype.md) and [measured results](docs/research/phase1b.md).
+[Read the pilot report](docs/research/phase2b.md) · [Inspect all predictions](docs/research/phase2b-results.json) · [Explore the crop study](docs/research/phase2a1.md)
 
-## Locate possible mathematics
+## Explore the project
 
-Run from the project root after installation. Use an existing permitted PDF or generate the synthetic data once with `.venv/bin/python -m scripts.math_cases` if outputs/math-v1 is absent. Generation refuses an existing directory.
+| If you want to… | Start here |
+| --- | --- |
+| Learn how PDF coordinates and glyphs work | [PDF fundamentals](docs/learning/pdf.md) · [Text extraction](docs/learning/text-extraction.md) |
+| Understand the detection rules | [Formula localization](docs/learning/math-localization.md) · [Adaptive cropping](docs/learning/adaptive-cropping.md) |
+| Follow an image through the model | [Recognition walkthrough](docs/learning/math-recognition.md) · [Model selection](docs/research/math-recognition-literature.md) |
+| Inspect or reproduce the research | [Architecture](docs/architecture/prototype.md) · [Evaluation protocol](docs/research/phase2b-protocol.md) · [Validation commands](docs/cli.md#validate-from-the-same-directory) |
+| See what comes next | [Roadmap](ROADMAP.md) · [Accessibility goals](docs/standards/accessibility.md) · [Development history](PROGRESS.md) |
 
-```sh
-run=$(mktemp -d outputs/math-run.XXXXXXXX)
-pdf=outputs/math-v1/stacks.pdf
-.venv/bin/docproof localize "$pdf"
-.venv/bin/docproof localize "$pdf" --page 1 --detector combined --output "$run/evidence.json" --overlay "$run/regions.png" --crops-dir "$run/crops"
-```
+The next proposed milestone is a bounded mathematical representation that preserves signs, grouping, scripts and limits through conversion to Presentation MathML.
 
-Omit --page for all pages. --overlay requires a one-based page. --output saves full JSON instead of the brief summary. --crops-dir must be a new directory separate from other outputs. Each PNG is named by page and proposal ID. --detector accepts combined (default), baseline, symbols, typography or spatial. --padding is 0–128 image pixels (default 10). --max-candidates lowers the per-page limit of 100. Existing --max-chars, --max-pages, --max-bytes, --dpi and --max-pixels apply. Resolution affects rendered artifacts only. Zero candidates never establishes absence. All reports and crops can expose private content.
+## Safety and privacy
 
-Read [the experiment](docs/research/phase2a.md), [annotation protocol](docs/research/math-annotation-guidelines.md), [literature](docs/research/math-localization-literature.md) and [learning guide](docs/learning/math-localization.md).
+Use permitted documents in a trusted local folder. Extracted text can include hidden content. Treat images and JSON reports as sensitive as the original PDF. Workers have timeouts and input limits but lack a complete operating-system sandbox. Never compile generated LaTeX without appropriate isolation.
 
-## Validate from the same directory
+## Help improve DocProof
 
-```sh
-uv pip check
-.venv/bin/python -m pytest -q
-.venv/bin/ruff check .
-.venv/bin/ruff format --check .
-.venv/bin/mypy src tests scripts
-```
+Found a formula that loses an exponent, merges with prose or changes a symbol? [Open an issue](https://github.com/abishekgiri/docproof/issues/new) with a small self-authored example, the command you ran and the result you expected. Keep private documents and identifying details out of public issues.
 
-See [setup](docs/setup.md), [learning notes](docs/learning/start.md), [decisions](DECISIONS.md), [research](docs/research/assessment.md), [architecture](docs/architecture/prototype.md), [accessibility](docs/standards/accessibility.md), [plan](PLANS.md), [roadmap](ROADMAP.md) and [progress](PROGRESS.md).
-
-## Phase 2A.1 experimental crops
-
-The original default remains combined-v1. Add --detector combined-v2 to opt into revised grouping. Add --adaptive to either combined detector to request scaled margins instead of --padding. Ask for crops or an overlay to trigger crop planning. These options use schema 2.1. No status establishes transcription quality. Use manually checked references for any later recognition study.
-
-```sh
-mkdir -p outputs
-run=$(mktemp -d outputs/adaptive.XXXXXXXX)
-.venv/bin/python -m scripts.corpus "$run/pages"
-.venv/bin/docproof localize "$run/pages/lecture.pdf" --page 1 --detector combined-v2 --adaptive --output "$run/page.json" --overlay "$run/page.png" --crops-dir "$run/crops"
-```
-
-The optional fixture step needs local pdfLaTeX with amsmath, amssymb, geometry and xcolor. Skip it if using an existing permitted PDF. Compile only the supplied trusted source. See [the full replay and decision](docs/research/phase2a1.md), [research](docs/research/localization-robustness-literature.md) and [worked examples](docs/learning/adaptive-cropping.md).
-
-## Experimental mathematical recognition · Phase 2B
-
-The frozen PDF CLI describes its original scope. Recognition runs separately through an optional local CPU worker. Follow [the setup, validation and replay instructions](docs/research/phase2b.md) first. After setup, from the repository root, use a permitted single-expression PNG.
-
-~~~sh
-.venv/bin/python -m docproof.recognize path/to/formula.png --model pix2text
-~~~
-
-Add --output with a new JSON path for evidence. --python and --model-dir select a trusted optional interpreter and pinned artifact folder. No model download on startup. A prediction is an unverified candidate. Never execute generated TeX. Use [the learning guide](docs/learning/math-recognition.md) and [reviewed pilot records](docs/research/phase2b-results.json) to understand the limitations.
+If you’re interested in reproducible math OCR and accessible STEM documents, **star DocProof** to bookmark the project.
