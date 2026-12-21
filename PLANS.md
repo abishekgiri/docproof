@@ -45,3 +45,11 @@ Rebuild and run the README suite. Run the text example in a new folder. Inspect 
 Start with a human-labeled inventory of inline and displayed candidate regions, including difficult pages and text-only negatives. Record source rights, hashes, page IDs, normalized boxes, presentation type and ambiguous labels. Freeze one-to-one matching at IoU ≥0.5 before tuning. Require a replayable local candidate baseline, region overlays, omission/duplicate counts and precision and recall by layout with explicit denominators. Include every in-scope reference even if no text was extracted. Preserve both evidence schemas and all regression tests. Review the evidence before recognition work. No performance threshold is implied.
 
 Phase 2A exit check uses the README validation commands, git diff --check, the freeze checksum and experiment replay in docs/research/phase2a.md. Review both IoU thresholds, critical components, neighboring content, unsupported cases and negative pages. Stop for review. The synthetic numeric gate passed. Proposed next step is a separate localization validation study on new manually annotated permitted documents. Predeclare a contamination tolerance and minimum acceptable strict overlap, include crowded inline and multiline examples, measure independent agreement, and confirm the 0.50 targets before authorizing recognition.
+
+## Phase 2A.1 review
+
+Phase 2A approved. Reproduce historical results, retire the old holdout, audit envelopes, freeze new families, compare four configurations, inspect failures and replay in a clean environment. Completed with a poster metadata repair recorded in [the report](docs/research/phase2a1.md). Stop here. Only after approval, compare reference and automatic crops on a small paired study. No additional detector tuning on these families.
+
+## Phase 2B review
+
+Restricted pilot approved in place of the larger preliminary baseline. Completed one CPU adapter, 24 authored references and 22 matched automatic inputs, two runs and error review. See [handoff](docs/research/phase2b.md). Stop. After approval only, plan a bounded representation study preserving notation and rejecting unsupported input.

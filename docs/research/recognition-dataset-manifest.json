@@ -1,0 +1,2787 @@
+[
+  {
+    "annotation_hash": "425e75280c2445d48bb128f9249a6714e2ef31097b709516bd1b69c864f8e2f1",
+    "automatic": {
+      "box": [
+        235.7565155029297,
+        689.925537109375,
+        260.9892578125,
+        697.9219360351562
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          7,
+          5,
+          2,
+          5
+        ],
+        "detected_pixels": [
+          472,
+          188,
+          522,
+          204
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c3.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [
+          [
+            "char",
+            72
+          ]
+        ],
+        "nearby_count": 1,
+        "page_clamped": false,
+        "pdf_box": [
+          232.5,
+          687.5,
+          262.0,
+          700.5
+        ],
+        "pixels": [
+          465,
+          183,
+          524,
+          209
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          7,
+          5,
+          7,
+          5
+        ],
+        "sha256": "9e25e2cebc5e8c9a6f4803b4e4feb270fc96dcb92c6c0a009c98961063c1f252",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c3",
+      "path": "lecture-2-B.png",
+      "warnings": []
+    },
+    "category": "algebra",
+    "document": "lecture",
+    "id": "lecture-2",
+    "label": {
+      "box": [
+        235.0,
+        690.0,
+        261.0,
+        698.5
+      ],
+      "complex": false,
+      "critical": {},
+      "id": "lecture-2",
+      "kind": "inline",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "h>0",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "lecture-2-A.png",
+      "pixels": [
+        470,
+        187,
+        522,
+        204
+      ],
+      "sha256": "99e59c1a7d99fc2d2a4cdf35c32dd1b7c7a9b790e08327747fc3b0897b6513f8",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "f27bb9c2203caa4e926cf8c3c4ea9bce21f040e320db8caf8ea4127df27257f4",
+    "automatic": {
+      "box": [
+        181.3280029296875,
+        460.0,
+        210.4759979248047,
+        469.4779968261719
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          9,
+          6,
+          1,
+          6
+        ],
+        "detected_pixels": [
+          363,
+          645,
+          421,
+          664
+        ],
+        "dpi": 144,
+        "em": 14.0,
+        "filename": "p1-c1.png",
+        "hit_count": 1,
+        "interference": [
+          [
+            "char",
+            24
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            24
+          ]
+        ],
+        "nearby_count": 1,
+        "page_clamped": false,
+        "pdf_box": [
+          177.0,
+          457.0,
+          211.0,
+          472.5
+        ],
+        "pixels": [
+          354,
+          639,
+          422,
+          670
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          9,
+          6,
+          9,
+          6
+        ],
+        "sha256": "99def6dbcd1d0de3a99a57a213c5c2ca0afffb1958fcaec913212b3f33f4c48d",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": []
+      },
+      "id": "p1-c1",
+      "path": "register-1-B.png",
+      "warnings": [
+        "identifier or subtraction"
+      ]
+    },
+    "category": "algebra",
+    "document": "register",
+    "id": "register-1",
+    "label": {
+      "box": [
+        181.0,
+        460.0,
+        211.0,
+        470.0
+      ],
+      "complex": false,
+      "critical": {},
+      "id": "register-1",
+      "kind": "inline",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "A-B",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/corpus.py manual",
+    "reference": {
+      "isolated_mask": true,
+      "path": "register-1-A.png",
+      "pixels": [
+        362,
+        644,
+        422,
+        664
+      ],
+      "sha256": "8e361022037f807225370f50ce59d5227dacc1b78483c96613eb424d3504e052",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "af8deb2ad108714998809a222225f34976a73006e951dde961de4c69b6f93c9b",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "0f64373dd918d2d3400b5d7322241bfbec1db9426124d0e8f81ec6f82c554b35",
+    "automatic": null,
+    "category": "algebra",
+    "document": "glossary",
+    "id": "glossary-11",
+    "label": {
+      "box": [
+        198.0,
+        647.5,
+        203.0,
+        652.5
+      ],
+      "complex": false,
+      "critical": {},
+      "id": "glossary-11",
+      "kind": "inline",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "v",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "glossary-11-A.png",
+      "pixels": [
+        396,
+        279,
+        406,
+        289
+      ],
+      "sha256": "46eb7617e09a80d375cd841a1d6348c441df530c555660a64422e5d2d79482a9",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "7f8c9103fd9ab55acc088fe43ad5ad7e6920f26fbb446326d70bdafea27e9ebb",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "55461f6757fcc200042a3f3d818d7b4172b2c9d0a83043925871ec037f8166e7",
+    "automatic": {
+      "box": [
+        320.3219909667969,
+        349.84600830078125,
+        344.3320007324219,
+        356.18798828125
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          5,
+          8,
+          5
+        ],
+        "detected_pixels": [
+          641,
+          872,
+          689,
+          884
+        ],
+        "dpi": 144,
+        "em": 14.0,
+        "filename": "p1-c4.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [],
+        "nearby_count": 0,
+        "page_clamped": false,
+        "pdf_box": [
+          316.5,
+          347.5,
+          348.5,
+          358.5
+        ],
+        "pixels": [
+          633,
+          867,
+          697,
+          889
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": false,
+        "requested": [
+          8,
+          5,
+          8,
+          5
+        ],
+        "sha256": "308fc773edffb4cdf1a4af594bda33ffa733738fba627f54155e316e1f0fdedd",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c4",
+      "path": "grid-4-B.png",
+      "warnings": []
+    },
+    "category": "algebra",
+    "document": "grid",
+    "id": "grid-4",
+    "label": {
+      "box": [
+        320.0,
+        349.5,
+        344.5,
+        356.5
+      ],
+      "complex": false,
+      "critical": {},
+      "id": "grid-4",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "a-r",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/corpus.py manual",
+    "reference": {
+      "isolated_mask": false,
+      "path": "grid-4-A.png",
+      "pixels": [
+        640,
+        871,
+        689,
+        885
+      ],
+      "sha256": "9d512d26d57c32e73216377844d1f90ae63ccda220d5b70e78121dc53ad25b02",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "df3b7347777b7e0019f83c4db464d161f6b1a25860b4fe08f7523f27cf507ccf",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "d71f9bbeca5e83016ac57bf3808b13cd73d7335be910e638caa06dea5b859f86",
+    "automatic": {
+      "box": [
+        119.68675994873047,
+        676.29052734375,
+        153.65769958496094,
+        685.7814331054688
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          6,
+          6,
+          8,
+          6
+        ],
+        "detected_pixels": [
+          239,
+          212,
+          307,
+          231
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c1.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [
+          [
+            "char",
+            42
+          ]
+        ],
+        "nearby_count": 1,
+        "page_clamped": false,
+        "pdf_box": [
+          116.5,
+          673.5,
+          157.5,
+          689.0
+        ],
+        "pixels": [
+          233,
+          206,
+          315,
+          237
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          6,
+          8,
+          6
+        ],
+        "sha256": "f7c12c6ea0287cef2a0ac491cb8c6d339d658eab9ce8643b7c56a94d1d1ddfea",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c1",
+      "path": "probability-1-B.png",
+      "warnings": []
+    },
+    "category": "algebra",
+    "document": "probability",
+    "id": "probability-1",
+    "label": {
+      "box": [
+        119.0,
+        676.0,
+        154.0,
+        686.0
+      ],
+      "complex": false,
+      "critical": {},
+      "id": "probability-1",
+      "kind": "inline",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "p=0.4",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "probability-1-A.png",
+      "pixels": [
+        238,
+        212,
+        308,
+        232
+      ],
+      "sha256": "ea444da763c8521c463e7e3c20f4fd5ff0db52a8619d4acad7bc7d54ddc6faa4",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "4ed41d24658ba85fa69a154d40c8c77dc19d1472baf7e5dd24fa0c22a31c697f",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "d79577306d4959bbd8c45dfb19a73b0f7ec919f883edc285de2c0e743356d36e",
+    "automatic": {
+      "box": [
+        271.4367980957031,
+        694.608642578125,
+        317.7240905761719,
+        705.5068359375
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          6,
+          8,
+          6
+        ],
+        "detected_pixels": [
+          543,
+          173,
+          635,
+          195
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c1.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [
+          [
+            "char",
+            43
+          ]
+        ],
+        "nearby_count": 1,
+        "page_clamped": false,
+        "pdf_box": [
+          267.5,
+          691.5,
+          321.5,
+          708.5
+        ],
+        "pixels": [
+          535,
+          167,
+          643,
+          201
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": false,
+        "requested": [
+          8,
+          6,
+          8,
+          6
+        ],
+        "sha256": "fd2d9e790440a18b86946ed8d295dbc7c4cd6e6a6071f00bce8e5ba9e565f9d0",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c1",
+      "path": "trig-1-B.png",
+      "warnings": []
+    },
+    "category": "algebra",
+    "document": "trig",
+    "id": "trig-1",
+    "label": {
+      "box": [
+        271.0,
+        694.5,
+        318.0,
+        706.0
+      ],
+      "complex": false,
+      "critical": {},
+      "id": "trig-1",
+      "kind": "display",
+      "medium": "text",
+      "number": [
+        321.0,
+        694.5,
+        339.0,
+        706.0
+      ]
+    },
+    "latex": "p=\\cos(t)",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "trig-1-A.png",
+      "pixels": [
+        542,
+        172,
+        636,
+        195
+      ],
+      "sha256": "01b819e137af3ea16973902a9b356cae4dac1450600a26faacf8d451dbec6c06",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "2b95086f0011ccf41f002b7d4b407869dc7530fbc22c85766eeb21d1d1469746",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "425e75280c2445d48bb128f9249a6714e2ef31097b709516bd1b69c864f8e2f1",
+    "automatic": {
+      "box": [
+        266.08837890625,
+        672.91845703125,
+        345.32568359375,
+        683.6181030273438
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          6,
+          6,
+          6
+        ],
+        "detected_pixels": [
+          532,
+          217,
+          691,
+          238
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c5.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [
+          [
+            "char",
+            83
+          ],
+          [
+            "char",
+            89
+          ]
+        ],
+        "nearby_count": 2,
+        "page_clamped": false,
+        "pdf_box": [
+          262.0,
+          670.0,
+          348.5,
+          686.5
+        ],
+        "pixels": [
+          524,
+          211,
+          697,
+          244
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          6,
+          8,
+          6
+        ],
+        "sha256": "5b2a087ca3e2fde10edeb188d65b75b753afb13e0ebff23a5a85e49134539735",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c5",
+      "path": "lecture-5-B.png",
+      "warnings": []
+    },
+    "category": "script",
+    "document": "lecture",
+    "id": "lecture-5",
+    "label": {
+      "box": [
+        265.5,
+        673.0,
+        345.5,
+        684.0
+      ],
+      "complex": false,
+      "critical": {
+        "exponent": [
+          297.5,
+          678.5,
+          302.0,
+          684.0
+        ]
+      },
+      "id": "lecture-5",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "v=3x^{2}-4x+1",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "lecture-5-A.png",
+      "pixels": [
+        531,
+        216,
+        691,
+        238
+      ],
+      "sha256": "7b46b64ac89bc2545c2cde66cb5b9dd2b0088b2e0714f3033efa8108c0cc30ed",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "1fe568fdd017adc1fc84f688b77b41638de7b375e94b6e9e0814a42ab308e735",
+    "automatic": null,
+    "category": "script",
+    "document": "chains",
+    "id": "chains-1",
+    "label": {
+      "box": [
+        177.0,
+        688.0,
+        186.5,
+        695.5
+      ],
+      "complex": false,
+      "critical": {},
+      "id": "chains-1",
+      "kind": "inline",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "u_i",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "chains-1-A.png",
+      "pixels": [
+        354,
+        193,
+        373,
+        208
+      ],
+      "sha256": "2cdc910761f5bee0cc94e0767cceab4492a9c1616f899ef1339be23c21eb0cbf",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "ab2935fdccb5f3e9a67627cd9b351bd2791edddc5a6112dc39e1214aff886e21",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "6e0b085ad4203e0f7ef272aaf9bf21178407d3c9f0ec133d165b754c6163af06",
+    "automatic": {
+      "box": [
+        264.6787414550781,
+        670.55908203125,
+        325.8804016113281,
+        681.3839111328125
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          6,
+          6,
+          6
+        ],
+        "detected_pixels": [
+          529,
+          221,
+          652,
+          243
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c4.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [
+          [
+            "char",
+            101
+          ]
+        ],
+        "nearby_count": 1,
+        "page_clamped": false,
+        "pdf_box": [
+          260.5,
+          667.5,
+          329.0,
+          684.5
+        ],
+        "pixels": [
+          521,
+          215,
+          658,
+          249
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          6,
+          8,
+          6
+        ],
+        "sha256": "8f611dd580a9849e52592aed767d826b4fcd8d85503a21fcd1673e221e77bdff",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c4",
+      "path": "errata-4-B.png",
+      "warnings": []
+    },
+    "category": "script",
+    "document": "errata",
+    "id": "errata-4",
+    "label": {
+      "box": [
+        264.0,
+        670.0,
+        326.0,
+        682.0
+      ],
+      "complex": false,
+      "critical": {
+        "index": [
+          268.0,
+          670.0,
+          272.5,
+          677.5
+        ]
+      },
+      "id": "errata-4",
+      "kind": "display",
+      "medium": "text",
+      "number": [
+        329.0,
+        671.0,
+        347.0,
+        682.5
+      ]
+    },
+    "latex": "b_{j}=b_{j-1}+2",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "errata-4-A.png",
+      "pixels": [
+        528,
+        220,
+        652,
+        244
+      ],
+      "sha256": "54ecc9e51257cb7e9ed29658806578712ccc281f5fef236c55e0a842b220d890",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "ebfbcec9b9943bdf04c7f4fdff94d98d20a562361ecfcca86cae73f97a59a33c",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "d23c7ad09c8bdc1228fa0bc8323ab8ee693a910ebd7f1eae3dc2bdd6ec75e80c",
+    "automatic": {
+      "box": [
+        82.52200317382812,
+        444.7659912109375,
+        145.31199645996094,
+        457.1679992675781
+      ],
+      "complete": false,
+      "crop": {
+        "actual": [
+          13,
+          8,
+          13,
+          8
+        ],
+        "detected_pixels": [
+          165,
+          670,
+          291,
+          694
+        ],
+        "dpi": 144,
+        "em": 18.0,
+        "filename": "p1-c1.png",
+        "hit_count": 1,
+        "interference": [
+          [
+            "char",
+            13
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            13
+          ]
+        ],
+        "nearby_count": 1,
+        "page_clamped": false,
+        "pdf_box": [
+          76.0,
+          441.0,
+          152.0,
+          461.0
+        ],
+        "pixels": [
+          152,
+          662,
+          304,
+          702
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": false,
+        "requested": [
+          13,
+          8,
+          13,
+          8
+        ],
+        "sha256": "8ab23724c48451818f10868fec796f1d789471da387cb71ae06b8d7c3c609d46",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "char",
+            13
+          ]
+        ]
+      },
+      "id": "p1-c1",
+      "path": "lab-1-B.png",
+      "warnings": []
+    },
+    "category": "script",
+    "document": "lab",
+    "id": "lab-1",
+    "label": {
+      "box": [
+        82.0,
+        444.5,
+        153.5,
+        463.0
+      ],
+      "complex": false,
+      "critical": {
+        "decimal": [
+          125.5,
+          444.5,
+          145.5,
+          457.5
+        ],
+        "exponent": [
+          148.0,
+          455.0,
+          153.5,
+          463.0
+        ],
+        "minus": [
+          116.0,
+          448.0,
+          122.0,
+          450.0
+        ]
+      },
+      "id": "lab-1",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "u=-1.5^{2}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/corpus.py manual",
+    "reference": {
+      "isolated_mask": false,
+      "path": "lab-1-A.png",
+      "pixels": [
+        164,
+        658,
+        307,
+        695
+      ],
+      "sha256": "9f4fbd0f59f7318e506e30abe1ee7c9977ad1010bcf398e0f02eafc14b70eede",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "6b82254d3f34cf979acefef227f54c85f6f7767a93eaa4ae979a27fe72708528",
+    "uncertainty": "script grouping inferred"
+  },
+  {
+    "annotation_hash": "425e75280c2445d48bb128f9249a6714e2ef31097b709516bd1b69c864f8e2f1",
+    "automatic": {
+      "box": [
+        267.8529968261719,
+        621.0409545898438,
+        344.1470031738281,
+        644.1947631835938
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "detected_pixels": [
+          536,
+          296,
+          688,
+          342
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c6.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [],
+        "nearby_count": 0,
+        "page_clamped": false,
+        "pdf_box": [
+          264.0,
+          616.0,
+          348.0,
+          649.0
+        ],
+        "pixels": [
+          528,
+          286,
+          696,
+          352
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": false,
+        "requested": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "sha256": "ec0bb2f0fefb8adc38e3f3b287da856421b6acb435c1213b404eea231f46f24b",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c6",
+      "path": "lecture-6-B.png",
+      "warnings": []
+    },
+    "category": "fraction",
+    "document": "lecture",
+    "id": "lecture-6",
+    "label": {
+      "box": [
+        268.0,
+        620.5,
+        344.0,
+        644.5
+      ],
+      "complex": true,
+      "critical": {
+        "denominator": [
+          303.0,
+          620.5,
+          309.0,
+          629.0
+        ],
+        "numerator": [
+          268.5,
+          633.0,
+          342.5,
+          644.5
+        ]
+      },
+      "id": "lecture-6",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\frac{f(x+h)-f(x)}{h}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "lecture-6-A.png",
+      "pixels": [
+        536,
+        295,
+        688,
+        343
+      ],
+      "sha256": "5ee53f8f14f67556fc24f1c33c21e1b2978719fb772aa3ed6169c276c7ced3e6",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "f998b41933fed05b7f7f03739d5c510e16e632f54c973b89cac10412c59cf279",
+    "automatic": {
+      "box": [
+        287.1809997558594,
+        679.8640747070312,
+        324.8190002441406,
+        707.3234252929688
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          7,
+          9,
+          7,
+          9
+        ],
+        "detected_pixels": [
+          574,
+          169,
+          650,
+          224
+        ],
+        "dpi": 144,
+        "em": 9.439599752426147,
+        "filename": "p1-c1.png",
+        "hit_count": 1,
+        "interference": [
+          [
+            "char",
+            47
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            47
+          ]
+        ],
+        "nearby_count": 1,
+        "page_clamped": false,
+        "pdf_box": [
+          283.5,
+          675.5,
+          328.5,
+          712.0
+        ],
+        "pixels": [
+          567,
+          160,
+          657,
+          233
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": false,
+        "requested": [
+          7,
+          9,
+          7,
+          9
+        ],
+        "sha256": "b0bedd27977e9ed3e72b05b02ce0d8b7f119fcacb6df9fa5575349d81826eee9",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "char",
+            47
+          ]
+        ]
+      },
+      "id": "p1-c1",
+      "path": "rational-1-B.png",
+      "warnings": []
+    },
+    "category": "fraction",
+    "document": "rational",
+    "id": "rational-1",
+    "label": {
+      "box": [
+        287.5,
+        679.5,
+        324.5,
+        707.5
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "rational-1",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\frac{1}{1+\\frac{2}{x+3}}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "rational-1-A.png",
+      "pixels": [
+        575,
+        169,
+        649,
+        225
+      ],
+      "sha256": "d4e8d894925ef761992dce11cb75047a680f487a88f4697a86054b4e6f9ba394",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "f998b41933fed05b7f7f03739d5c510e16e632f54c973b89cac10412c59cf279",
+    "automatic": {
+      "box": [
+        293.697998046875,
+        651.7484741210938,
+        318.302001953125,
+        675.9528198242188
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          7,
+          7,
+          7,
+          10
+        ],
+        "detected_pixels": [
+          587,
+          232,
+          637,
+          281
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c2.png",
+        "hit_count": 2,
+        "interference": [
+          [
+            "char",
+            63
+          ],
+          [
+            "path",
+            9
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            42
+          ],
+          [
+            "char",
+            43
+          ],
+          [
+            "char",
+            44
+          ],
+          [
+            "char",
+            63
+          ],
+          [
+            "path",
+            9
+          ]
+        ],
+        "nearby_count": 5,
+        "page_clamped": false,
+        "pdf_box": [
+          290.0,
+          646.5,
+          322.0,
+          679.5
+        ],
+        "pixels": [
+          580,
+          225,
+          644,
+          291
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          7,
+          10,
+          7,
+          10
+        ],
+        "sha256": "85f378086ee8c63909454a77321438180386db0719a452b55d334c773b1ec310",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "char",
+            42
+          ],
+          [
+            "char",
+            44
+          ],
+          [
+            "char",
+            63
+          ],
+          [
+            "path",
+            9
+          ]
+        ]
+      },
+      "id": "p1-c2",
+      "path": "rational-2-B.png",
+      "warnings": [
+        "inferred fraction membership"
+      ]
+    },
+    "category": "fraction",
+    "document": "rational",
+    "id": "rational-2",
+    "label": {
+      "box": [
+        294.0,
+        651.5,
+        318.0,
+        676.0
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "rational-2",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\frac{\\frac{a}{b}}{c+d}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "rational-2-A.png",
+      "pixels": [
+        588,
+        232,
+        636,
+        281
+      ],
+      "sha256": "520515c8bc2ba02ee4f6f9a2a89170cb9a99c7a11c850fbdde9782350168305c",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "1278f3716acb7293e7a0feca1ffd8e0bc690254f2a5aea48f5f2674e99dab691",
+    "automatic": {
+      "box": [
+        272.92999267578125,
+        659.4046020507812,
+        339.07000732421875,
+        684.2448120117188
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          8,
+          8,
+          6
+        ],
+        "detected_pixels": [
+          546,
+          216,
+          678,
+          265
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c4.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [
+          [
+            "char",
+            73
+          ],
+          [
+            "char",
+            109
+          ]
+        ],
+        "nearby_count": 2,
+        "page_clamped": false,
+        "pdf_box": [
+          269.0,
+          656.5,
+          343.0,
+          688.0
+        ],
+        "pixels": [
+          538,
+          208,
+          686,
+          271
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "sha256": "942b91c0081755bb5f9977b970a61d2aaa0d2c86eb921cca431551ae7721e405",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c4",
+      "path": "quadrature-4-B.png",
+      "warnings": []
+    },
+    "category": "fraction",
+    "document": "quadrature",
+    "id": "quadrature-4",
+    "label": {
+      "box": [
+        273.0,
+        659.0,
+        339.0,
+        684.5
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "quadrature-4",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\frac{f(x_1)-f(x_0)}{x_1-x_0}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "quadrature-4-A.png",
+      "pixels": [
+        546,
+        215,
+        678,
+        266
+      ],
+      "sha256": "f9613f3d0a516e894029742706beffd61952307ddba5178222e3a1e077c00b2e",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "e7580ce23da4638f48671cab52368c9b208cdb8047b72db466f83069f9c0b58a",
+    "automatic": {
+      "box": [
+        150.0009307861328,
+        620.4619750976562,
+        207.5248260498047,
+        647.3480834960938
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          3,
+          10,
+          8,
+          4
+        ],
+        "detected_pixels": [
+          300,
+          289,
+          415,
+          343
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c5.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [
+          [
+            "char",
+            152
+          ],
+          [
+            "char",
+            153
+          ],
+          [
+            "char",
+            154
+          ],
+          [
+            "char",
+            155
+          ],
+          [
+            "char",
+            156
+          ],
+          [
+            "char",
+            157
+          ]
+        ],
+        "nearby_count": 6,
+        "page_clamped": false,
+        "pdf_box": [
+          148.5,
+          618.5,
+          211.5,
+          652.5
+        ],
+        "pixels": [
+          297,
+          279,
+          423,
+          347
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "sha256": "73b55c0fe3cdd7fd0789d9b6697ea21fbecb4684aabbbec8e3a3b3942b76cf00",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c5",
+      "path": "energy-3-B.png",
+      "warnings": [
+        "inferred font grouping"
+      ]
+    },
+    "category": "operator",
+    "document": "energy",
+    "id": "energy-3",
+    "label": {
+      "box": [
+        149.5,
+        620.5,
+        208.0,
+        647.5
+      ],
+      "complex": true,
+      "critical": {
+        "lower": [
+          155.5,
+          620.5,
+          166.0,
+          626.0
+        ],
+        "upper": [
+          160.5,
+          642.0,
+          164.0,
+          647.5
+        ]
+      },
+      "id": "energy-3",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\int_{-1}^{1} u(x)^2\\,dx",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "energy-3-A.png",
+      "pixels": [
+        299,
+        289,
+        416,
+        343
+      ],
+      "sha256": "4f4a57a300267e7625e3b6590910d5f28f923e03447aea6df29d96f468cfadeb",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "c2477547627b702af7d0eb8c0995146aad3036ecf2fe039338e8e67f8cb7dcf1",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "1fe568fdd017adc1fc84f688b77b41638de7b375e94b6e9e0814a42ab308e735",
+    "automatic": {
+      "box": [
+        409.4678649902344,
+        647.6390991210938,
+        466.8157043457031,
+        669.687744140625
+      ],
+      "complete": false,
+      "crop": {
+        "actual": [
+          8,
+          10,
+          8,
+          9
+        ],
+        "detected_pixels": [
+          819,
+          245,
+          934,
+          289
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c5.png",
+        "hit_count": 2,
+        "interference": [
+          [
+            "char",
+            217
+          ],
+          [
+            "char",
+            219
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            217
+          ],
+          [
+            "char",
+            218
+          ],
+          [
+            "char",
+            219
+          ]
+        ],
+        "nearby_count": 3,
+        "page_clamped": false,
+        "pdf_box": [
+          405.5,
+          643.0,
+          471.0,
+          674.5
+        ],
+        "pixels": [
+          811,
+          235,
+          942,
+          298
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "sha256": "cb5f2f09c47920cf9b6b09ec7888bc62716dd51ba03deabc6c503b5709b38d49",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "char",
+            217
+          ],
+          [
+            "char",
+            219
+          ]
+        ]
+      },
+      "id": "p1-c5",
+      "path": "chains-7-B.png",
+      "warnings": [
+        "inferred font grouping"
+      ]
+    },
+    "category": "operator",
+    "document": "chains",
+    "id": "chains-7",
+    "label": {
+      "box": [
+        407.5,
+        637.5,
+        467.0,
+        669.5
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "chains-7",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\prod_{j=1}^{n}(1+q w_j)",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "chains-7-A.png",
+      "pixels": [
+        815,
+        245,
+        934,
+        309
+      ],
+      "sha256": "f214d08ed073844b5fec0922f9d0f9cacb80feeb913363b6ac6962f418cb3737",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "ab2935fdccb5f3e9a67627cd9b351bd2791edddc5a6112dc39e1214aff886e21",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "1278f3716acb7293e7a0feca1ffd8e0bc690254f2a5aea48f5f2674e99dab691",
+    "automatic": {
+      "box": [
+        281.4789123535156,
+        569.4881591796875,
+        330.0149841308594,
+        593.40283203125
+      ],
+      "complete": false,
+      "crop": {
+        "actual": [
+          8,
+          10,
+          8,
+          9
+        ],
+        "detected_pixels": [
+          563,
+          397,
+          660,
+          445
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c7.png",
+        "hit_count": 3,
+        "interference": [
+          [
+            "char",
+            131
+          ],
+          [
+            "char",
+            156
+          ],
+          [
+            "char",
+            158
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            131
+          ],
+          [
+            "char",
+            156
+          ],
+          [
+            "char",
+            157
+          ],
+          [
+            "char",
+            158
+          ]
+        ],
+        "nearby_count": 4,
+        "page_clamped": false,
+        "pdf_box": [
+          277.5,
+          565.0,
+          334.0,
+          598.5
+        ],
+        "pixels": [
+          555,
+          387,
+          668,
+          454
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "sha256": "f71efddc91f720065812e2c0255a05cdba15a975ff74b29528abe20a26064e63",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "char",
+            131
+          ],
+          [
+            "char",
+            156
+          ],
+          [
+            "char",
+            158
+          ]
+        ]
+      },
+      "id": "p1-c7",
+      "path": "quadrature-7-B.png",
+      "warnings": [
+        "inferred font grouping"
+      ]
+    },
+    "category": "operator",
+    "document": "quadrature",
+    "id": "quadrature-7",
+    "label": {
+      "box": [
+        280.5,
+        559.5,
+        330.0,
+        593.5
+      ],
+      "complex": true,
+      "critical": {
+        "lower": [
+          280.5,
+          559.5,
+          296.0,
+          567.0
+        ],
+        "upper": [
+          286.5,
+          588.0,
+          291.0,
+          593.5
+        ]
+      },
+      "id": "quadrature-7",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\sum_{j=0}^{4} h f(jh)",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "quadrature-7-A.png",
+      "pixels": [
+        561,
+        397,
+        660,
+        465
+      ],
+      "sha256": "29a6ef71e451cff47df03fd40b264147f1db557b0b465bb3a929d2ac708aa142",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "d79577306d4959bbd8c45dfb19a73b0f7ec919f883edc285de2c0e743356d36e",
+    "automatic": {
+      "box": [
+        273.7079162597656,
+        577.9275512695312,
+        338.5411682128906,
+        604.9730834960938
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          10,
+          8,
+          7
+        ],
+        "detected_pixels": [
+          547,
+          374,
+          677,
+          428
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c6.png",
+        "hit_count": 2,
+        "interference": [
+          [
+            "char",
+            112
+          ],
+          [
+            "char",
+            114
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            112
+          ],
+          [
+            "char",
+            114
+          ],
+          [
+            "char",
+            149
+          ],
+          [
+            "char",
+            154
+          ],
+          [
+            "char",
+            155
+          ]
+        ],
+        "nearby_count": 5,
+        "page_clamped": false,
+        "pdf_box": [
+          269.5,
+          574.5,
+          342.5,
+          610.0
+        ],
+        "pixels": [
+          539,
+          364,
+          685,
+          435
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "sha256": "8f721a32fd61af26f93b990c33ae8f79c5830e7d0af057b1bdcaa64cd7fbb138",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "char",
+            112
+          ],
+          [
+            "char",
+            114
+          ]
+        ]
+      },
+      "id": "p1-c6",
+      "path": "trig-6-B.png",
+      "warnings": [
+        "inferred font grouping"
+      ]
+    },
+    "category": "operator",
+    "document": "trig",
+    "id": "trig-6",
+    "label": {
+      "box": [
+        273.0,
+        577.5,
+        338.5,
+        605.0
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "trig-6",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\int_0^{2\\pi}\\cos^2(t)\\,dt",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "trig-6-A.png",
+      "pixels": [
+        546,
+        374,
+        677,
+        429
+      ],
+      "sha256": "358d1ac95f997d0f0cbc2a6b2cdf16be908ec46bac09da743c1880b47ac68ba4",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "2b95086f0011ccf41f002b7d4b407869dc7530fbc22c85766eeb21d1d1469746",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "d23c7ad09c8bdc1228fa0bc8323ab8ee693a910ebd7f1eae3dc2bdd6ec75e80c",
+    "automatic": {
+      "box": [
+        350.17999267578125,
+        275.3340148925781,
+        393.18798828125,
+        292.5060119628906
+      ],
+      "complete": false,
+      "crop": {
+        "actual": [
+          11,
+          9,
+          11,
+          9
+        ],
+        "detected_pixels": [
+          700,
+          999,
+          786,
+          1033
+        ],
+        "dpi": 144,
+        "em": 14.0,
+        "filename": "p1-c4.png",
+        "hit_count": 1,
+        "interference": [
+          [
+            "path",
+            13
+          ]
+        ],
+        "nearby": [
+          [
+            "path",
+            13
+          ]
+        ],
+        "nearby_count": 1,
+        "page_clamped": false,
+        "pdf_box": [
+          344.5,
+          271.0,
+          398.5,
+          297.0
+        ],
+        "pixels": [
+          689,
+          990,
+          797,
+          1042
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": false,
+        "requested": [
+          11,
+          9,
+          11,
+          9
+        ],
+        "sha256": "60e50b7f85544cc6b463f1bf679dd38690831e500603d33e9b26daf9c641b602",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "path",
+            13
+          ]
+        ]
+      },
+      "id": "p1-c4",
+      "path": "lab-4-B.png",
+      "warnings": []
+    },
+    "category": "radical",
+    "document": "lab",
+    "id": "lab-4",
+    "label": {
+      "box": [
+        349.5,
+        275.0,
+        402.0,
+        292.5
+      ],
+      "complex": false,
+      "critical": {
+        "radical": [
+          349.5,
+          275.0,
+          360.0,
+          292.5
+        ],
+        "roof": [
+          360.0,
+          289.5,
+          402.0,
+          290.5
+        ]
+      },
+      "id": "lab-4",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\sqrt{x+1}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/corpus.py manual",
+    "reference": {
+      "isolated_mask": false,
+      "path": "lab-4-A.png",
+      "pixels": [
+        699,
+        999,
+        804,
+        1034
+      ],
+      "sha256": "1023f0662d3c0d2739e6298248ba20d35210831b37f6c7f8bf8f496e9fb10a26",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "6b82254d3f34cf979acefef227f54c85f6f7767a93eaa4ae979a27fe72708528",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "f998b41933fed05b7f7f03739d5c510e16e632f54c973b89cac10412c59cf279",
+    "automatic": {
+      "box": [
+        286.1409912109375,
+        621.13916015625,
+        325.8590087890625,
+        647.9130859375
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          6,
+          8,
+          9
+        ],
+        "detected_pixels": [
+          572,
+          288,
+          652,
+          342
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c3.png",
+        "hit_count": 1,
+        "interference": [
+          [
+            "char",
+            87
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            53
+          ],
+          [
+            "char",
+            55
+          ],
+          [
+            "char",
+            57
+          ],
+          [
+            "char",
+            83
+          ],
+          [
+            "char",
+            87
+          ]
+        ],
+        "nearby_count": 5,
+        "page_clamped": false,
+        "pdf_box": [
+          282.0,
+          616.5,
+          330.0,
+          651.0
+        ],
+        "pixels": [
+          564,
+          282,
+          660,
+          351
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "sha256": "d35f87cec41bdbbe779f2b9a2b74882c36b2715c07e9ddd99d5539688ff5677e",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "char",
+            87
+          ]
+        ]
+      },
+      "id": "p1-c3",
+      "path": "rational-3-B.png",
+      "warnings": [
+        "inferred fraction membership"
+      ]
+    },
+    "category": "radical",
+    "document": "rational",
+    "id": "rational-3",
+    "label": {
+      "box": [
+        286.5,
+        621.0,
+        325.5,
+        648.0
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "rational-3",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\frac{x^2+1}{\\sqrt{1+x^4}}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "rational-3-A.png",
+      "pixels": [
+        573,
+        288,
+        651,
+        342
+      ],
+      "sha256": "21593edc1ee6f073e1e39cd78c14633f479babf2569b6e6bcd572a2b7de25dbb",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "1278f3716acb7293e7a0feca1ffd8e0bc690254f2a5aea48f5f2674e99dab691",
+    "automatic": {
+      "box": [
+        268.8369140625,
+        598.1154174804688,
+        343.37420654296875,
+        624.4428100585938
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          7,
+          8,
+          10
+        ],
+        "detected_pixels": [
+          538,
+          335,
+          687,
+          388
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c6.png",
+        "hit_count": 1,
+        "interference": [
+          [
+            "char",
+            153
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            119
+          ],
+          [
+            "char",
+            120
+          ],
+          [
+            "char",
+            121
+          ],
+          [
+            "char",
+            153
+          ]
+        ],
+        "nearby_count": 4,
+        "page_clamped": false,
+        "pdf_box": [
+          265.0,
+          593.0,
+          347.5,
+          628.0
+        ],
+        "pixels": [
+          530,
+          328,
+          695,
+          398
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "sha256": "30bcee18f2a7c0f7e9cedeebe65564f85dc35d73445f9efd43ce45492b8c18af",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "char",
+            119
+          ],
+          [
+            "char",
+            121
+          ],
+          [
+            "char",
+            153
+          ]
+        ]
+      },
+      "id": "p1-c6",
+      "path": "quadrature-6-B.png",
+      "warnings": [
+        "inferred font grouping"
+      ]
+    },
+    "category": "radical",
+    "document": "quadrature",
+    "id": "quadrature-6",
+    "label": {
+      "box": [
+        268.5,
+        597.5,
+        344.0,
+        624.5
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "quadrature-6",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\int_{x_0}^{x_1}\\sqrt{4-y^2}\\,dy",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "quadrature-6-A.png",
+      "pixels": [
+        537,
+        335,
+        688,
+        389
+      ],
+      "sha256": "15d1e8d967c63c2cc65f5da97ac0473803528bddf3d2fb1691bc1c51f61b416c",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "1c174a1da3ba3009fd53c129721f5492ab2b7ef56d23bb820d0bc07da90c0fa1",
+    "automatic": {
+      "box": [
+        279.28778076171875,
+        637.7716674804688,
+        332.70257568359375,
+        666.4402465820312
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          9,
+          7,
+          3,
+          9
+        ],
+        "detected_pixels": [
+          559,
+          251,
+          665,
+          308
+        ],
+        "dpi": 144,
+        "em": 11.9552001953125,
+        "filename": "p1-c2.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [
+          [
+            "char",
+            36
+          ],
+          [
+            "char",
+            82
+          ],
+          [
+            "char",
+            83
+          ],
+          [
+            "char",
+            85
+          ],
+          [
+            "char",
+            89
+          ],
+          [
+            "char",
+            90
+          ]
+        ],
+        "nearby_count": 6,
+        "page_clamped": false,
+        "pdf_box": [
+          275.0,
+          633.5,
+          334.0,
+          670.0
+        ],
+        "pixels": [
+          550,
+          244,
+          668,
+          317
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          9,
+          11,
+          9,
+          11
+        ],
+        "sha256": "c650e76afddf1209921e284ceaea5824e8d43e4516252714a86f8d8ba0f2d359",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c2",
+      "path": "switching-2-B.png",
+      "warnings": [
+        "inferred font grouping"
+      ]
+    },
+    "category": "structure",
+    "document": "switching",
+    "id": "switching-2",
+    "label": {
+      "box": [
+        278.5,
+        637.5,
+        333.0,
+        666.5
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "switching-2",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\begin{bmatrix}1&-2&4\\\\0&3&5\\end{bmatrix}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "switching-2-A.png",
+      "pixels": [
+        557,
+        251,
+        666,
+        309
+      ],
+      "sha256": "e05fa31586727f760e2d08476d44ed4b3051b3d23414e316fd58810ad94c41a9",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "ec0b55968972d5d579ff289d0c83e06b6c66e4bdff3baa27dc55f734e50a37bf",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "cb61043428b34f421bbbf52082df547556ed5a838d3b43ac2fc6478919de7c31",
+    "automatic": {
+      "box": [
+        259.32562255859375,
+        611.418701171875,
+        351.1970520019531,
+        644.1241455078125
+      ],
+      "complete": true,
+      "crop": {
+        "actual": [
+          8,
+          8,
+          8,
+          10
+        ],
+        "detected_pixels": [
+          519,
+          296,
+          702,
+          361
+        ],
+        "dpi": 144,
+        "em": 10.909099578857422,
+        "filename": "p1-c3.png",
+        "hit_count": 1,
+        "interference": [
+          [
+            "char",
+            104
+          ]
+        ],
+        "nearby": [
+          [
+            "char",
+            49
+          ],
+          [
+            "char",
+            62
+          ],
+          [
+            "char",
+            104
+          ]
+        ],
+        "nearby_count": 3,
+        "page_clamped": false,
+        "pdf_box": [
+          255.5,
+          606.5,
+          355.0,
+          648.0
+        ],
+        "pixels": [
+          511,
+          288,
+          710,
+          371
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "nonmember bounds intersect crop",
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          8,
+          10,
+          8,
+          10
+        ],
+        "sha256": "f423bd1360d111a5c3a92e5b6ac6204c373f8486aefbbcd457518559e1b8a1e2",
+        "status": "POSSIBLE_CONTAMINATION",
+        "uncertain_elements": [
+          [
+            "char",
+            104
+          ]
+        ]
+      },
+      "id": "p1-c3",
+      "path": "matrix-3-B.png",
+      "warnings": [
+        "inferred font grouping"
+      ]
+    },
+    "category": "structure",
+    "document": "matrix",
+    "id": "matrix-3",
+    "label": {
+      "box": [
+        258.5,
+        611.0,
+        351.5,
+        644.0
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "matrix-3",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "g(x)=\\begin{cases}2x&x<0\\\\x^2&x\\ge0\\end{cases}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "matrix-3-A.png",
+      "pixels": [
+        517,
+        296,
+        703,
+        362
+      ],
+      "sha256": "96aa4a28abe79c9ff84d29d67d4701eab5997af81a7d26993e83ea15226fe43a",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "8abf25f6446e9257587653bd4b76a5d85491d18660795da33be101bca0257885",
+    "uncertainty": "single annotator"
+  },
+  {
+    "annotation_hash": "1c174a1da3ba3009fd53c129721f5492ab2b7ef56d23bb820d0bc07da90c0fa1",
+    "automatic": {
+      "box": [
+        264.2850646972656,
+        606.1544799804688,
+        346.95526123046875,
+        632.9664306640625
+      ],
+      "complete": false,
+      "crop": {
+        "actual": [
+          9,
+          9,
+          9,
+          11
+        ],
+        "detected_pixels": [
+          529,
+          318,
+          694,
+          372
+        ],
+        "dpi": 144,
+        "em": 11.9552001953125,
+        "filename": "p1-c3.png",
+        "hit_count": 0,
+        "interference": [],
+        "nearby": [
+          [
+            "char",
+            59
+          ],
+          [
+            "char",
+            75
+          ]
+        ],
+        "nearby_count": 2,
+        "page_clamped": false,
+        "pdf_box": [
+          260.0,
+          600.5,
+          351.5,
+          637.5
+        ],
+        "pixels": [
+          520,
+          309,
+          703,
+          383
+        ],
+        "policy": "size and font scaled with line allowance",
+        "reasons": [
+          "uncertain mapping, grouping or component extent"
+        ],
+        "reduced_for_neighbors": true,
+        "requested": [
+          9,
+          11,
+          9,
+          11
+        ],
+        "sha256": "d0d4182bdacae237735b0e82045a4ee779053bac8f1aae712b7d5cc82fe80607",
+        "status": "AMBIGUOUS_BOUNDARY",
+        "uncertain_elements": []
+      },
+      "id": "p1-c3",
+      "path": "switching-3-B.png",
+      "warnings": []
+    },
+    "category": "structure",
+    "document": "switching",
+    "id": "switching-3",
+    "label": {
+      "box": [
+        264.0,
+        590.0,
+        347.5,
+        633.0
+      ],
+      "complex": true,
+      "critical": {},
+      "id": "switching-3",
+      "kind": "display",
+      "medium": "text",
+      "number": null
+    },
+    "latex": "\\begin{aligned}z&=F(2)+F(0)\\\\&=4+0\\\\&=4\\end{aligned}",
+    "page": 1,
+    "page_index": 0,
+    "provenance": "scripts/notes.tex",
+    "reference": {
+      "isolated_mask": false,
+      "path": "switching-3-A.png",
+      "pixels": [
+        528,
+        318,
+        695,
+        404
+      ],
+      "sha256": "2be096017cf92778fa2578237830ea39240d1c2e2e13c2f2dbf90d0d6fdf4420",
+      "white_border": 4
+    },
+    "review": "agent visual review, human pending",
+    "sha256": "ec0b55968972d5d579ff289d0c83e06b6c66e4bdff3baa27dc55f734e50a37bf",
+    "uncertainty": "single annotator"
+  }
+]

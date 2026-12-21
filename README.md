@@ -75,3 +75,26 @@ uv pip check
 ```
 
 See [setup](docs/setup.md), [learning notes](docs/learning/start.md), [decisions](DECISIONS.md), [research](docs/research/assessment.md), [architecture](docs/architecture/prototype.md), [accessibility](docs/standards/accessibility.md), [plan](PLANS.md), [roadmap](ROADMAP.md) and [progress](PROGRESS.md).
+
+## Phase 2A.1 experimental crops
+
+The original default remains combined-v1. Add --detector combined-v2 to opt into revised grouping. Add --adaptive to either combined detector to request scaled margins instead of --padding. Ask for crops or an overlay to trigger crop planning. These options use schema 2.1. No status establishes transcription quality. Use manually checked references for any later recognition study.
+
+```sh
+mkdir -p outputs
+run=$(mktemp -d outputs/adaptive.XXXXXXXX)
+.venv/bin/python -m scripts.corpus "$run/pages"
+.venv/bin/docproof localize "$run/pages/lecture.pdf" --page 1 --detector combined-v2 --adaptive --output "$run/page.json" --overlay "$run/page.png" --crops-dir "$run/crops"
+```
+
+The optional fixture step needs local pdfLaTeX with amsmath, amssymb, geometry and xcolor. Skip it if using an existing permitted PDF. Compile only the supplied trusted source. See [the full replay and decision](docs/research/phase2a1.md), [research](docs/research/localization-robustness-literature.md) and [worked examples](docs/learning/adaptive-cropping.md).
+
+## Experimental mathematical recognition · Phase 2B
+
+The frozen PDF CLI describes its original scope. Recognition runs separately through an optional local CPU worker. Follow [the setup, validation and replay instructions](docs/research/phase2b.md) first. After setup, from the repository root, use a permitted single-expression PNG.
+
+~~~sh
+.venv/bin/python -m docproof.recognize path/to/formula.png --model pix2text
+~~~
+
+Add --output with a new JSON path for evidence. --python and --model-dir select a trusted optional interpreter and pinned artifact folder. No model download on startup. A prediction is an unverified candidate. Never execute generated TeX. Use [the learning guide](docs/learning/math-recognition.md) and [reviewed pilot records](docs/research/phase2b-results.json) to understand the limitations.

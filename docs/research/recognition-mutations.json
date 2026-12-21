@@ -1,0 +1,14 @@
+{
+  "provenance": "Synthetic changes for future tests only. No inference or verification scores.",
+  "mutations": [
+    ["exponent", "x^2", "x^3"],
+    ["negative sign", "-0.5", "0.5"],
+    ["operator", "x+y", "x-y"],
+    ["denominator", "\\frac{x}{a+b}", "\\frac{x}{a-b}"],
+    ["fraction order", "\\frac{u}{v}", "\\frac{v}{u}"],
+    ["subscript", "w_i", "w"],
+    ["Greek variable", "\\alpha", "\\beta"],
+    ["row", "\\begin{matrix}a&b\\\\c&d\\end{matrix}", "\\begin{matrix}a&b\\end{matrix}"],
+    ["integral limit", "\\int_0^1 f(x)\\,dx", "\\int_0^2 f(x)\\,dx"]
+  ]
+}

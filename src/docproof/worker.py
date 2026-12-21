@@ -3,6 +3,7 @@
 import json
 import sys
 
+from .adaptive import experiment
 from .cli import arguments
 from .evidence import Limits, ProcessingError, RenderConfig, serialize
 from .extraction import encode, extract
@@ -26,7 +27,12 @@ def run() -> None:
                     args.dpi,
                     args.max_pixels,
                 )
-                output = localize(doc, info, args.page, opts, bool(args.output))
+                if args.adaptive or args.detector == "combined-v2":
+                    output = experiment(
+                        doc, info, args.page, opts, bool(args.output), args.adaptive
+                    )
+                else:
+                    output = localize(doc, info, args.page, opts, bool(args.output))
             elif args.command == "extract":
                 config = (
                     RenderConfig(args.dpi, args.max_pixels) if args.overlay else None

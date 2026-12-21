@@ -1,6 +1,6 @@
 # Roadmap
 
-Phase 1B reviewed. Phase 2A implemented for review. Recognition and subsequent work remain proposals. Each subsequent phase requires review and explicit approval. Dates are decision points, never automatic transitions.
+Phase 2A.1 reviewed. Restricted Phase 2B implemented for review. Conversion and later work remain proposals. Each subsequent phase requires review and explicit approval. Dates are decision points, never automatic transitions.
 
 |Phase|Depends on|Evidence to review|
 |---|---|---|
@@ -8,7 +8,8 @@ Phase 1B reviewed. Phase 2A implemented for review. Recognition and subsequent w
 |1A Source evidence|0|Limits, identity, metadata, selected PNG and transform tests|
 |1B Text and geometry|1A review|Text blocks, provisional classifications and 17 synthetic overlays|
 |2A Candidate localization|1B review|Freeze region labels and measure missed, duplicate and spurious regions|
-|2B Recognition baseline (proposed)|2A|Day 30 target of 100 labeled expressions, repeatable baseline and error taxonomy|
+|2A.1 Robustness|2A review|Adaptive crop study complete. Automatic use failed the gate.|
+|2B Restricted recognition|2A.1 review|24 labels, 46 CPU inferences, paired crop errors. Independent review pending.|
 |3 Conversion|2|At least 30 structural and rejection fixtures plus browser inspection|
 |4 Verification|3|Day 60 target of replayable checks, mutations, calibration and versioned evidence|
 |5 Accessible review export|4|HTML and JSON, explicit gaps, keyboard and assistive technology results|

@@ -1,0 +1,202 @@
+{
+  "bulletin": {
+    "annotations_sha256": "5b30936404371454dce56c330787d46453f0cf52d051618b78fedd388c3acff9",
+    "complex": 0,
+    "count": 0,
+    "engine": "ReportLab",
+    "family": "bulletin",
+    "inline": 0,
+    "sha256": "de751873668712929e117aa5a224a70dfbe7343e82c0cc2ebf2ae975e0fb7fc5",
+    "split": "final"
+  },
+  "catalogue": {
+    "annotations_sha256": "fb2edb5174d8030c21a67ca77bc252f0873988fd2a575b410038f6c53b8b98e8",
+    "complex": 0,
+    "count": 8,
+    "engine": "ReportLab",
+    "family": "prompts",
+    "inline": 8,
+    "sha256": "95e3230ca124fe555520b0c06f5275d6ae68c9f4d0958bb955b32b5ac278a2fa",
+    "split": "dev"
+  },
+  "chains": {
+    "annotations_sha256": "1fe568fdd017adc1fc84f688b77b41638de7b375e94b6e9e0814a42ab308e735",
+    "complex": 2,
+    "count": 10,
+    "engine": "pdfTeX",
+    "family": "papers",
+    "inline": 5,
+    "sha256": "ab2935fdccb5f3e9a67627cd9b351bd2791edddc5a6112dc39e1214aff886e21",
+    "split": "final"
+  },
+  "energy": {
+    "annotations_sha256": "e7580ce23da4638f48671cab52368c9b208cdb8047b72db466f83069f9c0b58a",
+    "complex": 2,
+    "count": 10,
+    "engine": "pdfTeX",
+    "family": "papers",
+    "inline": 6,
+    "sha256": "c2477547627b702af7d0eb8c0995146aad3036ecf2fe039338e8e67f8cb7dcf1",
+    "split": "final"
+  },
+  "errata": {
+    "annotations_sha256": "6e0b085ad4203e0f7ef272aaf9bf21178407d3c9f0ec133d165b754c6163af06",
+    "complex": 2,
+    "count": 10,
+    "engine": "pdfTeX",
+    "family": "errata",
+    "inline": 5,
+    "sha256": "ebfbcec9b9943bdf04c7f4fdff94d98d20a562361ecfcca86cae73f97a59a33c",
+    "split": "final"
+  },
+  "glossary": {
+    "annotations_sha256": "0f64373dd918d2d3400b5d7322241bfbec1db9426124d0e8f81ec6f82c554b35",
+    "complex": 0,
+    "count": 15,
+    "engine": "pdfTeX",
+    "family": "glossary",
+    "inline": 15,
+    "sha256": "7f8c9103fd9ab55acc088fe43ad5ad7e6920f26fbb446326d70bdafea27e9ebb",
+    "split": "final"
+  },
+  "grid": {
+    "annotations_sha256": "55461f6757fcc200042a3f3d818d7b4172b2c9d0a83043925871ec037f8166e7",
+    "complex": 0,
+    "count": 8,
+    "engine": "ReportLab",
+    "family": "grid",
+    "inline": 0,
+    "sha256": "df3b7347777b7e0019f83c4db464d161f6b1a25860b4fe08f7523f27cf507ccf",
+    "split": "final"
+  },
+  "lab": {
+    "annotations_sha256": "d23c7ad09c8bdc1228fa0bc8323ab8ee693a910ebd7f1eae3dc2bdd6ec75e80c",
+    "complex": 3,
+    "count": 8,
+    "engine": "ReportLab",
+    "family": "panels",
+    "inline": 0,
+    "sha256": "6b82254d3f34cf979acefef227f54c85f6f7767a93eaa4ae979a27fe72708528",
+    "split": "final"
+  },
+  "lecture": {
+    "annotations_sha256": "425e75280c2445d48bb128f9249a6714e2ef31097b709516bd1b69c864f8e2f1",
+    "complex": 2,
+    "count": 10,
+    "engine": "pdfTeX",
+    "family": "lecture",
+    "inline": 6,
+    "sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+    "split": "dev"
+  },
+  "matrix": {
+    "annotations_sha256": "cb61043428b34f421bbbf52082df547556ed5a838d3b43ac2fc6478919de7c31",
+    "complex": 4,
+    "count": 9,
+    "engine": "pdfTeX",
+    "family": "matrix",
+    "inline": 3,
+    "sha256": "8abf25f6446e9257587653bd4b76a5d85491d18660795da33be101bca0257885",
+    "split": "dev"
+  },
+  "oral": {
+    "annotations_sha256": "d69bf238c89bf363da1c1cb5110c17faaacf35110ac708faf80d29c826e6dcf8",
+    "complex": 0,
+    "count": 15,
+    "engine": "pdfTeX",
+    "family": "oral",
+    "inline": 15,
+    "sha256": "98cc55da819c7241107f3610e25e28d6acbccff3bb19865c7d213d2367a07512",
+    "split": "dev"
+  },
+  "poster": {
+    "annotations_sha256": "6708f2ae9b2539ee50b6267b8d5748d69197abd3fbd69ac467ae2cba660f07ec",
+    "complex": 3,
+    "count": 8,
+    "engine": "ReportLab",
+    "family": "panels",
+    "inline": 0,
+    "sha256": "70ca7de4c4d42ba8a0c100906c78f5ad64ddec2bf0af3066fb44bffe2ba8d042",
+    "split": "final"
+  },
+  "probability": {
+    "annotations_sha256": "d71f9bbeca5e83016ac57bf3808b13cd73d7335be910e638caa06dea5b859f86",
+    "complex": 2,
+    "count": 10,
+    "engine": "pdfTeX",
+    "family": "probability",
+    "inline": 7,
+    "sha256": "4ed41d24658ba85fa69a154d40c8c77dc19d1472baf7e5dd24fa0c22a31c697f",
+    "split": "dev"
+  },
+  "quadrature": {
+    "annotations_sha256": "1278f3716acb7293e7a0feca1ffd8e0bc690254f2a5aea48f5f2674e99dab691",
+    "complex": 4,
+    "count": 9,
+    "engine": "pdfTeX",
+    "family": "quadrature",
+    "inline": 3,
+    "sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+    "split": "final"
+  },
+  "rational": {
+    "annotations_sha256": "f998b41933fed05b7f7f03739d5c510e16e632f54c973b89cac10412c59cf279",
+    "complex": 4,
+    "count": 9,
+    "engine": "pdfTeX",
+    "family": "rational",
+    "inline": 2,
+    "sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+    "split": "dev"
+  },
+  "register": {
+    "annotations_sha256": "f27bb9c2203caa4e926cf8c3c4ea9bce21f040e320db8caf8ea4127df27257f4",
+    "complex": 0,
+    "count": 8,
+    "engine": "ReportLab",
+    "family": "prompts",
+    "inline": 8,
+    "sha256": "af8deb2ad108714998809a222225f34976a73006e951dde961de4c69b6f93c9b",
+    "split": "dev"
+  },
+  "slides": {
+    "annotations_sha256": "5531f8263d21257199de525e2cef05e6d4db3c9e4ab5678417830731991bbbb6",
+    "complex": 3,
+    "count": 8,
+    "engine": "ReportLab",
+    "family": "panels",
+    "inline": 0,
+    "sha256": "735dfaf24066e1b53ce9c3168c794f31748ea22e479588c17520b8f7ddb5b0e8",
+    "split": "final"
+  },
+  "switching": {
+    "annotations_sha256": "1c174a1da3ba3009fd53c129721f5492ab2b7ef56d23bb820d0bc07da90c0fa1",
+    "complex": 4,
+    "count": 8,
+    "engine": "pdfTeX",
+    "family": "switching",
+    "inline": 0,
+    "sha256": "ec0b55968972d5d579ff289d0c83e06b6c66e4bdff3baa27dc55f734e50a37bf",
+    "split": "final"
+  },
+  "timetable": {
+    "annotations_sha256": "bf4ed5e3c627760b0d80f9da36681ad57add553b860fb6106bb95712a763119c",
+    "complex": 0,
+    "count": 0,
+    "engine": "ReportLab",
+    "family": "timetable",
+    "inline": 0,
+    "sha256": "82959554434d2110ce413d50b1e2222f6878e627adaf8fa51bdb9950b0051600",
+    "split": "dev"
+  },
+  "trig": {
+    "annotations_sha256": "d79577306d4959bbd8c45dfb19a73b0f7ec919f883edc285de2c0e743356d36e",
+    "complex": 2,
+    "count": 8,
+    "engine": "pdfTeX",
+    "family": "trig",
+    "inline": 0,
+    "sha256": "2b95086f0011ccf41f002b7d4b407869dc7530fbc22c85766eeb21d1d1469746",
+    "split": "dev"
+  }
+}

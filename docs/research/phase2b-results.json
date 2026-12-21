@@ -1,0 +1,5334 @@
+{
+  "configuration": {
+    "batch_size": 1,
+    "bos": 1,
+    "cache": false,
+    "device": "CPUExecutionProvider",
+    "eos": 2,
+    "generation": "greedy",
+    "inter_threads": 1,
+    "max_new_tokens": 128,
+    "processor": "RGB white, bicubic 384x384, (x/255-0.5)/0.5 NCHW float32",
+    "threads": 2,
+    "timeout_seconds": 30
+  },
+  "dataset_sha256": "e316d77778d8c230ff29167f66c20033b16deee9d32c2e0e20ef30b08c285237",
+  "hardware": "macOS 27.2.1 arm64 M4 Pro 12 CPU cores, 24 GiB, CPython 3.12.7",
+  "median_warm_ms": 89.132,
+  "model": {
+    "environment": {
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "pillow": "13.0.0",
+      "tokenizers": "0.23.3"
+    },
+    "files": {
+      "config.json": {
+        "sha256": "fe4076f08f6ca75940f6af9268d51928b834979a69bc2145dacee62633a5d53d",
+        "size": 1573
+      },
+      "decoder_model.onnx": {
+        "sha256": "917deb98e91a0453c5f234f58a0f32f9fb037de8527c7eb4ed394daf9e692f2a",
+        "size": 32026253
+      },
+      "encoder_model.onnx": {
+        "sha256": "080a3f660f08bc9ebcacdd96e34be6b6400f8c7e62d7cd0dd8251badc37f610b",
+        "size": 87510770
+      },
+      "generation_config.json": {
+        "sha256": "7363c031c6142d35a276815b0e285cc289dfb9f51d0b7c63de8f3ed65cc8d8ad",
+        "size": 211
+      },
+      "preprocessor_config.json": {
+        "sha256": "36a945a7cc645688b9ef64dabae16979cf5f7c1c448569cc306694edc0598b9b",
+        "size": 450
+      },
+      "special_tokens_map.json": {
+        "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+        "size": 964
+      },
+      "tokenizer.json": {
+        "sha256": "4ffbeb2143e6a38324bb6111b7a8109530d38a076a8439aa5777535f0a32758a",
+        "size": 113168
+      },
+      "tokenizer_config.json": {
+        "sha256": "f5cc321e8545940295fba11e9a59f4f2a208a23af3d63cc8c355c78593645b99",
+        "size": 1244
+      }
+    },
+    "license": "mit",
+    "repository": "breezedeus/pix2text-mfr-1.5",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc"
+  },
+  "peak_worker_bytes": 520667136,
+  "repeat": {
+    "same_non_operational_records": 48,
+    "same_token_sequences": 46,
+    "second_cold_ms": 2690.848
+  },
+  "reviewer": "Codex visual and source comparison, single agent, pending human adjudication",
+  "rows": [
+    {
+      "cold": true,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "99e59c1a7d99fc2d2a4cdf35c32dd1b7c7a9b790e08327747fc3b0897b6513f8",
+      "elapsed_ms": 65.761,
+      "id": "lecture-2",
+      "input_sha256": "99e59c1a7d99fc2d2a4cdf35c32dd1b7c7a9b790e08327747fc3b0897b6513f8",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "h>0",
+        "normalized_reference": "h>0",
+        "raw_exact": false
+      },
+      "peak_rss": 491995136,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          60,
+          25
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "5ab2efa4fb14d7961fbaaa4beedd47ce5a84c453437f97b7ebe89fef21c1eb9a"
+      },
+      "raw": "h > 0",
+      "reference": "h>0",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "lecture-2-A.png",
+        "pixels": [
+          470,
+          187,
+          522,
+          204
+        ],
+        "sha256": "99e59c1a7d99fc2d2a4cdf35c32dd1b7c7a9b790e08327747fc3b0897b6513f8",
+        "white_border": 4
+      },
+      "source_sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        76,
+        497,
+        279,
+        2
+      ],
+      "wall_ms": 431.092,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "9e25e2cebc5e8c9a6f4803b4e4feb270fc96dcb92c6c0a009c98961063c1f252",
+      "elapsed_ms": 53.21,
+      "id": "lecture-2",
+      "input_sha256": "9e25e2cebc5e8c9a6f4803b4e4feb270fc96dcb92c6c0a009c98961063c1f252",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "h>0",
+        "normalized_reference": "h>0",
+        "raw_exact": false
+      },
+      "peak_rss": 512262144,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          59,
+          26
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "0f6e4060bb8567620d09389a78ca18962859a6e6d9d30fcfae1d474d12bc0c4a"
+      },
+      "raw": "h > 0",
+      "reference": "h>0",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          235.7565155029297,
+          689.925537109375,
+          260.9892578125,
+          697.9219360351562
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            7,
+            5,
+            2,
+            5
+          ],
+          "detected_pixels": [
+            472,
+            188,
+            522,
+            204
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c3.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [
+            [
+              "char",
+              72
+            ]
+          ],
+          "nearby_count": 1,
+          "page_clamped": false,
+          "pdf_box": [
+            232.5,
+            687.5,
+            262.0,
+            700.5
+          ],
+          "pixels": [
+            465,
+            183,
+            524,
+            209
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            7,
+            5,
+            7,
+            5
+          ],
+          "sha256": "9e25e2cebc5e8c9a6f4803b4e4feb270fc96dcb92c6c0a009c98961063c1f252",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c3",
+        "path": "lecture-2-B.png",
+        "warnings": []
+      },
+      "source_sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        76,
+        497,
+        279,
+        2
+      ],
+      "wall_ms": 53.482,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "8e361022037f807225370f50ce59d5227dacc1b78483c96613eb424d3504e052",
+      "elapsed_ms": 54.164,
+      "id": "register-1",
+      "input_sha256": "8e361022037f807225370f50ce59d5227dacc1b78483c96613eb424d3504e052",
+      "metrics": {
+        "normalized_edit": 0.75,
+        "normalized_exact": false,
+        "normalized_output": "A\\cdot B",
+        "normalized_reference": "A-B",
+        "raw_exact": false
+      },
+      "peak_rss": 512688128,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          68,
+          28
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "0d1db203935516a7618df5bd402932c34c0824d68348d8661ddfa4d6c0d10611"
+      },
+      "raw": "A \\cdot B",
+      "reference": "A-B",
+      "review": {
+        "category": "operator",
+        "critical": true,
+        "faithful": false,
+        "note": "Minus read as centered dot in both. Font and short dash may contribute."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": true,
+        "path": "register-1-A.png",
+        "pixels": [
+          362,
+          644,
+          422,
+          664
+        ],
+        "sha256": "8e361022037f807225370f50ce59d5227dacc1b78483c96613eb424d3504e052",
+        "white_border": 4
+      },
+      "source_sha256": "af8deb2ad108714998809a222225f34976a73006e951dde961de4c69b6f93c9b",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        37,
+        263,
+        403,
+        375,
+        2
+      ],
+      "wall_ms": 54.414,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "99def6dbcd1d0de3a99a57a213c5c2ca0afffb1958fcaec913212b3f33f4c48d",
+      "elapsed_ms": 55.052,
+      "id": "register-1",
+      "input_sha256": "99def6dbcd1d0de3a99a57a213c5c2ca0afffb1958fcaec913212b3f33f4c48d",
+      "metrics": {
+        "normalized_edit": 0.75,
+        "normalized_exact": false,
+        "normalized_output": "A\\cdot B",
+        "normalized_reference": "A-B",
+        "raw_exact": false
+      },
+      "peak_rss": 512720896,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          68,
+          31
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "caa8b095665542113aec864628858b4ab7a01f99b7ae32e667480727b5eb6b99"
+      },
+      "raw": "A \\cdot B",
+      "reference": "A-B",
+      "review": {
+        "category": "operator",
+        "critical": true,
+        "faithful": false,
+        "note": "Minus read as centered dot in both. Font and short dash may contribute."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          181.3280029296875,
+          460.0,
+          210.4759979248047,
+          469.4779968261719
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            9,
+            6,
+            1,
+            6
+          ],
+          "detected_pixels": [
+            363,
+            645,
+            421,
+            664
+          ],
+          "dpi": 144,
+          "em": 14.0,
+          "filename": "p1-c1.png",
+          "hit_count": 1,
+          "interference": [
+            [
+              "char",
+              24
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              24
+            ]
+          ],
+          "nearby_count": 1,
+          "page_clamped": false,
+          "pdf_box": [
+            177.0,
+            457.0,
+            211.0,
+            472.5
+          ],
+          "pixels": [
+            354,
+            639,
+            422,
+            670
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            9,
+            6,
+            9,
+            6
+          ],
+          "sha256": "99def6dbcd1d0de3a99a57a213c5c2ca0afffb1958fcaec913212b3f33f4c48d",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": []
+        },
+        "id": "p1-c1",
+        "path": "register-1-B.png",
+        "warnings": [
+          "identifier or subtraction"
+        ]
+      },
+      "source_sha256": "af8deb2ad108714998809a222225f34976a73006e951dde961de4c69b6f93c9b",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        37,
+        263,
+        403,
+        375,
+        2
+      ],
+      "wall_ms": 55.268,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "46eb7617e09a80d375cd841a1d6348c441df530c555660a64422e5d2d79482a9",
+      "elapsed_ms": 48.47,
+      "id": "glossary-11",
+      "input_sha256": "46eb7617e09a80d375cd841a1d6348c441df530c555660a64422e5d2d79482a9",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "v",
+        "normalized_reference": "v",
+        "raw_exact": true
+      },
+      "peak_rss": 512753664,
+      "preprocessing": {
+        "aspect_changed": false,
+        "dimensions": [
+          18,
+          18
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "b15c4672d6b55fcf79d11fcebbe5cf38109189bba1746effbe1d4b49af893598"
+      },
+      "raw": "v",
+      "reference": "v",
+      "review": {
+        "category": "correct",
+        "critical": false,
+        "faithful": true,
+        "note": "Exact"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "glossary-11-A.png",
+        "pixels": [
+          396,
+          279,
+          406,
+          289
+        ],
+        "sha256": "46eb7617e09a80d375cd841a1d6348c441df530c555660a64422e5d2d79482a9",
+        "white_border": 4
+      },
+      "source_sha256": "7f8c9103fd9ab55acc088fe43ad5ad7e6920f26fbb446326d70bdafea27e9ebb",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        90,
+        2
+      ],
+      "wall_ms": 48.683,
+      "warnings": []
+    },
+    {
+      "condition": "B",
+      "id": "glossary-11",
+      "metrics": {
+        "normalized_edit": 1.0,
+        "normalized_exact": false,
+        "normalized_output": "",
+        "normalized_reference": "v",
+        "raw_exact": false
+      },
+      "reference": "v",
+      "review": {
+        "category": "localization miss",
+        "critical": false,
+        "faithful": false,
+        "note": "No inference"
+      },
+      "schema_version": "recognition-1.0",
+      "source": null,
+      "source_sha256": "7f8c9103fd9ab55acc088fe43ad5ad7e6920f26fbb446326d70bdafea27e9ebb",
+      "status": "MISSING_CROP"
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "9d512d26d57c32e73216377844d1f90ae63ccda220d5b70e78121dc53ad25b02",
+      "elapsed_ms": 53.677,
+      "id": "grid-4",
+      "input_sha256": "9d512d26d57c32e73216377844d1f90ae63ccda220d5b70e78121dc53ad25b02",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "a-r",
+        "normalized_reference": "a-r",
+        "raw_exact": false
+      },
+      "peak_rss": 515407872,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          57,
+          22
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "100c3fea3045200dde2bd40e46e88d86ac2b39f328147692aba6ac1bd4a48711"
+      },
+      "raw": "a - r",
+      "reference": "a-r",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "grid-4-A.png",
+        "pixels": [
+          640,
+          871,
+          689,
+          885
+        ],
+        "sha256": "9d512d26d57c32e73216377844d1f90ae63ccda220d5b70e78121dc53ad25b02",
+        "white_border": 4
+      },
+      "source_sha256": "df3b7347777b7e0019f83c4db464d161f6b1a25860b4fe08f7523f27cf507ccf",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        69,
+        272,
+        311,
+        2
+      ],
+      "wall_ms": 54.023,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "308fc773edffb4cdf1a4af594bda33ffa733738fba627f54155e316e1f0fdedd",
+      "elapsed_ms": 50.408,
+      "id": "grid-4",
+      "input_sha256": "308fc773edffb4cdf1a4af594bda33ffa733738fba627f54155e316e1f0fdedd",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "a-r",
+        "normalized_reference": "a-r",
+        "raw_exact": false
+      },
+      "peak_rss": 515424256,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          64,
+          22
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "d1ec401ebd7c51f0aa2129f56e787bb23eef657b21611bf749b9078b8c76e426"
+      },
+      "raw": "a - r",
+      "reference": "a-r",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          320.3219909667969,
+          349.84600830078125,
+          344.3320007324219,
+          356.18798828125
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            5,
+            8,
+            5
+          ],
+          "detected_pixels": [
+            641,
+            872,
+            689,
+            884
+          ],
+          "dpi": 144,
+          "em": 14.0,
+          "filename": "p1-c4.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [],
+          "nearby_count": 0,
+          "page_clamped": false,
+          "pdf_box": [
+            316.5,
+            347.5,
+            348.5,
+            358.5
+          ],
+          "pixels": [
+            633,
+            867,
+            697,
+            889
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": false,
+          "requested": [
+            8,
+            5,
+            8,
+            5
+          ],
+          "sha256": "308fc773edffb4cdf1a4af594bda33ffa733738fba627f54155e316e1f0fdedd",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c4",
+        "path": "grid-4-B.png",
+        "warnings": []
+      },
+      "source_sha256": "df3b7347777b7e0019f83c4db464d161f6b1a25860b4fe08f7523f27cf507ccf",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        69,
+        272,
+        311,
+        2
+      ],
+      "wall_ms": 50.723,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "ea444da763c8521c463e7e3c20f4fd5ff0db52a8619d4acad7bc7d54ddc6faa4",
+      "elapsed_ms": 55.039,
+      "id": "probability-1",
+      "input_sha256": "ea444da763c8521c463e7e3c20f4fd5ff0db52a8619d4acad7bc7d54ddc6faa4",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "p=0.4",
+        "normalized_reference": "p=0.4",
+        "raw_exact": false
+      },
+      "peak_rss": 515440640,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          78,
+          28
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "58197f8f01ec183ac24ef402eb0f228889d59ed5fd4c89e8f3e74a57b3bec51f"
+      },
+      "raw": "p = 0 . 4",
+      "reference": "p=0.4",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "probability-1-A.png",
+        "pixels": [
+          238,
+          212,
+          308,
+          232
+        ],
+        "sha256": "ea444da763c8521c463e7e3c20f4fd5ff0db52a8619d4acad7bc7d54ddc6faa4",
+        "white_border": 4
+      },
+      "source_sha256": "4ed41d24658ba85fa69a154d40c8c77dc19d1472baf7e5dd24fa0c22a31c697f",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        84,
+        270,
+        279,
+        290,
+        333,
+        2
+      ],
+      "wall_ms": 55.283,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "f7c12c6ea0287cef2a0ac491cb8c6d339d658eab9ce8643b7c56a94d1d1ddfea",
+      "elapsed_ms": 57.491,
+      "id": "probability-1",
+      "input_sha256": "f7c12c6ea0287cef2a0ac491cb8c6d339d658eab9ce8643b7c56a94d1d1ddfea",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "p=0.4",
+        "normalized_reference": "p=0.4",
+        "raw_exact": false
+      },
+      "peak_rss": 515473408,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          82,
+          31
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "c0a425264f17fda68396941a70380beaed833c307df37006397bac36a145200a"
+      },
+      "raw": "p = 0 . 4",
+      "reference": "p=0.4",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          119.68675994873047,
+          676.29052734375,
+          153.65769958496094,
+          685.7814331054688
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            6,
+            6,
+            8,
+            6
+          ],
+          "detected_pixels": [
+            239,
+            212,
+            307,
+            231
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c1.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [
+            [
+              "char",
+              42
+            ]
+          ],
+          "nearby_count": 1,
+          "page_clamped": false,
+          "pdf_box": [
+            116.5,
+            673.5,
+            157.5,
+            689.0
+          ],
+          "pixels": [
+            233,
+            206,
+            315,
+            237
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            6,
+            8,
+            6
+          ],
+          "sha256": "f7c12c6ea0287cef2a0ac491cb8c6d339d658eab9ce8643b7c56a94d1d1ddfea",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c1",
+        "path": "probability-1-B.png",
+        "warnings": []
+      },
+      "source_sha256": "4ed41d24658ba85fa69a154d40c8c77dc19d1472baf7e5dd24fa0c22a31c697f",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        84,
+        270,
+        279,
+        290,
+        333,
+        2
+      ],
+      "wall_ms": 57.717,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "01b819e137af3ea16973902a9b356cae4dac1450600a26faacf8d451dbec6c06",
+      "elapsed_ms": 74.599,
+      "id": "trig-1",
+      "input_sha256": "01b819e137af3ea16973902a9b356cae4dac1450600a26faacf8d451dbec6c06",
+      "metrics": {
+        "normalized_edit": 0.7272727272727273,
+        "normalized_exact": false,
+        "normalized_output": "p = \\operatorname { c o s } ( t )",
+        "normalized_reference": "p=\\cos(t)",
+        "raw_exact": false
+      },
+      "peak_rss": 515735552,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          102,
+          31
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "8e2cf1e073be6192038020d8d384eb41cee09e032925fbce843738ce6a7fa735"
+      },
+      "raw": "p = \\operatorname { c o s } ( t )",
+      "reference": "p=\\cos(t)",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Cosine preserved with presentation differences."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "trig-1-A.png",
+        "pixels": [
+          542,
+          172,
+          636,
+          195
+        ],
+        "sha256": "01b819e137af3ea16973902a9b356cae4dac1450600a26faacf8d451dbec6c06",
+        "white_border": 4
+      },
+      "source_sha256": "2b95086f0011ccf41f002b7d4b407869dc7530fbc22c85766eeb21d1d1469746",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        84,
+        270,
+        263,
+        369,
+        262,
+        318,
+        419,
+        310,
+        261,
+        267,
+        293,
+        266,
+        2
+      ],
+      "wall_ms": 74.836,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "fd2d9e790440a18b86946ed8d295dbc7c4cd6e6a6071f00bce8e5ba9e565f9d0",
+      "elapsed_ms": 74.029,
+      "id": "trig-1",
+      "input_sha256": "fd2d9e790440a18b86946ed8d295dbc7c4cd6e6a6071f00bce8e5ba9e565f9d0",
+      "metrics": {
+        "normalized_edit": 0.7272727272727273,
+        "normalized_exact": false,
+        "normalized_output": "p = \\operatorname { c o s } ( t )",
+        "normalized_reference": "p=\\cos(t)",
+        "raw_exact": false
+      },
+      "peak_rss": 515932160,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          108,
+          34
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "ad500a1284e6ff43033d5ee71bf1dfdbad8b2e4ec8592586883f146398e3d494"
+      },
+      "raw": "p = \\operatorname { c o s } ( t )",
+      "reference": "p=\\cos(t)",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Cosine preserved with presentation differences."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          271.4367980957031,
+          694.608642578125,
+          317.7240905761719,
+          705.5068359375
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            6,
+            8,
+            6
+          ],
+          "detected_pixels": [
+            543,
+            173,
+            635,
+            195
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c1.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [
+            [
+              "char",
+              43
+            ]
+          ],
+          "nearby_count": 1,
+          "page_clamped": false,
+          "pdf_box": [
+            267.5,
+            691.5,
+            321.5,
+            708.5
+          ],
+          "pixels": [
+            535,
+            167,
+            643,
+            201
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": false,
+          "requested": [
+            8,
+            6,
+            8,
+            6
+          ],
+          "sha256": "fd2d9e790440a18b86946ed8d295dbc7c4cd6e6a6071f00bce8e5ba9e565f9d0",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c1",
+        "path": "trig-1-B.png",
+        "warnings": []
+      },
+      "source_sha256": "2b95086f0011ccf41f002b7d4b407869dc7530fbc22c85766eeb21d1d1469746",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        84,
+        270,
+        263,
+        369,
+        262,
+        318,
+        419,
+        310,
+        261,
+        267,
+        293,
+        266,
+        2
+      ],
+      "wall_ms": 74.261,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "7b46b64ac89bc2545c2cde66cb5b9dd2b0088b2e0714f3033efa8108c0cc30ed",
+      "elapsed_ms": 76.574,
+      "id": "lecture-5",
+      "input_sha256": "7b46b64ac89bc2545c2cde66cb5b9dd2b0088b2e0714f3033efa8108c0cc30ed",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "v=3x^{2}-4x+1",
+        "normalized_reference": "v=3x^{2}-4x+1",
+        "raw_exact": false
+      },
+      "peak_rss": 515981312,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          168,
+          30
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "488ff7be817fb1f4fd7460c90735f595ea800706efef9e84bcfca73084683e91"
+      },
+      "raw": "v = 3 x ^ { 2 } - 4 x + 1",
+      "reference": "v=3x^{2}-4x+1",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "lecture-5-A.png",
+        "pixels": [
+          531,
+          216,
+          691,
+          238
+        ],
+        "sha256": "7b46b64ac89bc2545c2cde66cb5b9dd2b0088b2e0714f3033efa8108c0cc30ed",
+        "white_border": 4
+      },
+      "source_sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        90,
+        270,
+        312,
+        282,
+        265,
+        262,
+        269,
+        261,
+        272,
+        333,
+        282,
+        274,
+        268,
+        2
+      ],
+      "wall_ms": 76.787,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "5b2a087ca3e2fde10edeb188d65b75b753afb13e0ebff23a5a85e49134539735",
+      "elapsed_ms": 76.512,
+      "id": "lecture-5",
+      "input_sha256": "5b2a087ca3e2fde10edeb188d65b75b753afb13e0ebff23a5a85e49134539735",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "v=3x^{2}-4x+1",
+        "normalized_reference": "v=3x^{2}-4x+1",
+        "raw_exact": false
+      },
+      "peak_rss": 516046848,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          173,
+          33
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "6be1d75b282b79ee7ec9fe49b519adac6695198309a5f67e6c643a313ae10f9a"
+      },
+      "raw": "v = 3 x ^ { 2 } - 4 x + 1",
+      "reference": "v=3x^{2}-4x+1",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          266.08837890625,
+          672.91845703125,
+          345.32568359375,
+          683.6181030273438
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            6,
+            6,
+            6
+          ],
+          "detected_pixels": [
+            532,
+            217,
+            691,
+            238
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c5.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [
+            [
+              "char",
+              83
+            ],
+            [
+              "char",
+              89
+            ]
+          ],
+          "nearby_count": 2,
+          "page_clamped": false,
+          "pdf_box": [
+            262.0,
+            670.0,
+            348.5,
+            686.5
+          ],
+          "pixels": [
+            524,
+            211,
+            697,
+            244
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            6,
+            8,
+            6
+          ],
+          "sha256": "5b2a087ca3e2fde10edeb188d65b75b753afb13e0ebff23a5a85e49134539735",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c5",
+        "path": "lecture-5-B.png",
+        "warnings": []
+      },
+      "source_sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        90,
+        270,
+        312,
+        282,
+        265,
+        262,
+        269,
+        261,
+        272,
+        333,
+        282,
+        274,
+        268,
+        2
+      ],
+      "wall_ms": 76.731,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "2cdc910761f5bee0cc94e0767cceab4492a9c1616f899ef1339be23c21eb0cbf",
+      "elapsed_ms": 57.215,
+      "id": "chains-1",
+      "input_sha256": "2cdc910761f5bee0cc94e0767cceab4492a9c1616f899ef1339be23c21eb0cbf",
+      "metrics": {
+        "normalized_edit": 0.4,
+        "normalized_exact": false,
+        "normalized_output": "u_{i}",
+        "normalized_reference": "u_i",
+        "raw_exact": false
+      },
+      "peak_rss": 516046848,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          27,
+          23
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "3df021bc210dd6ab61c89b4aef76459ed63ed01b3090fac066695e3771470514"
+      },
+      "raw": "u _ { i }",
+      "reference": "u_i",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "chains-1-A.png",
+        "pixels": [
+          354,
+          193,
+          373,
+          208
+        ],
+        "sha256": "2cdc910761f5bee0cc94e0767cceab4492a9c1616f899ef1339be23c21eb0cbf",
+        "white_border": 4
+      },
+      "source_sha256": "ab2935fdccb5f3e9a67627cd9b351bd2791edddc5a6112dc39e1214aff886e21",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        89,
+        264,
+        262,
+        281,
+        261,
+        2
+      ],
+      "wall_ms": 57.428,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "condition": "B",
+      "id": "chains-1",
+      "metrics": {
+        "normalized_edit": 1.0,
+        "normalized_exact": false,
+        "normalized_output": "",
+        "normalized_reference": "u_i",
+        "raw_exact": false
+      },
+      "reference": "u_i",
+      "review": {
+        "category": "localization miss",
+        "critical": false,
+        "faithful": false,
+        "note": "No inference"
+      },
+      "schema_version": "recognition-1.0",
+      "source": null,
+      "source_sha256": "ab2935fdccb5f3e9a67627cd9b351bd2791edddc5a6112dc39e1214aff886e21",
+      "status": "MISSING_CROP"
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "54ecc9e51257cb7e9ed29658806578712ccc281f5fef236c55e0a842b220d890",
+      "elapsed_ms": 82.487,
+      "id": "errata-4",
+      "input_sha256": "54ecc9e51257cb7e9ed29658806578712ccc281f5fef236c55e0a842b220d890",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "b_{j}=b_{j-1}+2",
+        "normalized_reference": "b_{j}=b_{j-1}+2",
+        "raw_exact": false
+      },
+      "peak_rss": 516112384,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          132,
+          32
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "e1cd7e2965572f46fefcfa2b12442279fa1265a917c3feaf98dc28179fa832c1"
+      },
+      "raw": "b _ { j } = b _ { j - 1 } + 2",
+      "reference": "b_{j}=b_{j-1}+2",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "errata-4-A.png",
+        "pixels": [
+          528,
+          220,
+          652,
+          244
+        ],
+        "sha256": "54ecc9e51257cb7e9ed29658806578712ccc281f5fef236c55e0a842b220d890",
+        "white_border": 4
+      },
+      "source_sha256": "ebfbcec9b9943bdf04c7f4fdff94d98d20a562361ecfcca86cae73f97a59a33c",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        70,
+        264,
+        262,
+        306,
+        261,
+        270,
+        345,
+        264,
+        262,
+        306,
+        272,
+        268,
+        261,
+        274,
+        269,
+        2
+      ],
+      "wall_ms": 82.699,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "8f611dd580a9849e52592aed767d826b4fcd8d85503a21fcd1673e221e77bdff",
+      "elapsed_ms": 82.236,
+      "id": "errata-4",
+      "input_sha256": "8f611dd580a9849e52592aed767d826b4fcd8d85503a21fcd1673e221e77bdff",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "b_{j}=b_{j-1}+2",
+        "normalized_reference": "b_{j}=b_{j-1}+2",
+        "raw_exact": false
+      },
+      "peak_rss": 518406144,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          137,
+          34
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "e6ad23ce655881623b348bda98d675085232ea9797d2a593a6f6db2fbefdc655"
+      },
+      "raw": "b _ { j } = b _ { j - 1 } + 2",
+      "reference": "b_{j}=b_{j-1}+2",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          264.6787414550781,
+          670.55908203125,
+          325.8804016113281,
+          681.3839111328125
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            6,
+            6,
+            6
+          ],
+          "detected_pixels": [
+            529,
+            221,
+            652,
+            243
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c4.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [
+            [
+              "char",
+              101
+            ]
+          ],
+          "nearby_count": 1,
+          "page_clamped": false,
+          "pdf_box": [
+            260.5,
+            667.5,
+            329.0,
+            684.5
+          ],
+          "pixels": [
+            521,
+            215,
+            658,
+            249
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            6,
+            8,
+            6
+          ],
+          "sha256": "8f611dd580a9849e52592aed767d826b4fcd8d85503a21fcd1673e221e77bdff",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c4",
+        "path": "errata-4-B.png",
+        "warnings": []
+      },
+      "source_sha256": "ebfbcec9b9943bdf04c7f4fdff94d98d20a562361ecfcca86cae73f97a59a33c",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        70,
+        264,
+        262,
+        306,
+        261,
+        270,
+        345,
+        264,
+        262,
+        306,
+        272,
+        268,
+        261,
+        274,
+        269,
+        2
+      ],
+      "wall_ms": 82.467,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "9f4fbd0f59f7318e506e30abe1ee7c9977ad1010bcf398e0f02eafc14b70eede",
+      "elapsed_ms": 70.044,
+      "id": "lab-1",
+      "input_sha256": "9f4fbd0f59f7318e506e30abe1ee7c9977ad1010bcf398e0f02eafc14b70eede",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "u=-1.5^{2}",
+        "normalized_reference": "u=-1.5^{2}",
+        "raw_exact": false
+      },
+      "peak_rss": 518455296,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          151,
+          45
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "2773c43b76386a374971151cd27eec717f5bca865b89994785a211e687cd5484"
+      },
+      "raw": "u = - 1 . 5 ^ { 2 }",
+      "reference": "u=-1.5^{2}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "lab-1-A.png",
+        "pixels": [
+          164,
+          658,
+          307,
+          695
+        ],
+        "sha256": "9f4fbd0f59f7318e506e30abe1ee7c9977ad1010bcf398e0f02eafc14b70eede",
+        "white_border": 4
+      },
+      "source_sha256": "6b82254d3f34cf979acefef227f54c85f6f7767a93eaa4ae979a27fe72708528",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        89,
+        270,
+        272,
+        268,
+        290,
+        431,
+        265,
+        262,
+        269,
+        261,
+        2
+      ],
+      "wall_ms": 70.262,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "8ab23724c48451818f10868fec796f1d789471da387cb71ae06b8d7c3c609d46",
+      "elapsed_ms": 69.389,
+      "id": "lab-1",
+      "input_sha256": "8ab23724c48451818f10868fec796f1d789471da387cb71ae06b8d7c3c609d46",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "u=-1.5^{2}",
+        "normalized_reference": "u=-1.5^{2}",
+        "raw_exact": false
+      },
+      "peak_rss": 518455296,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          152,
+          40
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "bfb7846f7b2757ffbf9dcec840ad47cb58454424285e4dfdc30107e591b903b5"
+      },
+      "raw": "u = - 1 . 5 ^ { 2 }",
+      "reference": "u=-1.5^{2}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Matches despite clipped component. Recovery mechanism unknown."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          82.52200317382812,
+          444.7659912109375,
+          145.31199645996094,
+          457.1679992675781
+        ],
+        "complete": false,
+        "crop": {
+          "actual": [
+            13,
+            8,
+            13,
+            8
+          ],
+          "detected_pixels": [
+            165,
+            670,
+            291,
+            694
+          ],
+          "dpi": 144,
+          "em": 18.0,
+          "filename": "p1-c1.png",
+          "hit_count": 1,
+          "interference": [
+            [
+              "char",
+              13
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              13
+            ]
+          ],
+          "nearby_count": 1,
+          "page_clamped": false,
+          "pdf_box": [
+            76.0,
+            441.0,
+            152.0,
+            461.0
+          ],
+          "pixels": [
+            152,
+            662,
+            304,
+            702
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": false,
+          "requested": [
+            13,
+            8,
+            13,
+            8
+          ],
+          "sha256": "8ab23724c48451818f10868fec796f1d789471da387cb71ae06b8d7c3c609d46",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "char",
+              13
+            ]
+          ]
+        },
+        "id": "p1-c1",
+        "path": "lab-1-B.png",
+        "warnings": []
+      },
+      "source_sha256": "6b82254d3f34cf979acefef227f54c85f6f7767a93eaa4ae979a27fe72708528",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        89,
+        270,
+        272,
+        268,
+        290,
+        431,
+        265,
+        262,
+        269,
+        261,
+        2
+      ],
+      "wall_ms": 69.61,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "5ee53f8f14f67556fc24f1c33c21e1b2978719fb772aa3ed6169c276c7ced3e6",
+      "elapsed_ms": 90.028,
+      "id": "lecture-6",
+      "input_sha256": "5ee53f8f14f67556fc24f1c33c21e1b2978719fb772aa3ed6169c276c7ced3e6",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "\\frac{f(x+h)-f(x)}{h}",
+        "normalized_reference": "\\frac{f(x+h)-f(x)}{h}",
+        "raw_exact": false
+      },
+      "peak_rss": 518553600,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          160,
+          56
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "b94276048e82a152e74df06fa26fe8dd7dfc3a63e2c2d6dbc7ff514a487c9f97"
+      },
+      "raw": "\\frac { f ( x + h ) - f ( x ) } { h }",
+      "reference": "\\frac{f(x+h)-f(x)}{h}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "lecture-6-A.png",
+        "pixels": [
+          536,
+          295,
+          688,
+          343
+        ],
+        "sha256": "5ee53f8f14f67556fc24f1c33c21e1b2978719fb772aa3ed6169c276c7ced3e6",
+        "white_border": 4
+      },
+      "source_sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        329,
+        267,
+        282,
+        274,
+        379,
+        266,
+        272,
+        329,
+        267,
+        282,
+        266,
+        261,
+        262,
+        379,
+        261,
+        2
+      ],
+      "wall_ms": 90.257,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "ec0bb2f0fefb8adc38e3f3b287da856421b6acb435c1213b404eea231f46f24b",
+      "elapsed_ms": 89.253,
+      "id": "lecture-6",
+      "input_sha256": "ec0bb2f0fefb8adc38e3f3b287da856421b6acb435c1213b404eea231f46f24b",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "\\frac{f(x+h)-f(x)}{h}",
+        "normalized_reference": "\\frac{f(x+h)-f(x)}{h}",
+        "raw_exact": false
+      },
+      "peak_rss": 518619136,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          168,
+          66
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "17d7b6790d9b648fbfbf92ffc8fd8ddc89e780ba5be6b799cc01a7aa254b47ed"
+      },
+      "raw": "\\frac { f ( x + h ) - f ( x ) } { h }",
+      "reference": "\\frac{f(x+h)-f(x)}{h}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          267.8529968261719,
+          621.0409545898438,
+          344.1470031738281,
+          644.1947631835938
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "detected_pixels": [
+            536,
+            296,
+            688,
+            342
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c6.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [],
+          "nearby_count": 0,
+          "page_clamped": false,
+          "pdf_box": [
+            264.0,
+            616.0,
+            348.0,
+            649.0
+          ],
+          "pixels": [
+            528,
+            286,
+            696,
+            352
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": false,
+          "requested": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "sha256": "ec0bb2f0fefb8adc38e3f3b287da856421b6acb435c1213b404eea231f46f24b",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c6",
+        "path": "lecture-6-B.png",
+        "warnings": []
+      },
+      "source_sha256": "3aece35b35441d9d0113561069eab733305efc630518af86fade213991b558b0",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        329,
+        267,
+        282,
+        274,
+        379,
+        266,
+        272,
+        329,
+        267,
+        282,
+        266,
+        261,
+        262,
+        379,
+        261,
+        2
+      ],
+      "wall_ms": 89.508,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "d4e8d894925ef761992dce11cb75047a680f487a88f4697a86054b4e6f9ba394",
+      "elapsed_ms": 92.588,
+      "id": "rational-1",
+      "input_sha256": "d4e8d894925ef761992dce11cb75047a680f487a88f4697a86054b4e6f9ba394",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "\\frac{1}{1+\\frac{2}{x+3}}",
+        "normalized_reference": "\\frac{1}{1+\\frac{2}{x+3}}",
+        "raw_exact": false
+      },
+      "peak_rss": 518635520,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          82,
+          64
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "1f78dfe1243f482869643264acaa271bc71eddcacc5d62de24597ba0c4ce12b9"
+      },
+      "raw": "\\frac { 1 } { 1 + \\frac { 2 } { x + 3 } }",
+      "reference": "\\frac{1}{1+\\frac{2}{x+3}}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "rational-1-A.png",
+        "pixels": [
+          575,
+          169,
+          649,
+          225
+        ],
+        "sha256": "d4e8d894925ef761992dce11cb75047a680f487a88f4697a86054b4e6f9ba394",
+        "white_border": 4
+      },
+      "source_sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        268,
+        261,
+        262,
+        268,
+        274,
+        263,
+        277,
+        262,
+        269,
+        261,
+        262,
+        282,
+        274,
+        312,
+        261,
+        261,
+        2
+      ],
+      "wall_ms": 92.841,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "b0bedd27977e9ed3e72b05b02ce0d8b7f119fcacb6df9fa5575349d81826eee9",
+      "elapsed_ms": 91.956,
+      "id": "rational-1",
+      "input_sha256": "b0bedd27977e9ed3e72b05b02ce0d8b7f119fcacb6df9fa5575349d81826eee9",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "\\frac{1}{1+\\frac{2}{x+3}}",
+        "normalized_reference": "\\frac{1}{1+\\frac{2}{x+3}}",
+        "raw_exact": false
+      },
+      "peak_rss": 518684672,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          90,
+          73
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "b6dbdda15313cdb2edf0108464425b525b9597478fa068bca9fbae9de1a03adc"
+      },
+      "raw": "\\frac { 1 } { 1 + \\frac { 2 } { x + 3 } }",
+      "reference": "\\frac{1}{1+\\frac{2}{x+3}}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          287.1809997558594,
+          679.8640747070312,
+          324.8190002441406,
+          707.3234252929688
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            7,
+            9,
+            7,
+            9
+          ],
+          "detected_pixels": [
+            574,
+            169,
+            650,
+            224
+          ],
+          "dpi": 144,
+          "em": 9.439599752426147,
+          "filename": "p1-c1.png",
+          "hit_count": 1,
+          "interference": [
+            [
+              "char",
+              47
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              47
+            ]
+          ],
+          "nearby_count": 1,
+          "page_clamped": false,
+          "pdf_box": [
+            283.5,
+            675.5,
+            328.5,
+            712.0
+          ],
+          "pixels": [
+            567,
+            160,
+            657,
+            233
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": false,
+          "requested": [
+            7,
+            9,
+            7,
+            9
+          ],
+          "sha256": "b0bedd27977e9ed3e72b05b02ce0d8b7f119fcacb6df9fa5575349d81826eee9",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "char",
+              47
+            ]
+          ]
+        },
+        "id": "p1-c1",
+        "path": "rational-1-B.png",
+        "warnings": []
+      },
+      "source_sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        268,
+        261,
+        262,
+        268,
+        274,
+        263,
+        277,
+        262,
+        269,
+        261,
+        262,
+        282,
+        274,
+        312,
+        261,
+        261,
+        2
+      ],
+      "wall_ms": 92.2,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "520515c8bc2ba02ee4f6f9a2a89170cb9a99c7a11c850fbdde9782350168305c",
+      "elapsed_ms": 77.423,
+      "id": "rational-2",
+      "input_sha256": "520515c8bc2ba02ee4f6f9a2a89170cb9a99c7a11c850fbdde9782350168305c",
+      "metrics": {
+        "normalized_edit": 0.17391304347826086,
+        "normalized_exact": false,
+        "normalized_output": "\\frac{\\frac ab}{c+d}",
+        "normalized_reference": "\\frac{\\frac{a}{b}}{c+d}",
+        "raw_exact": false
+      },
+      "peak_rss": 518733824,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          56,
+          57
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "3022aca5993c517f922fc91b2c9b9a7ee07eba315c2fd43c4935ec489283ec80"
+      },
+      "raw": "\\frac { \\frac a b } { c + d }",
+      "reference": "\\frac{\\frac{a}{b}}{c+d}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "rational-2-A.png",
+        "pixels": [
+          588,
+          232,
+          636,
+          281
+        ],
+        "sha256": "520515c8bc2ba02ee4f6f9a2a89170cb9a99c7a11c850fbdde9782350168305c",
+        "white_border": 4
+      },
+      "source_sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        263,
+        277,
+        300,
+        345,
+        261,
+        262,
+        318,
+        274,
+        296,
+        261,
+        2
+      ],
+      "wall_ms": 77.714,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "85f378086ee8c63909454a77321438180386db0719a452b55d334c773b1ec310",
+      "elapsed_ms": 76.321,
+      "id": "rational-2",
+      "input_sha256": "85f378086ee8c63909454a77321438180386db0719a452b55d334c773b1ec310",
+      "metrics": {
+        "normalized_edit": 0.17391304347826086,
+        "normalized_exact": false,
+        "normalized_output": "\\frac{\\frac ab}{c+d}",
+        "normalized_reference": "\\frac{\\frac{a}{b}}{c+d}",
+        "raw_exact": false
+      },
+      "peak_rss": 518733824,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          64,
+          66
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "22dd5ca15503fbfbe26e2d077de21be0d92d3719a063d47110dcc6697672b4af"
+      },
+      "raw": "\\frac { \\frac a b } { c + d }",
+      "reference": "\\frac{\\frac{a}{b}}{c+d}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          293.697998046875,
+          651.7484741210938,
+          318.302001953125,
+          675.9528198242188
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            7,
+            7,
+            7,
+            10
+          ],
+          "detected_pixels": [
+            587,
+            232,
+            637,
+            281
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c2.png",
+          "hit_count": 2,
+          "interference": [
+            [
+              "char",
+              63
+            ],
+            [
+              "path",
+              9
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              42
+            ],
+            [
+              "char",
+              43
+            ],
+            [
+              "char",
+              44
+            ],
+            [
+              "char",
+              63
+            ],
+            [
+              "path",
+              9
+            ]
+          ],
+          "nearby_count": 5,
+          "page_clamped": false,
+          "pdf_box": [
+            290.0,
+            646.5,
+            322.0,
+            679.5
+          ],
+          "pixels": [
+            580,
+            225,
+            644,
+            291
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            7,
+            10,
+            7,
+            10
+          ],
+          "sha256": "85f378086ee8c63909454a77321438180386db0719a452b55d334c773b1ec310",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "char",
+              42
+            ],
+            [
+              "char",
+              44
+            ],
+            [
+              "char",
+              63
+            ],
+            [
+              "path",
+              9
+            ]
+          ]
+        },
+        "id": "p1-c2",
+        "path": "rational-2-B.png",
+        "warnings": [
+          "inferred fraction membership"
+        ]
+      },
+      "source_sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        263,
+        277,
+        300,
+        345,
+        261,
+        262,
+        318,
+        274,
+        296,
+        261,
+        2
+      ],
+      "wall_ms": 76.569,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "f9613f3d0a516e894029742706beffd61952307ddba5178222e3a1e077c00b2e",
+      "elapsed_ms": 138.602,
+      "id": "quadrature-4",
+      "input_sha256": "f9613f3d0a516e894029742706beffd61952307ddba5178222e3a1e077c00b2e",
+      "metrics": {
+        "normalized_edit": 0.21621621621621623,
+        "normalized_exact": false,
+        "normalized_output": "\\frac{f(x_{1})-f(x_{0})}{x_{1}-x_{0}}",
+        "normalized_reference": "\\frac{f(x_1)-f(x_0)}{x_1-x_0}",
+        "raw_exact": false
+      },
+      "peak_rss": 519028736,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          140,
+          59
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "90ab493499b33725ff9ae242de48fd35c33569808e96d3d6666dc8d6ab43d9a5"
+      },
+      "raw": "\\frac { f ( x _ { 1 } ) - f ( x _ { 0 } ) } { x _ { 1 } - x _ { 0 } }",
+      "reference": "\\frac{f(x_1)-f(x_0)}{x_1-x_0}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "quadrature-4-A.png",
+        "pixels": [
+          546,
+          215,
+          678,
+          266
+        ],
+        "sha256": "f9613f3d0a516e894029742706beffd61952307ddba5178222e3a1e077c00b2e",
+        "white_border": 4
+      },
+      "source_sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        329,
+        267,
+        282,
+        264,
+        262,
+        268,
+        261,
+        266,
+        272,
+        329,
+        267,
+        282,
+        264,
+        262,
+        279,
+        261,
+        266,
+        261,
+        262,
+        282,
+        264,
+        262,
+        268,
+        261,
+        272,
+        282,
+        264,
+        262,
+        279,
+        261,
+        261,
+        2
+      ],
+      "wall_ms": 138.893,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "942b91c0081755bb5f9977b970a61d2aaa0d2c86eb921cca431551ae7721e405",
+      "elapsed_ms": 136.598,
+      "id": "quadrature-4",
+      "input_sha256": "942b91c0081755bb5f9977b970a61d2aaa0d2c86eb921cca431551ae7721e405",
+      "metrics": {
+        "normalized_edit": 0.21621621621621623,
+        "normalized_exact": false,
+        "normalized_output": "\\frac{f(x_{1})-f(x_{0})}{x_{1}-x_{0}}",
+        "normalized_reference": "\\frac{f(x_1)-f(x_0)}{x_1-x_0}",
+        "raw_exact": false
+      },
+      "peak_rss": 519995392,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          148,
+          63
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "3a7cc2f5393b4c78effe50e916881440d3a18eba246b3b188e53bf20e46cf781"
+      },
+      "raw": "\\frac { f ( x _ { 1 } ) - f ( x _ { 0 } ) } { x _ { 1 } - x _ { 0 } }",
+      "reference": "\\frac{f(x_1)-f(x_0)}{x_1-x_0}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          272.92999267578125,
+          659.4046020507812,
+          339.07000732421875,
+          684.2448120117188
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            8,
+            8,
+            6
+          ],
+          "detected_pixels": [
+            546,
+            216,
+            678,
+            265
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c4.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [
+            [
+              "char",
+              73
+            ],
+            [
+              "char",
+              109
+            ]
+          ],
+          "nearby_count": 2,
+          "page_clamped": false,
+          "pdf_box": [
+            269.0,
+            656.5,
+            343.0,
+            688.0
+          ],
+          "pixels": [
+            538,
+            208,
+            686,
+            271
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "sha256": "942b91c0081755bb5f9977b970a61d2aaa0d2c86eb921cca431551ae7721e405",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c4",
+        "path": "quadrature-4-B.png",
+        "warnings": []
+      },
+      "source_sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        329,
+        267,
+        282,
+        264,
+        262,
+        268,
+        261,
+        266,
+        272,
+        329,
+        267,
+        282,
+        264,
+        262,
+        279,
+        261,
+        266,
+        261,
+        262,
+        282,
+        264,
+        262,
+        268,
+        261,
+        272,
+        282,
+        264,
+        262,
+        279,
+        261,
+        261,
+        2
+      ],
+      "wall_ms": 136.845,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "4f4a57a300267e7625e3b6590910d5f28f923e03447aea6df29d96f468cfadeb",
+      "elapsed_ms": 99.956,
+      "id": "energy-3",
+      "input_sha256": "4f4a57a300267e7625e3b6590910d5f28f923e03447aea6df29d96f468cfadeb",
+      "metrics": {
+        "normalized_edit": 0.08,
+        "normalized_exact": false,
+        "normalized_output": "\\int_{-1}^{1}u(x)^{2}\\,dx",
+        "normalized_reference": "\\int_{-1}^{1}u(x)^2\\,dx",
+        "raw_exact": false
+      },
+      "peak_rss": 520077312,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          125,
+          62
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "160255ea53a9e13a16c90438f4f1865e87d96b1daeb4f313010df3042cfe3cfe"
+      },
+      "raw": "\\int _ { - 1 } ^ { 1 } u ( x ) ^ { 2 } \\, d x",
+      "reference": "\\int_{-1}^{1} u(x)^2\\,dx",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "energy-3-A.png",
+        "pixels": [
+          299,
+          289,
+          416,
+          343
+        ],
+        "sha256": "4f4a57a300267e7625e3b6590910d5f28f923e03447aea6df29d96f468cfadeb",
+        "white_border": 4
+      },
+      "source_sha256": "c2477547627b702af7d0eb8c0995146aad3036ecf2fe039338e8e67f8cb7dcf1",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        370,
+        264,
+        262,
+        272,
+        268,
+        261,
+        265,
+        262,
+        268,
+        261,
+        328,
+        267,
+        282,
+        266,
+        265,
+        262,
+        269,
+        261,
+        307,
+        296,
+        282,
+        2
+      ],
+      "wall_ms": 100.224,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "73b55c0fe3cdd7fd0789d9b6697ea21fbecb4684aabbbec8e3a3b3942b76cf00",
+      "elapsed_ms": 99.852,
+      "id": "energy-3",
+      "input_sha256": "73b55c0fe3cdd7fd0789d9b6697ea21fbecb4684aabbbec8e3a3b3942b76cf00",
+      "metrics": {
+        "normalized_edit": 0.08,
+        "normalized_exact": false,
+        "normalized_output": "\\int_{-1}^{1}u(x)^{2}\\,dx",
+        "normalized_reference": "\\int_{-1}^{1}u(x)^2\\,dx",
+        "raw_exact": false
+      },
+      "peak_rss": 520077312,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          126,
+          68
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "ecfcfd785b57bd89df8f402135c156fc10c0494af1dcb56eac54b8e21b44fab5"
+      },
+      "raw": "\\int _ { - 1 } ^ { 1 } u ( x ) ^ { 2 } \\, d x",
+      "reference": "\\int_{-1}^{1} u(x)^2\\,dx",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          150.0009307861328,
+          620.4619750976562,
+          207.5248260498047,
+          647.3480834960938
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            3,
+            10,
+            8,
+            4
+          ],
+          "detected_pixels": [
+            300,
+            289,
+            415,
+            343
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c5.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [
+            [
+              "char",
+              152
+            ],
+            [
+              "char",
+              153
+            ],
+            [
+              "char",
+              154
+            ],
+            [
+              "char",
+              155
+            ],
+            [
+              "char",
+              156
+            ],
+            [
+              "char",
+              157
+            ]
+          ],
+          "nearby_count": 6,
+          "page_clamped": false,
+          "pdf_box": [
+            148.5,
+            618.5,
+            211.5,
+            652.5
+          ],
+          "pixels": [
+            297,
+            279,
+            423,
+            347
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "sha256": "73b55c0fe3cdd7fd0789d9b6697ea21fbecb4684aabbbec8e3a3b3942b76cf00",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c5",
+        "path": "energy-3-B.png",
+        "warnings": [
+          "inferred font grouping"
+        ]
+      },
+      "source_sha256": "c2477547627b702af7d0eb8c0995146aad3036ecf2fe039338e8e67f8cb7dcf1",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        370,
+        264,
+        262,
+        272,
+        268,
+        261,
+        265,
+        262,
+        268,
+        261,
+        328,
+        267,
+        282,
+        266,
+        265,
+        262,
+        269,
+        261,
+        307,
+        296,
+        282,
+        2
+      ],
+      "wall_ms": 100.106,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "f214d08ed073844b5fec0922f9d0f9cacb80feeb913363b6ac6962f418cb3737",
+      "elapsed_ms": 101.766,
+      "id": "chains-7",
+      "input_sha256": "f214d08ed073844b5fec0922f9d0f9cacb80feeb913363b6ac6962f418cb3737",
+      "metrics": {
+        "normalized_edit": 0.08,
+        "normalized_exact": false,
+        "normalized_output": "\\prod_{j=1}^{n}(1+qw_{j})",
+        "normalized_reference": "\\prod_{j=1}^{n}(1+qw_j)",
+        "raw_exact": false
+      },
+      "peak_rss": 520077312,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          127,
+          72
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "d3a8874d603a9fe1198b67f533ae385e5cad38e2c16a6893e334353dc6109686"
+      },
+      "raw": "\\prod _ { j = 1 } ^ { n } ( 1 + q w _ { j } )",
+      "reference": "\\prod_{j=1}^{n}(1+q w_j)",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "chains-7-A.png",
+        "pixels": [
+          815,
+          245,
+          934,
+          309
+        ],
+        "sha256": "f214d08ed073844b5fec0922f9d0f9cacb80feeb913363b6ac6962f418cb3737",
+        "white_border": 4
+      },
+      "source_sha256": "ab2935fdccb5f3e9a67627cd9b351bd2791edddc5a6112dc39e1214aff886e21",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        522,
+        264,
+        262,
+        306,
+        270,
+        268,
+        261,
+        265,
+        262,
+        284,
+        261,
+        267,
+        268,
+        274,
+        349,
+        435,
+        264,
+        262,
+        306,
+        261,
+        266,
+        2
+      ],
+      "wall_ms": 102.031,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "cb5f2f09c47920cf9b6b09ec7888bc62716dd51ba03deabc6c503b5709b38d49",
+      "elapsed_ms": 100.006,
+      "id": "chains-7",
+      "input_sha256": "cb5f2f09c47920cf9b6b09ec7888bc62716dd51ba03deabc6c503b5709b38d49",
+      "metrics": {
+        "normalized_edit": 0.08,
+        "normalized_exact": false,
+        "normalized_output": "\\prod_{j=1}^{n}(1+qw_{j})",
+        "normalized_reference": "\\prod_{j=1}^{n}(1+qw_j)",
+        "raw_exact": false
+      },
+      "peak_rss": 520077312,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          131,
+          63
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "c6a4fd91196587e5d19f46c8942592c051467b7a6672e539b68be4703dda39bc"
+      },
+      "raw": "\\prod _ { j = 1 } ^ { n } ( 1 + q w _ { j } )",
+      "reference": "\\prod_{j=1}^{n}(1+q w_j)",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Matches despite clipped component. Recovery mechanism unknown."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          409.4678649902344,
+          647.6390991210938,
+          466.8157043457031,
+          669.687744140625
+        ],
+        "complete": false,
+        "crop": {
+          "actual": [
+            8,
+            10,
+            8,
+            9
+          ],
+          "detected_pixels": [
+            819,
+            245,
+            934,
+            289
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c5.png",
+          "hit_count": 2,
+          "interference": [
+            [
+              "char",
+              217
+            ],
+            [
+              "char",
+              219
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              217
+            ],
+            [
+              "char",
+              218
+            ],
+            [
+              "char",
+              219
+            ]
+          ],
+          "nearby_count": 3,
+          "page_clamped": false,
+          "pdf_box": [
+            405.5,
+            643.0,
+            471.0,
+            674.5
+          ],
+          "pixels": [
+            811,
+            235,
+            942,
+            298
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "sha256": "cb5f2f09c47920cf9b6b09ec7888bc62716dd51ba03deabc6c503b5709b38d49",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "char",
+              217
+            ],
+            [
+              "char",
+              219
+            ]
+          ]
+        },
+        "id": "p1-c5",
+        "path": "chains-7-B.png",
+        "warnings": [
+          "inferred font grouping"
+        ]
+      },
+      "source_sha256": "ab2935fdccb5f3e9a67627cd9b351bd2791edddc5a6112dc39e1214aff886e21",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        522,
+        264,
+        262,
+        306,
+        270,
+        268,
+        261,
+        265,
+        262,
+        284,
+        261,
+        267,
+        268,
+        274,
+        349,
+        435,
+        264,
+        262,
+        306,
+        261,
+        266,
+        2
+      ],
+      "wall_ms": 100.273,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "29a6ef71e451cff47df03fd40b264147f1db557b0b465bb3a929d2ac708aa142",
+      "elapsed_ms": 88.821,
+      "id": "quadrature-7",
+      "input_sha256": "29a6ef71e451cff47df03fd40b264147f1db557b0b465bb3a929d2ac708aa142",
+      "metrics": {
+        "normalized_edit": 0.0,
+        "normalized_exact": true,
+        "normalized_output": "\\sum_{j=0}^{4}hf(jh)",
+        "normalized_reference": "\\sum_{j=0}^{4}hf(jh)",
+        "raw_exact": false
+      },
+      "peak_rss": 520077312,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          107,
+          76
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "4de90dc837bdaf4f5e852fb70b64e0d802b43efb312fc860a00a3931e9137d91"
+      },
+      "raw": "\\sum _ { j = 0 } ^ { 4 } h f ( j h )",
+      "reference": "\\sum_{j=0}^{4} h f(jh)",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "quadrature-7-A.png",
+        "pixels": [
+          561,
+          397,
+          660,
+          465
+        ],
+        "sha256": "29a6ef71e451cff47df03fd40b264147f1db557b0b465bb3a929d2ac708aa142",
+        "white_border": 4
+      },
+      "source_sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        357,
+        264,
+        262,
+        306,
+        270,
+        279,
+        261,
+        265,
+        262,
+        333,
+        261,
+        379,
+        329,
+        267,
+        306,
+        379,
+        266,
+        2
+      ],
+      "wall_ms": 89.076,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "f71efddc91f720065812e2c0255a05cdba15a975ff74b29528abe20a26064e63",
+      "elapsed_ms": 88.889,
+      "id": "quadrature-7",
+      "input_sha256": "f71efddc91f720065812e2c0255a05cdba15a975ff74b29528abe20a26064e63",
+      "metrics": {
+        "normalized_edit": 0.05,
+        "normalized_exact": false,
+        "normalized_output": "\\sum_{1=0}^{4}hf(jh)",
+        "normalized_reference": "\\sum_{j=0}^{4}hf(jh)",
+        "raw_exact": false
+      },
+      "peak_rss": 520077312,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          113,
+          67
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "35fc9f75d5549112f165907b06f84c25e793b7292e4e2b16d0f96fa19bbd143b"
+      },
+      "raw": "\\sum _ { 1 = 0 } ^ { 4 } h f ( j h )",
+      "reference": "\\sum_{j=0}^{4} h f(jh)",
+      "review": {
+        "category": "summation limit and variable",
+        "critical": true,
+        "faithful": false,
+        "note": "Lower j became 1. Clipping is plausible given intact A."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          281.4789123535156,
+          569.4881591796875,
+          330.0149841308594,
+          593.40283203125
+        ],
+        "complete": false,
+        "crop": {
+          "actual": [
+            8,
+            10,
+            8,
+            9
+          ],
+          "detected_pixels": [
+            563,
+            397,
+            660,
+            445
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c7.png",
+          "hit_count": 3,
+          "interference": [
+            [
+              "char",
+              131
+            ],
+            [
+              "char",
+              156
+            ],
+            [
+              "char",
+              158
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              131
+            ],
+            [
+              "char",
+              156
+            ],
+            [
+              "char",
+              157
+            ],
+            [
+              "char",
+              158
+            ]
+          ],
+          "nearby_count": 4,
+          "page_clamped": false,
+          "pdf_box": [
+            277.5,
+            565.0,
+            334.0,
+            598.5
+          ],
+          "pixels": [
+            555,
+            387,
+            668,
+            454
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "sha256": "f71efddc91f720065812e2c0255a05cdba15a975ff74b29528abe20a26064e63",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "char",
+              131
+            ],
+            [
+              "char",
+              156
+            ],
+            [
+              "char",
+              158
+            ]
+          ]
+        },
+        "id": "p1-c7",
+        "path": "quadrature-7-B.png",
+        "warnings": [
+          "inferred font grouping"
+        ]
+      },
+      "source_sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        357,
+        264,
+        262,
+        268,
+        270,
+        279,
+        261,
+        265,
+        262,
+        333,
+        261,
+        379,
+        329,
+        267,
+        306,
+        379,
+        266,
+        2
+      ],
+      "wall_ms": 89.132,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "358d1ac95f997d0f0cbc2a6b2cdf16be908ec46bac09da743c1880b47ac68ba4",
+      "elapsed_ms": 105.391,
+      "id": "trig-6",
+      "input_sha256": "358d1ac95f997d0f0cbc2a6b2cdf16be908ec46bac09da743c1880b47ac68ba4",
+      "metrics": {
+        "normalized_edit": 0.13333333333333333,
+        "normalized_exact": false,
+        "normalized_output": "\\int_{0}^{2\\pi}\\cos^{2}(t)\\,dt",
+        "normalized_reference": "\\int_0^{2\\pi}\\cos^2(t)\\,dt",
+        "raw_exact": false
+      },
+      "peak_rss": 520077312,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          139,
+          63
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "2c167fd8e29758e762c37fad5939b2014b44f2d7242cc1b11076c1447ab7f82b"
+      },
+      "raw": "\\int _ { 0 } ^ { 2 \\pi } \\cos ^ { 2 } ( t ) \\, d t",
+      "reference": "\\int_0^{2\\pi}\\cos^2(t)\\,dt",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Cosine preserved with presentation differences."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "trig-6-A.png",
+        "pixels": [
+          546,
+          374,
+          677,
+          429
+        ],
+        "sha256": "358d1ac95f997d0f0cbc2a6b2cdf16be908ec46bac09da743c1880b47ac68ba4",
+        "white_border": 4
+      },
+      "source_sha256": "2b95086f0011ccf41f002b7d4b407869dc7530fbc22c85766eeb21d1d1469746",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        370,
+        264,
+        262,
+        279,
+        261,
+        265,
+        262,
+        269,
+        263,
+        356,
+        261,
+        263,
+        555,
+        265,
+        262,
+        269,
+        261,
+        267,
+        293,
+        266,
+        307,
+        296,
+        293,
+        2
+      ],
+      "wall_ms": 105.638,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "8f721a32fd61af26f93b990c33ae8f79c5830e7d0af057b1bdcaa64cd7fbb138",
+      "elapsed_ms": 120.846,
+      "id": "trig-6",
+      "input_sha256": "8f721a32fd61af26f93b990c33ae8f79c5830e7d0af057b1bdcaa64cd7fbb138",
+      "metrics": {
+        "normalized_edit": 0.6231884057971014,
+        "normalized_exact": false,
+        "normalized_output": "\\int _ { 0 } ^ { 2 \\pi } \\operatorname { c o s } ^ { 2 } ( t ) \\, d t",
+        "normalized_reference": "\\int_0^{2\\pi}\\cos^2(t)\\,dt",
+        "raw_exact": false
+      },
+      "peak_rss": 520093696,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          146,
+          71
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "cf1024ea245f41ad3af160c9cf0bbe3bbe6b0008ca6f71113c55e15db54a36f1"
+      },
+      "raw": "\\int _ { 0 } ^ { 2 \\pi } \\operatorname { c o s } ^ { 2 } ( t ) \\, d t",
+      "reference": "\\int_0^{2\\pi}\\cos^2(t)\\,dt",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Cosine preserved with presentation differences."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          273.7079162597656,
+          577.9275512695312,
+          338.5411682128906,
+          604.9730834960938
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            10,
+            8,
+            7
+          ],
+          "detected_pixels": [
+            547,
+            374,
+            677,
+            428
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c6.png",
+          "hit_count": 2,
+          "interference": [
+            [
+              "char",
+              112
+            ],
+            [
+              "char",
+              114
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              112
+            ],
+            [
+              "char",
+              114
+            ],
+            [
+              "char",
+              149
+            ],
+            [
+              "char",
+              154
+            ],
+            [
+              "char",
+              155
+            ]
+          ],
+          "nearby_count": 5,
+          "page_clamped": false,
+          "pdf_box": [
+            269.5,
+            574.5,
+            342.5,
+            610.0
+          ],
+          "pixels": [
+            539,
+            364,
+            685,
+            435
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "sha256": "8f721a32fd61af26f93b990c33ae8f79c5830e7d0af057b1bdcaa64cd7fbb138",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "char",
+              112
+            ],
+            [
+              "char",
+              114
+            ]
+          ]
+        },
+        "id": "p1-c6",
+        "path": "trig-6-B.png",
+        "warnings": [
+          "inferred font grouping"
+        ]
+      },
+      "source_sha256": "2b95086f0011ccf41f002b7d4b407869dc7530fbc22c85766eeb21d1d1469746",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        370,
+        264,
+        262,
+        279,
+        261,
+        265,
+        262,
+        269,
+        263,
+        356,
+        261,
+        263,
+        369,
+        262,
+        318,
+        419,
+        310,
+        261,
+        265,
+        262,
+        269,
+        261,
+        267,
+        293,
+        266,
+        307,
+        296,
+        293,
+        2
+      ],
+      "wall_ms": 121.089,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "1023f0662d3c0d2739e6298248ba20d35210831b37f6c7f8bf8f496e9fb10a26",
+      "elapsed_ms": 86.614,
+      "id": "lab-4",
+      "input_sha256": "1023f0662d3c0d2739e6298248ba20d35210831b37f6c7f8bf8f496e9fb10a26",
+      "metrics": {
+        "normalized_edit": 0.7777777777777778,
+        "normalized_exact": false,
+        "normalized_output": "\\sqrt { \\overline { { \\textrm { x + 1 } } } }",
+        "normalized_reference": "\\sqrt{x+1}",
+        "raw_exact": false
+      },
+      "peak_rss": 520093696,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          113,
+          43
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "5533981c71552bfbd887a05a5c4e3577ef5dd13fd30c867c842af7f2c7de1d6c"
+      },
+      "raw": "\\sqrt { \\overline { { \\textrm { x + 1 } } } }",
+      "reference": "\\sqrt{x+1}",
+      "review": {
+        "category": "added overline",
+        "critical": true,
+        "faithful": false,
+        "note": "Printed radical roof may resemble a separate overline."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "lab-4-A.png",
+        "pixels": [
+          699,
+          999,
+          804,
+          1034
+        ],
+        "sha256": "1023f0662d3c0d2739e6298248ba20d35210831b37f6c7f8bf8f496e9fb10a26",
+        "white_border": 4
+      },
+      "source_sha256": "6b82254d3f34cf979acefef227f54c85f6f7767a93eaa4ae979a27fe72708528",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        418,
+        262,
+        263,
+        493,
+        262,
+        262,
+        263,
+        616,
+        262,
+        282,
+        274,
+        268,
+        261,
+        261,
+        261,
+        261,
+        2
+      ],
+      "wall_ms": 86.888,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "60e50b7f85544cc6b463f1bf679dd38690831e500603d33e9b26daf9c641b602",
+      "elapsed_ms": 81.76,
+      "id": "lab-4",
+      "input_sha256": "60e50b7f85544cc6b463f1bf679dd38690831e500603d33e9b26daf9c641b602",
+      "metrics": {
+        "normalized_edit": 0.6666666666666666,
+        "normalized_exact": false,
+        "normalized_output": "\\sqrt{\\mathrm{\\boldmath~x+1~}}",
+        "normalized_reference": "\\sqrt{x+1}",
+        "raw_exact": false
+      },
+      "peak_rss": 520093696,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          108,
+          52
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "bf541fa8b39d07b8911b043cb34370fa121e703ab5116472d61c84b20c13cffa"
+      },
+      "raw": "\\sqrt { \\mathrm { \\boldmath ~ x + 1 ~ } }",
+      "reference": "\\sqrt{x+1}",
+      "review": {
+        "category": "ambiguous",
+        "critical": false,
+        "faithful": false,
+        "note": "Unusual boldmath inside mathrm. Clipped roof. No TeX execution or credit."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          350.17999267578125,
+          275.3340148925781,
+          393.18798828125,
+          292.5060119628906
+        ],
+        "complete": false,
+        "crop": {
+          "actual": [
+            11,
+            9,
+            11,
+            9
+          ],
+          "detected_pixels": [
+            700,
+            999,
+            786,
+            1033
+          ],
+          "dpi": 144,
+          "em": 14.0,
+          "filename": "p1-c4.png",
+          "hit_count": 1,
+          "interference": [
+            [
+              "path",
+              13
+            ]
+          ],
+          "nearby": [
+            [
+              "path",
+              13
+            ]
+          ],
+          "nearby_count": 1,
+          "page_clamped": false,
+          "pdf_box": [
+            344.5,
+            271.0,
+            398.5,
+            297.0
+          ],
+          "pixels": [
+            689,
+            990,
+            797,
+            1042
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": false,
+          "requested": [
+            11,
+            9,
+            11,
+            9
+          ],
+          "sha256": "60e50b7f85544cc6b463f1bf679dd38690831e500603d33e9b26daf9c641b602",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "path",
+              13
+            ]
+          ]
+        },
+        "id": "p1-c4",
+        "path": "lab-4-B.png",
+        "warnings": []
+      },
+      "source_sha256": "6b82254d3f34cf979acefef227f54c85f6f7767a93eaa4ae979a27fe72708528",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        418,
+        262,
+        263,
+        346,
+        262,
+        263,
+        693,
+        355,
+        282,
+        274,
+        268,
+        355,
+        261,
+        261,
+        2
+      ],
+      "wall_ms": 82.005,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "21593edc1ee6f073e1e39cd78c14633f479babf2569b6e6bcd572a2b7de25dbb",
+      "elapsed_ms": 107.576,
+      "id": "rational-3",
+      "input_sha256": "21593edc1ee6f073e1e39cd78c14633f479babf2569b6e6bcd572a2b7de25dbb",
+      "metrics": {
+        "normalized_edit": 0.13333333333333333,
+        "normalized_exact": false,
+        "normalized_output": "\\frac{x^{2}+1}{\\sqrt{1+x^{4}}}",
+        "normalized_reference": "\\frac{x^2+1}{\\sqrt{1+x^4}}",
+        "raw_exact": false
+      },
+      "peak_rss": 520093696,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          86,
+          62
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "9844364bae9c3c77499920d75fe0e1e9d50601e12630ff8d64da92d12645fad7"
+      },
+      "raw": "\\frac { x ^ { 2 } + 1 } { \\sqrt { 1 + x ^ { 4 } } }",
+      "reference": "\\frac{x^2+1}{\\sqrt{1+x^4}}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "rational-3-A.png",
+        "pixels": [
+          573,
+          288,
+          651,
+          342
+        ],
+        "sha256": "21593edc1ee6f073e1e39cd78c14633f479babf2569b6e6bcd572a2b7de25dbb",
+        "white_border": 4
+      },
+      "source_sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        282,
+        265,
+        262,
+        269,
+        261,
+        274,
+        268,
+        261,
+        262,
+        263,
+        418,
+        262,
+        268,
+        274,
+        282,
+        265,
+        262,
+        333,
+        261,
+        261,
+        261,
+        2
+      ],
+      "wall_ms": 107.813,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "d35f87cec41bdbbe779f2b9a2b74882c36b2715c07e9ddd99d5539688ff5677e",
+      "elapsed_ms": 105.513,
+      "id": "rational-3",
+      "input_sha256": "d35f87cec41bdbbe779f2b9a2b74882c36b2715c07e9ddd99d5539688ff5677e",
+      "metrics": {
+        "normalized_edit": 0.13333333333333333,
+        "normalized_exact": false,
+        "normalized_output": "\\frac{x^{2}+1}{\\sqrt{1+x^{4}}}",
+        "normalized_reference": "\\frac{x^2+1}{\\sqrt{1+x^4}}",
+        "raw_exact": false
+      },
+      "peak_rss": 520093696,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          96,
+          69
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "bbea380783be9d76f989bc730f1a73c136508b699e4924b6405c306ac45f364c"
+      },
+      "raw": "\\frac { x ^ { 2 } + 1 } { \\sqrt { 1 + x ^ { 4 } } }",
+      "reference": "\\frac{x^2+1}{\\sqrt{1+x^4}}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          286.1409912109375,
+          621.13916015625,
+          325.8590087890625,
+          647.9130859375
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            6,
+            8,
+            9
+          ],
+          "detected_pixels": [
+            572,
+            288,
+            652,
+            342
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c3.png",
+          "hit_count": 1,
+          "interference": [
+            [
+              "char",
+              87
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              53
+            ],
+            [
+              "char",
+              55
+            ],
+            [
+              "char",
+              57
+            ],
+            [
+              "char",
+              83
+            ],
+            [
+              "char",
+              87
+            ]
+          ],
+          "nearby_count": 5,
+          "page_clamped": false,
+          "pdf_box": [
+            282.0,
+            616.5,
+            330.0,
+            651.0
+          ],
+          "pixels": [
+            564,
+            282,
+            660,
+            351
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "sha256": "d35f87cec41bdbbe779f2b9a2b74882c36b2715c07e9ddd99d5539688ff5677e",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "char",
+              87
+            ]
+          ]
+        },
+        "id": "p1-c3",
+        "path": "rational-3-B.png",
+        "warnings": [
+          "inferred fraction membership"
+        ]
+      },
+      "source_sha256": "b968984c31378ec7b9569f6b811617a8c59b321d50c67de6dae7c74938e55223",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        277,
+        262,
+        282,
+        265,
+        262,
+        269,
+        261,
+        274,
+        268,
+        261,
+        262,
+        263,
+        418,
+        262,
+        268,
+        274,
+        282,
+        265,
+        262,
+        333,
+        261,
+        261,
+        261,
+        2
+      ],
+      "wall_ms": 105.76,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "15d1e8d967c63c2cc65f5da97ac0473803528bddf3d2fb1691bc1c51f61b416c",
+      "elapsed_ms": 130.185,
+      "id": "quadrature-6",
+      "input_sha256": "15d1e8d967c63c2cc65f5da97ac0473803528bddf3d2fb1691bc1c51f61b416c",
+      "metrics": {
+        "normalized_edit": 0.15789473684210525,
+        "normalized_exact": false,
+        "normalized_output": "\\int_{x_{0}}^{x_{1}}\\sqrt{4-y^{2}}\\,dy",
+        "normalized_reference": "\\int_{x_0}^{x_1}\\sqrt{4-y^2}\\,dy",
+        "raw_exact": false
+      },
+      "peak_rss": 520093696,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          159,
+          62
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "ce29ef29966fe555458aa348097968515df158f3bfac604d0c4a8b18224f2eff"
+      },
+      "raw": "\\int _ { x _ { 0 } } ^ { x _ { 1 } } \\sqrt { 4 - y ^ { 2 } } \\, d y",
+      "reference": "\\int_{x_0}^{x_1}\\sqrt{4-y^2}\\,dy",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "quadrature-6-A.png",
+        "pixels": [
+          537,
+          335,
+          688,
+          389
+        ],
+        "sha256": "15d1e8d967c63c2cc65f5da97ac0473803528bddf3d2fb1691bc1c51f61b416c",
+        "white_border": 4
+      },
+      "source_sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        370,
+        264,
+        262,
+        282,
+        264,
+        262,
+        279,
+        261,
+        261,
+        265,
+        262,
+        282,
+        264,
+        262,
+        268,
+        261,
+        261,
+        263,
+        418,
+        262,
+        333,
+        272,
+        338,
+        265,
+        262,
+        269,
+        261,
+        261,
+        307,
+        296,
+        338,
+        2
+      ],
+      "wall_ms": 130.441,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "30bcee18f2a7c0f7e9cedeebe65564f85dc35d73445f9efd43ce45492b8c18af",
+      "elapsed_ms": 131.055,
+      "id": "quadrature-6",
+      "input_sha256": "30bcee18f2a7c0f7e9cedeebe65564f85dc35d73445f9efd43ce45492b8c18af",
+      "metrics": {
+        "normalized_edit": 0.15789473684210525,
+        "normalized_exact": false,
+        "normalized_output": "\\int_{x_{0}}^{x_{1}}\\sqrt{4-y^{2}}\\,dy",
+        "normalized_reference": "\\int_{x_0}^{x_1}\\sqrt{4-y^2}\\,dy",
+        "raw_exact": false
+      },
+      "peak_rss": 520093696,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          165,
+          70
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "8b5e1eb13a732b8171a06c9ff671338570c090f9f23881b6ca5c7a51e25a464b"
+      },
+      "raw": "\\int _ { x _ { 0 } } ^ { x _ { 1 } } \\sqrt { 4 - y ^ { 2 } } \\, d y",
+      "reference": "\\int_{x_0}^{x_1}\\sqrt{4-y^2}\\,dy",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Same visible notation under spacing and grouping differences"
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          268.8369140625,
+          598.1154174804688,
+          343.37420654296875,
+          624.4428100585938
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            7,
+            8,
+            10
+          ],
+          "detected_pixels": [
+            538,
+            335,
+            687,
+            388
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c6.png",
+          "hit_count": 1,
+          "interference": [
+            [
+              "char",
+              153
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              119
+            ],
+            [
+              "char",
+              120
+            ],
+            [
+              "char",
+              121
+            ],
+            [
+              "char",
+              153
+            ]
+          ],
+          "nearby_count": 4,
+          "page_clamped": false,
+          "pdf_box": [
+            265.0,
+            593.0,
+            347.5,
+            628.0
+          ],
+          "pixels": [
+            530,
+            328,
+            695,
+            398
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "sha256": "30bcee18f2a7c0f7e9cedeebe65564f85dc35d73445f9efd43ce45492b8c18af",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "char",
+              119
+            ],
+            [
+              "char",
+              121
+            ],
+            [
+              "char",
+              153
+            ]
+          ]
+        },
+        "id": "p1-c6",
+        "path": "quadrature-6-B.png",
+        "warnings": [
+          "inferred font grouping"
+        ]
+      },
+      "source_sha256": "0610831291123464b0cfab2a571c2f201e6d200e09d36b39f14257bb26fc09ec",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        370,
+        264,
+        262,
+        282,
+        264,
+        262,
+        279,
+        261,
+        261,
+        265,
+        262,
+        282,
+        264,
+        262,
+        268,
+        261,
+        261,
+        263,
+        418,
+        262,
+        333,
+        272,
+        338,
+        265,
+        262,
+        269,
+        261,
+        261,
+        307,
+        296,
+        338,
+        2
+      ],
+      "wall_ms": 131.322,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "e05fa31586727f760e2d08476d44ed4b3051b3d23414e316fd58810ad94c41a9",
+      "elapsed_ms": 161.111,
+      "id": "switching-2",
+      "input_sha256": "e05fa31586727f760e2d08476d44ed4b3051b3d23414e316fd58810ad94c41a9",
+      "metrics": {
+        "normalized_edit": 0.6063829787234043,
+        "normalized_exact": false,
+        "normalized_output": "\\left[ \\begin{matrix} { 1 } & { - 2 } & { 4 } \\\\ { 0 } & { 3 } & { 5 } \\\\ \\end{matrix} \\right]",
+        "normalized_reference": "\\begin{bmatrix}1&-2&4\\\\0&3&5\\end{bmatrix}",
+        "raw_exact": false
+      },
+      "peak_rss": 520208384,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          117,
+          66
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "d6bf7646b04d30b9cc36bb43c5c0949e1ea632f0c59b1b5204a272e0b6048d52"
+      },
+      "raw": "\\left[ \\begin{matrix} { 1 } & { - 2 } & { 4 } \\\\ { 0 } & { 3 } & { 5 } \\\\ \\end{matrix} \\right]",
+      "reference": "\\begin{bmatrix}1&-2&4\\\\0&3&5\\end{bmatrix}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Matching rows, delimiters and cells. Alternate wrappers, alignment or trailing row separator."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "switching-2-A.png",
+        "pixels": [
+          557,
+          251,
+          666,
+          309
+        ],
+        "sha256": "e05fa31586727f760e2d08476d44ed4b3051b3d23414e316fd58810ad94c41a9",
+        "white_border": 4
+      },
+      "source_sha256": "ec0b55968972d5d579ff289d0c83e06b6c66e4bdff3baa27dc55f734e50a37bf",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        303,
+        63,
+        263,
+        422,
+        95,
+        472,
+        97,
+        262,
+        268,
+        261,
+        319,
+        262,
+        272,
+        269,
+        261,
+        319,
+        262,
+        333,
+        261,
+        337,
+        262,
+        279,
+        261,
+        319,
+        262,
+        312,
+        261,
+        319,
+        262,
+        431,
+        261,
+        337,
+        263,
+        420,
+        95,
+        472,
+        97,
+        263,
+        304,
+        65,
+        2
+      ],
+      "wall_ms": 161.347,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "c650e76afddf1209921e284ceaea5824e8d43e4516252714a86f8d8ba0f2d359",
+      "elapsed_ms": 160.757,
+      "id": "switching-2",
+      "input_sha256": "c650e76afddf1209921e284ceaea5824e8d43e4516252714a86f8d8ba0f2d359",
+      "metrics": {
+        "normalized_edit": 0.6063829787234043,
+        "normalized_exact": false,
+        "normalized_output": "\\left[ \\begin{matrix} { 1 } & { - 2 } & { 4 } \\\\ { 0 } & { 3 } & { 5 } \\\\ \\end{matrix} \\right]",
+        "normalized_reference": "\\begin{bmatrix}1&-2&4\\\\0&3&5\\end{bmatrix}",
+        "raw_exact": false
+      },
+      "peak_rss": 520486912,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          118,
+          73
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "5da23f316755ea91a8ca1874d49c26ce43f2d3709552c0f6828d99103b267111"
+      },
+      "raw": "\\left[ \\begin{matrix} { 1 } & { - 2 } & { 4 } \\\\ { 0 } & { 3 } & { 5 } \\\\ \\end{matrix} \\right]",
+      "reference": "\\begin{bmatrix}1&-2&4\\\\0&3&5\\end{bmatrix}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Matching rows, delimiters and cells. Alternate wrappers, alignment or trailing row separator."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          279.28778076171875,
+          637.7716674804688,
+          332.70257568359375,
+          666.4402465820312
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            9,
+            7,
+            3,
+            9
+          ],
+          "detected_pixels": [
+            559,
+            251,
+            665,
+            308
+          ],
+          "dpi": 144,
+          "em": 11.9552001953125,
+          "filename": "p1-c2.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [
+            [
+              "char",
+              36
+            ],
+            [
+              "char",
+              82
+            ],
+            [
+              "char",
+              83
+            ],
+            [
+              "char",
+              85
+            ],
+            [
+              "char",
+              89
+            ],
+            [
+              "char",
+              90
+            ]
+          ],
+          "nearby_count": 6,
+          "page_clamped": false,
+          "pdf_box": [
+            275.0,
+            633.5,
+            334.0,
+            670.0
+          ],
+          "pixels": [
+            550,
+            244,
+            668,
+            317
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            9,
+            11,
+            9,
+            11
+          ],
+          "sha256": "c650e76afddf1209921e284ceaea5824e8d43e4516252714a86f8d8ba0f2d359",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c2",
+        "path": "switching-2-B.png",
+        "warnings": [
+          "inferred font grouping"
+        ]
+      },
+      "source_sha256": "ec0b55968972d5d579ff289d0c83e06b6c66e4bdff3baa27dc55f734e50a37bf",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        303,
+        63,
+        263,
+        422,
+        95,
+        472,
+        97,
+        262,
+        268,
+        261,
+        319,
+        262,
+        272,
+        269,
+        261,
+        319,
+        262,
+        333,
+        261,
+        337,
+        262,
+        279,
+        261,
+        319,
+        262,
+        312,
+        261,
+        319,
+        262,
+        431,
+        261,
+        337,
+        263,
+        420,
+        95,
+        472,
+        97,
+        263,
+        304,
+        65,
+        2
+      ],
+      "wall_ms": 160.991,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "96aa4a28abe79c9ff84d29d67d4701eab5997af81a7d26993e83ea15226fe43a",
+      "elapsed_ms": 160.279,
+      "id": "matrix-3",
+      "input_sha256": "96aa4a28abe79c9ff84d29d67d4701eab5997af81a7d26993e83ea15226fe43a",
+      "metrics": {
+        "normalized_edit": 0.4888888888888889,
+        "normalized_exact": false,
+        "normalized_output": "g ( x ) = \\begin{cases} { 2 x } & { x < 0 } \\\\ { x ^ { 2 } } & { x \\geq 0 } \\\\ \\end{cases}",
+        "normalized_reference": "g(x)=\\begin{cases}2x&x<0\\\\x^2&x\\ge0\\end{cases}",
+        "raw_exact": false
+      },
+      "peak_rss": 520486912,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          194,
+          74
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "7fad63d322c4a0e27991fa8240a6691067b5e4f3d3411e0c4013f34f2952c7d0"
+      },
+      "raw": "g ( x ) = \\begin{cases} { 2 x } & { x < 0 } \\\\ { x ^ { 2 } } & { x \\geq 0 } \\\\ \\end{cases}",
+      "reference": "g(x)=\\begin{cases}2x&x<0\\\\x^2&x\\ge0\\end{cases}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Matching rows, delimiters and cells. Alternate wrappers, alignment or trailing row separator."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "matrix-3-A.png",
+        "pixels": [
+          517,
+          296,
+          703,
+          362
+        ],
+        "sha256": "96aa4a28abe79c9ff84d29d67d4701eab5997af81a7d26993e83ea15226fe43a",
+        "white_border": 4
+      },
+      "source_sha256": "8abf25f6446e9257587653bd4b76a5d85491d18660795da33be101bca0257885",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        75,
+        267,
+        282,
+        266,
+        270,
+        263,
+        422,
+        95,
+        532,
+        97,
+        262,
+        269,
+        282,
+        261,
+        319,
+        262,
+        282,
+        487,
+        279,
+        261,
+        337,
+        262,
+        282,
+        265,
+        262,
+        269,
+        261,
+        261,
+        319,
+        262,
+        282,
+        263,
+        509,
+        279,
+        261,
+        337,
+        263,
+        420,
+        95,
+        532,
+        97,
+        2
+      ],
+      "wall_ms": 160.51,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "f423bd1360d111a5c3a92e5b6ac6204c373f8486aefbbcd457518559e1b8a1e2",
+      "elapsed_ms": 160.688,
+      "id": "matrix-3",
+      "input_sha256": "f423bd1360d111a5c3a92e5b6ac6204c373f8486aefbbcd457518559e1b8a1e2",
+      "metrics": {
+        "normalized_edit": 0.4888888888888889,
+        "normalized_exact": false,
+        "normalized_output": "g ( x ) = \\begin{cases} { 2 x } & { x < 0 } \\\\ { x ^ { 2 } } & { x \\geq 0 } \\\\ \\end{cases}",
+        "normalized_reference": "g(x)=\\begin{cases}2x&x<0\\\\x^2&x\\ge0\\end{cases}",
+        "raw_exact": false
+      },
+      "peak_rss": 520486912,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          199,
+          83
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "d5ea51e1aa024aabda317a9b6a1ec19d3658d6cd8fbae44aa798525bc90407d2"
+      },
+      "raw": "g ( x ) = \\begin{cases} { 2 x } & { x < 0 } \\\\ { x ^ { 2 } } & { x \\geq 0 } \\\\ \\end{cases}",
+      "reference": "g(x)=\\begin{cases}2x&x<0\\\\x^2&x\\ge0\\end{cases}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Matching rows, delimiters and cells. Alternate wrappers, alignment or trailing row separator."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          259.32562255859375,
+          611.418701171875,
+          351.1970520019531,
+          644.1241455078125
+        ],
+        "complete": true,
+        "crop": {
+          "actual": [
+            8,
+            8,
+            8,
+            10
+          ],
+          "detected_pixels": [
+            519,
+            296,
+            702,
+            361
+          ],
+          "dpi": 144,
+          "em": 10.909099578857422,
+          "filename": "p1-c3.png",
+          "hit_count": 1,
+          "interference": [
+            [
+              "char",
+              104
+            ]
+          ],
+          "nearby": [
+            [
+              "char",
+              49
+            ],
+            [
+              "char",
+              62
+            ],
+            [
+              "char",
+              104
+            ]
+          ],
+          "nearby_count": 3,
+          "page_clamped": false,
+          "pdf_box": [
+            255.5,
+            606.5,
+            355.0,
+            648.0
+          ],
+          "pixels": [
+            511,
+            288,
+            710,
+            371
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "nonmember bounds intersect crop",
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "sha256": "f423bd1360d111a5c3a92e5b6ac6204c373f8486aefbbcd457518559e1b8a1e2",
+          "status": "POSSIBLE_CONTAMINATION",
+          "uncertain_elements": [
+            [
+              "char",
+              104
+            ]
+          ]
+        },
+        "id": "p1-c3",
+        "path": "matrix-3-B.png",
+        "warnings": [
+          "inferred font grouping"
+        ]
+      },
+      "source_sha256": "8abf25f6446e9257587653bd4b76a5d85491d18660795da33be101bca0257885",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        75,
+        267,
+        282,
+        266,
+        270,
+        263,
+        422,
+        95,
+        532,
+        97,
+        262,
+        269,
+        282,
+        261,
+        319,
+        262,
+        282,
+        487,
+        279,
+        261,
+        337,
+        262,
+        282,
+        265,
+        262,
+        269,
+        261,
+        261,
+        319,
+        262,
+        282,
+        263,
+        509,
+        279,
+        261,
+        337,
+        263,
+        420,
+        95,
+        532,
+        97,
+        2
+      ],
+      "wall_ms": 160.948,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "A",
+      "confidence": null,
+      "crop_id": "2be096017cf92778fa2578237830ea39240d1c2e2e13c2f2dbf90d0d6fdf4420",
+      "elapsed_ms": 197.609,
+      "id": "switching-3",
+      "input_sha256": "2be096017cf92778fa2578237830ea39240d1c2e2e13c2f2dbf90d0d6fdf4420",
+      "metrics": {
+        "normalized_edit": 0.543859649122807,
+        "normalized_exact": false,
+        "normalized_output": "\\begin{aligned} { z } & { { } = F ( 2 ) + F ( 0 ) } \\\\ { } & { { } = 4 + 0 } \\\\ { } & { { } = 4 } \\\\ \\end{aligned}",
+        "normalized_reference": "\\begin{aligned}z&=F(2)+F(0)\\\\&=4+0\\\\&=4\\end{aligned}",
+        "raw_exact": false
+      },
+      "peak_rss": 520667136,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          175,
+          94
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "bab155d0382f230c32d4877680d5d427d5637c56f79a22b3fb98478a3071c5f1"
+      },
+      "raw": "\\begin{aligned} { z } & { { } = F ( 2 ) + F ( 0 ) } \\\\ { } & { { } = 4 + 0 } \\\\ { } & { { } = 4 } \\\\ \\end{aligned}",
+      "reference": "\\begin{aligned}z&=F(2)+F(0)\\\\&=4+0\\\\&=4\\end{aligned}",
+      "review": {
+        "category": "formatting",
+        "critical": false,
+        "faithful": true,
+        "note": "Matching rows, delimiters and cells. Alternate wrappers, alignment or trailing row separator."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "isolated_mask": false,
+        "path": "switching-3-A.png",
+        "pixels": [
+          528,
+          318,
+          695,
+          404
+        ],
+        "sha256": "2be096017cf92778fa2578237830ea39240d1c2e2e13c2f2dbf90d0d6fdf4420",
+        "white_border": 4
+      },
+      "source_sha256": "ec0b55968972d5d579ff289d0c83e06b6c66e4bdff3baa27dc55f734e50a37bf",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        422,
+        95,
+        552,
+        97,
+        262,
+        332,
+        261,
+        319,
+        262,
+        262,
+        261,
+        270,
+        399,
+        267,
+        269,
+        266,
+        274,
+        399,
+        267,
+        279,
+        266,
+        261,
+        337,
+        262,
+        261,
+        319,
+        262,
+        262,
+        261,
+        270,
+        333,
+        274,
+        279,
+        261,
+        337,
+        262,
+        261,
+        319,
+        262,
+        262,
+        261,
+        270,
+        333,
+        261,
+        337,
+        263,
+        420,
+        95,
+        552,
+        97,
+        2
+      ],
+      "wall_ms": 197.863,
+      "warnings": [
+        "aspect changed"
+      ]
+    },
+    {
+      "cold": false,
+      "condition": "B",
+      "confidence": null,
+      "crop_id": "d0d4182bdacae237735b0e82045a4ee779053bac8f1aae712b7d5cc82fe80607",
+      "elapsed_ms": 160.713,
+      "id": "switching-3",
+      "input_sha256": "d0d4182bdacae237735b0e82045a4ee779053bac8f1aae712b7d5cc82fe80607",
+      "metrics": {
+        "normalized_edit": 0.4946236559139785,
+        "normalized_exact": false,
+        "normalized_output": "\\begin{aligned} { z } & { { } = F ( 2 ) + F ( 0 ) } \\\\ { } & { { } = 4 + 0 } \\\\ \\end{aligned}",
+        "normalized_reference": "\\begin{aligned}z&=F(2)+F(0)\\\\&=4+0\\\\&=4\\end{aligned}",
+        "raw_exact": false
+      },
+      "peak_rss": 520667136,
+      "preprocessing": {
+        "aspect_changed": true,
+        "dimensions": [
+          183,
+          74
+        ],
+        "downsampled": false,
+        "dpi": [
+          143.99259999999998,
+          143.99259999999998
+        ],
+        "resized_rgb_sha256": "aa91dec96c3382a436f11286dc0843d9e9a0fe50e8597f0dacd8e4cc0e48b1da"
+      },
+      "raw": "\\begin{aligned} { z } & { { } = F ( 2 ) + F ( 0 ) } \\\\ { } & { { } = 4 + 0 } \\\\ \\end{aligned}",
+      "reference": "\\begin{aligned}z&=F(2)+F(0)\\\\&=4+0\\\\&=4\\end{aligned}",
+      "review": {
+        "category": "incomplete multiline",
+        "critical": true,
+        "faithful": false,
+        "note": "Last equality missing from crop and prediction."
+      },
+      "schema_version": "recognition-1.0",
+      "source": {
+        "box": [
+          264.2850646972656,
+          606.1544799804688,
+          346.95526123046875,
+          632.9664306640625
+        ],
+        "complete": false,
+        "crop": {
+          "actual": [
+            9,
+            9,
+            9,
+            11
+          ],
+          "detected_pixels": [
+            529,
+            318,
+            694,
+            372
+          ],
+          "dpi": 144,
+          "em": 11.9552001953125,
+          "filename": "p1-c3.png",
+          "hit_count": 0,
+          "interference": [],
+          "nearby": [
+            [
+              "char",
+              59
+            ],
+            [
+              "char",
+              75
+            ]
+          ],
+          "nearby_count": 2,
+          "page_clamped": false,
+          "pdf_box": [
+            260.0,
+            600.5,
+            351.5,
+            637.5
+          ],
+          "pixels": [
+            520,
+            309,
+            703,
+            383
+          ],
+          "policy": "size and font scaled with line allowance",
+          "reasons": [
+            "uncertain mapping, grouping or component extent"
+          ],
+          "reduced_for_neighbors": true,
+          "requested": [
+            9,
+            11,
+            9,
+            11
+          ],
+          "sha256": "d0d4182bdacae237735b0e82045a4ee779053bac8f1aae712b7d5cc82fe80607",
+          "status": "AMBIGUOUS_BOUNDARY",
+          "uncertain_elements": []
+        },
+        "id": "p1-c3",
+        "path": "switching-3-B.png",
+        "warnings": []
+      },
+      "source_sha256": "ec0b55968972d5d579ff289d0c83e06b6c66e4bdff3baa27dc55f734e50a37bf",
+      "status": "RECOGNIZED_UNVERIFIED",
+      "token_ids": [
+        1,
+        64,
+        422,
+        95,
+        552,
+        97,
+        262,
+        332,
+        261,
+        319,
+        262,
+        262,
+        261,
+        270,
+        399,
+        267,
+        269,
+        266,
+        274,
+        399,
+        267,
+        279,
+        266,
+        261,
+        337,
+        262,
+        261,
+        319,
+        262,
+        262,
+        261,
+        270,
+        333,
+        274,
+        279,
+        261,
+        337,
+        263,
+        420,
+        95,
+        552,
+        97,
+        2
+      ],
+      "wall_ms": 160.959,
+      "warnings": [
+        "aspect changed"
+      ]
+    }
+  ],
+  "schema": "pilot-1.0",
+  "summary": {
+    "A": {
+      "available": 24,
+      "critical": 2,
+      "failed": 0,
+      "faithful": 22,
+      "mean_edit": 0.2195363618745356,
+      "median_warm_ms": 89.076,
+      "missing": 0,
+      "normalized_exact": 10,
+      "raw_exact": 1,
+      "slowest_ms": 431.092,
+      "successful": 24,
+      "taxonomy": {
+        "added overline": 1,
+        "correct": 1,
+        "formatting": 21,
+        "operator": 1
+      },
+      "total": 24
+    },
+    "B": {
+      "available": 22,
+      "critical": 3,
+      "failed": 0,
+      "faithful": 18,
+      "mean_edit": 0.2385627569605765,
+      "median_warm_ms": 89.32,
+      "missing": 2,
+      "normalized_exact": 8,
+      "raw_exact": 0,
+      "slowest_ms": 160.991,
+      "successful": 22,
+      "taxonomy": {
+        "ambiguous": 1,
+        "formatting": 18,
+        "incomplete multiline": 1,
+        "localization miss": 2,
+        "operator": 1,
+        "summation limit and variable": 1
+      },
+      "total": 24
+    }
+  }
+}

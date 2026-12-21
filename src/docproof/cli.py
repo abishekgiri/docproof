@@ -49,11 +49,24 @@ def arguments() -> argparse.Namespace:
             )
             sub.add_argument(
                 "--detector",
-                choices=["combined", "baseline", "symbols", "typography", "spatial"],
+                choices=[
+                    "combined",
+                    "combined-v2",
+                    "baseline",
+                    "symbols",
+                    "typography",
+                    "spatial",
+                ],
                 default="combined",
             )
-            sub.add_argument(
+            policy = sub.add_mutually_exclusive_group()
+            policy.add_argument(
                 "--padding", type=int, default=10, help="Pixel padding per edge"
+            )
+            policy.add_argument(
+                "--adaptive",
+                action="store_true",
+                help="Use adaptive-v1 margins with combined detectors",
             )
             sub.add_argument("--max-candidates", type=int, default=100)
         if name in ("extract", "localize"):
