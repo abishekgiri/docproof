@@ -1,0 +1,842 @@
+[
+  {
+    "family": "practice",
+    "split": "dev",
+    "layout": "a+7",
+    "kind": "line",
+    "reference": "a+7",
+    "formatting": "{a}+7",
+    "mutations": [
+      "a-7",
+      "b+7"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "practice",
+    "split": "dev",
+    "layout": "u=v",
+    "kind": "line",
+    "reference": "u=v",
+    "formatting": "{u}=v",
+    "mutations": [
+      "v=u",
+      "u>v"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "practice",
+    "split": "dev",
+    "layout": "g^3",
+    "kind": "script",
+    "reference": "g^3",
+    "formatting": "g^{3}",
+    "mutations": [
+      "g^2",
+      "g"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "practice",
+    "split": "dev",
+    "layout": "d_k",
+    "kind": "script",
+    "reference": "d_k",
+    "formatting": "d_{k}",
+    "mutations": [
+      "d_j",
+      "d"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "practice",
+    "split": "dev",
+    "layout": "u/v",
+    "kind": "frac",
+    "reference": "\\frac{u}{v}",
+    "formatting": "  \\frac{u}{v} ",
+    "mutations": [
+      "\\frac vu",
+      "\\frac u2"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "practice",
+    "split": "dev",
+    "layout": "J+3",
+    "kind": "hidden",
+    "reference": "J+3",
+    "formatting": "  J+3 ",
+    "mutations": [
+      "J-3",
+      "J+4"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "workbook",
+    "split": "dev",
+    "layout": "6.2r",
+    "kind": "line",
+    "reference": "6.2r",
+    "formatting": " 6.2r ",
+    "mutations": [
+      "62r",
+      "6.2"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "workbook",
+    "split": "dev",
+    "layout": "(a+b)c",
+    "kind": "line",
+    "reference": "(a+b)c",
+    "formatting": " (a+b)c ",
+    "mutations": [
+      "a+(bc)",
+      "(a-b)c"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "workbook",
+    "split": "dev",
+    "layout": "v_j",
+    "kind": "script",
+    "reference": "v_j",
+    "formatting": "v_{j}",
+    "mutations": [
+      "v^j",
+      "v_i"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "workbook",
+    "split": "dev",
+    "layout": "p+1/q",
+    "kind": "frac",
+    "reference": "\\frac{p+1}{q}",
+    "formatting": "  \\frac{p+1}{q} ",
+    "mutations": [
+      "\\frac p{q+1}",
+      "\\frac{p-1}q"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "workbook",
+    "split": "dev",
+    "layout": "x+2",
+    "kind": "root",
+    "reference": "\\sqrt{x+2}",
+    "formatting": "  \\sqrt{x+2} ",
+    "mutations": [
+      "\\sqrt{x}+2",
+      "\\sqrt{x-2}"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "workbook",
+    "split": "dev",
+    "layout": "a=b|b=c",
+    "kind": "rows",
+    "reference": "\\begin{aligned}a&=b\\\\b&=c\\end{aligned}",
+    "formatting": "  \\begin{aligned}a&=b\\\\b&=c\\end{aligned} ",
+    "mutations": [
+      "a=b",
+      "b=c"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "balances",
+    "split": "final",
+    "layout": "P-Q",
+    "kind": "line",
+    "reference": "P-Q",
+    "formatting": "{P}-Q",
+    "mutations": [
+      "P\\cdot Q",
+      "Q-P"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "balances",
+    "split": "final",
+    "layout": "3w=9",
+    "kind": "line",
+    "reference": "3w=9",
+    "formatting": " 3w=9 ",
+    "mutations": [
+      "3w=8",
+      "3v=9"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "balances",
+    "split": "final",
+    "layout": "α+t",
+    "kind": "line",
+    "reference": "α+t",
+    "formatting": "\\alpha +t",
+    "mutations": [
+      "\\beta+t",
+      "\\alpha-t"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "balances",
+    "split": "final",
+    "layout": "-6.25",
+    "kind": "line",
+    "reference": "-6.25",
+    "formatting": " -6.25 ",
+    "mutations": [
+      "-625",
+      "6.25"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "balances",
+    "split": "final",
+    "layout": "ab/c",
+    "kind": "line",
+    "reference": "ab/c",
+    "formatting": "{a}b/c",
+    "mutations": [
+      "ac/b",
+      "ab"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "balances",
+    "split": "final",
+    "layout": "(p-q)r",
+    "kind": "line",
+    "reference": "(p-q)r",
+    "formatting": " (p-q)r ",
+    "mutations": [
+      "p-(qr)",
+      "(p+q)r"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "indices",
+    "split": "final",
+    "layout": "z^4",
+    "kind": "script",
+    "reference": "z^4",
+    "formatting": "z^{4}",
+    "mutations": [
+      "z^5",
+      "z"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "indices",
+    "split": "final",
+    "layout": "y_i",
+    "kind": "script",
+    "reference": "y_i",
+    "formatting": "y_{i}",
+    "mutations": [
+      "y^i",
+      "y_l"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "indices",
+    "split": "final",
+    "layout": "m^2",
+    "kind": "script",
+    "reference": "m^2",
+    "formatting": "m^{2}",
+    "mutations": [
+      "2^m",
+      "m_2"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "indices",
+    "split": "final",
+    "layout": "A_n",
+    "kind": "script",
+    "reference": "A_n",
+    "formatting": "A_{n}",
+    "mutations": [
+      "A",
+      "A_m"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "indices",
+    "split": "final",
+    "layout": "t^k",
+    "kind": "script",
+    "reference": "t^k",
+    "formatting": "t^{k}",
+    "mutations": [
+      "k^t",
+      "t^{k+1}"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "indices",
+    "split": "final",
+    "layout": "R_0",
+    "kind": "script",
+    "reference": "R_0",
+    "formatting": "R_{0}",
+    "mutations": [
+      "R_O",
+      "R_1"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "ratios",
+    "split": "final",
+    "layout": "a/b",
+    "kind": "frac",
+    "reference": "\\frac{a}{b}",
+    "formatting": "  \\frac{a}{b} ",
+    "mutations": [
+      "\\frac ba",
+      "\\frac ac"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "ratios",
+    "split": "final",
+    "layout": "2x/3",
+    "kind": "frac",
+    "reference": "\\frac{2x}{3}",
+    "formatting": "  \\frac{2x}{3} ",
+    "mutations": [
+      "\\frac3{2x}",
+      "\\frac x3"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "ratios",
+    "split": "final",
+    "layout": "d+e/f",
+    "kind": "frac",
+    "reference": "\\frac{d+e}{f}",
+    "formatting": "  \\frac{d+e}{f} ",
+    "mutations": [
+      "\\frac d{e+f}",
+      "\\frac{e+d}f"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "ratios",
+    "split": "final",
+    "layout": "m/n-1",
+    "kind": "frac",
+    "reference": "\\frac{m}{n-1}",
+    "formatting": "  \\frac{m}{n-1} ",
+    "mutations": [
+      "\\frac{m-1}n",
+      "\\frac m{n+1}"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "ratios",
+    "split": "final",
+    "layout": "-7/k",
+    "kind": "frac",
+    "reference": "\\frac{-7}{k}",
+    "formatting": "  \\frac{-7}{k} ",
+    "mutations": [
+      "\\frac7k",
+      "\\frac k{-7}"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "ratios",
+    "split": "final",
+    "layout": "r/s+t",
+    "kind": "frac",
+    "reference": "\\frac{r}{s+t}",
+    "formatting": "  \\frac{r}{s+t} ",
+    "mutations": [
+      "\\frac rs+t",
+      "\\frac r{t+s}"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "constraints",
+    "split": "final",
+    "layout": "U<V",
+    "kind": "line",
+    "reference": "U<V",
+    "formatting": "{U}<V",
+    "mutations": [
+      "U>V",
+      "V<U"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "constraints",
+    "split": "final",
+    "layout": "9+5=14",
+    "kind": "line",
+    "reference": "9+5=14",
+    "formatting": " 9+5=14 ",
+    "mutations": [
+      "9+5=15",
+      "9-5=14"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "constraints",
+    "split": "final",
+    "layout": "2(k+4)",
+    "kind": "line",
+    "reference": "2(k+4)",
+    "formatting": " 2(k+4) ",
+    "mutations": [
+      "2k+4",
+      "2(k-4)"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "constraints",
+    "split": "final",
+    "layout": "H/J",
+    "kind": "line",
+    "reference": "H/J",
+    "formatting": "{H}/J",
+    "mutations": [
+      "J/H",
+      "H+J"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "constraints",
+    "split": "final",
+    "layout": "x+x",
+    "kind": "line",
+    "reference": "x+x",
+    "formatting": "{x}+x",
+    "mutations": [
+      "x",
+      "x+y"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "constraints",
+    "split": "final",
+    "layout": "B=0.03",
+    "kind": "line",
+    "reference": "B=0.03",
+    "formatting": "{B}=0.03",
+    "mutations": [
+      "B=0.3",
+      "B=0.03z"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "analysis",
+    "split": "final",
+    "layout": "p+q",
+    "kind": "root",
+    "reference": "\\sqrt{p+q}",
+    "formatting": "  \\sqrt{p+q} ",
+    "mutations": [
+      "\\sqrt p+q",
+      "\\sqrt{q+p}"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "analysis",
+    "split": "final",
+    "layout": "r",
+    "kind": "cube",
+    "reference": "\\sqrt[3]{r}",
+    "formatting": "  \\sqrt[3]{r} ",
+    "mutations": [
+      "\\sqrt r",
+      "\\sqrt[4]r"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "analysis",
+    "split": "final",
+    "layout": "i=1|n|i",
+    "kind": "sum",
+    "reference": "\\sum_{i=1}^{n}i",
+    "formatting": "  \\sum_{i=1}^{n}i ",
+    "mutations": [
+      "\\sum_{i=0}^n i",
+      "\\sum_{i=1}i"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "analysis",
+    "split": "final",
+    "layout": "0|b|t",
+    "kind": "integral",
+    "reference": "\\int_{0}^{b}t",
+    "formatting": "  \\int_{0}^{b}t ",
+    "mutations": [
+      "\\int_1^b t",
+      "\\int_b^0 t"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "analysis",
+    "split": "final",
+    "layout": "3+q/2q",
+    "kind": "frac",
+    "reference": "\\frac{3+q}{2q}",
+    "formatting": "  \\frac{3+q}{2q} ",
+    "mutations": [
+      "\\frac{3-q}{2q}",
+      "\\frac{2q}{3+q}"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "analysis",
+    "split": "final",
+    "layout": "N^6",
+    "kind": "script",
+    "reference": "N^6",
+    "formatting": "N^{6}",
+    "mutations": [
+      "N",
+      "N^9"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "arrays",
+    "split": "final",
+    "layout": "12|34",
+    "kind": "matrix",
+    "reference": "\\begin{matrix}1&2\\\\3&4\\end{matrix}",
+    "formatting": "  \\begin{matrix}1&2\\\\3&4\\end{matrix} ",
+    "mutations": [
+      "\\begin{matrix}1&2\\end{matrix}",
+      "\\begin{matrix}1\\\\3\\end{matrix}"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "arrays",
+    "split": "final",
+    "layout": "ab|cd",
+    "kind": "matrix",
+    "reference": "\\begin{matrix}a&b\\\\c&d\\end{matrix}",
+    "formatting": "  \\begin{matrix}a&b\\\\c&d\\end{matrix} ",
+    "mutations": [
+      "\\begin{matrix}b&a\\\\c&d\\end{matrix}",
+      "\\begin{matrix}a&b\\\\c&e\\end{matrix}"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "arrays",
+    "split": "final",
+    "layout": "v=4|w=5",
+    "kind": "rows",
+    "reference": "\\begin{aligned}v&=4\\\\w&=5\\end{aligned}",
+    "formatting": "  \\begin{aligned}v&=4\\\\w&=5\\end{aligned} ",
+    "mutations": [
+      "v=4",
+      "\\begin{aligned}w&=5\\\\v&=4\\end{aligned}"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "arrays",
+    "split": "final",
+    "layout": "c=7|d=8",
+    "kind": "rows",
+    "reference": "\\begin{aligned}c&=7\\\\d&=8\\end{aligned}",
+    "formatting": "  \\begin{aligned}c&=7\\\\d&=8\\end{aligned} ",
+    "mutations": [
+      "d=8",
+      "\\begin{aligned}c&=7\\\\d&=9\\end{aligned}"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "arrays",
+    "split": "final",
+    "layout": "F+G+H",
+    "kind": "line",
+    "reference": "F+G+H",
+    "formatting": "{F}+G+H",
+    "mutations": [
+      "G+F+H",
+      "F+H"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "arrays",
+    "split": "final",
+    "layout": "[x-y]",
+    "kind": "line",
+    "reference": "[x-y]",
+    "formatting": " [x-y] ",
+    "mutations": [
+      "[y-x]",
+      "[x+y]"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "adversity",
+    "split": "final",
+    "layout": "h+9",
+    "kind": "hidden",
+    "reference": "h+9",
+    "formatting": "  h+9 ",
+    "mutations": [
+      "h-9",
+      "h+8"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "adversity",
+    "split": "final",
+    "layout": "k=2",
+    "kind": "duplicate",
+    "reference": "k=2",
+    "formatting": "  k=2 ",
+    "mutations": [
+      "k=3",
+      "k>2"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "adversity",
+    "split": "final",
+    "layout": "z-1",
+    "kind": "raster",
+    "reference": "z-1",
+    "formatting": "  z-1 ",
+    "mutations": [
+      "z+1",
+      "z-2"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "adversity",
+    "split": "final",
+    "layout": "M-N",
+    "kind": "vector",
+    "reference": "M-N",
+    "formatting": "  M-N ",
+    "mutations": [
+      "M+N",
+      "MN"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "adversity",
+    "split": "final",
+    "layout": "8+7",
+    "kind": "clipped",
+    "reference": "8+7",
+    "formatting": "  8+7 ",
+    "mutations": [
+      "8-7",
+      "8"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "adversity",
+    "split": "final",
+    "layout": "O=1",
+    "kind": "ambiguous",
+    "reference": "O=1",
+    "formatting": "  O=1 ",
+    "mutations": [
+      "0=1",
+      "O=l"
+    ],
+    "supported": false,
+    "inline": false
+  },
+  {
+    "family": "estimates",
+    "split": "final",
+    "layout": "S=12.5",
+    "kind": "line",
+    "reference": "S=12.5",
+    "formatting": "{S}=12.5",
+    "mutations": [
+      "S=125",
+      "S=12.6"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "estimates",
+    "split": "final",
+    "layout": "5x-2",
+    "kind": "line",
+    "reference": "5x-2",
+    "formatting": " 5x-2 ",
+    "mutations": [
+      "5x+2",
+      "5x-2y"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "estimates",
+    "split": "final",
+    "layout": "β+3",
+    "kind": "line",
+    "reference": "β+3",
+    "formatting": "\\beta +3",
+    "mutations": [
+      "\\alpha+3",
+      "\\beta-3"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "estimates",
+    "split": "final",
+    "layout": "4y+8y",
+    "kind": "line",
+    "reference": "4y+8y",
+    "formatting": " 4y+8y ",
+    "mutations": [
+      "8y+4y",
+      "4y+8"
+    ],
+    "supported": true,
+    "inline": false
+  },
+  {
+    "family": "estimates",
+    "split": "final",
+    "layout": "s/t",
+    "kind": "line",
+    "reference": "s/t",
+    "formatting": "{s}/t",
+    "mutations": [
+      "t/s",
+      "s-t"
+    ],
+    "supported": true,
+    "inline": true
+  },
+  {
+    "family": "estimates",
+    "split": "final",
+    "layout": "L>1",
+    "kind": "line",
+    "reference": "L>1",
+    "formatting": "{L}>1",
+    "mutations": [
+      "L<1",
+      "l>1"
+    ],
+    "supported": true,
+    "inline": false
+  }
+]

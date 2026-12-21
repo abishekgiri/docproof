@@ -21,9 +21,11 @@ For a blind or low-vision reader using a transcription, that one symbol changes 
 | Locate candidate equations | Inline and display regions, source links and reasons for each proposal |
 | Compare crop boundaries | Fixed or adaptive margins, nearby characters and possible clipping or contamination |
 | Try local mathematical OCR | Candidate LaTeX, token IDs, model revision, image hashes and timing |
+| Convert and compare notation | Source spans, ordered trees, Presentation MathML and differences by role |
+| Check a transcription against its PDF | Native symbols, crop warnings, role disagreements and reasons to review |
 | Reproduce the experiments | Authored fixtures, frozen protocols, paired predictions and reviewed errors |
 
-**Research status** · Recognition is experimental. DocProof does not yet verify mathematical correctness, generate MathML or certify accessibility. Formulas embedded in images or drawn entirely as paths can escape the PDF-native detector.
+**Research status** · Recognition, conversion and source checks are experimental. Source fidelity and accessibility remain unverified. Formulas embedded in images or drawn entirely as paths can escape the PDF-native detector.
 
 ## Quick start
 
@@ -86,7 +88,27 @@ These are observations from 14 self-authored documents. The same coding agent pr
 | Inspect or reproduce the research | [Architecture](docs/architecture/prototype.md) · [Evaluation protocol](docs/research/phase2b-protocol.md) · [Validation commands](docs/cli.md#validate-from-the-same-directory) |
 | See what comes next | [Roadmap](ROADMAP.md) · [Accessibility goals](docs/standards/accessibility.md) · [Development history](PROGRESS.md) |
 
-The next proposed milestone is a bounded mathematical representation that preserves signs, grouping, scripts and limits through conversion to Presentation MathML.
+## Try a notation comparison
+
+After setup, compare the two readings in the opening example. Both convert successfully. Check the operator at `root/item[1]` in the difference report.
+
+```sh
+work=$(mktemp -d)
+printf '%s' 'A-B' > "$work/ref.tex"
+printf '%s' 'A \cdot B' > "$work/pred.tex"
+.venv/bin/python -m docproof.math_convert --input "$work/pred.tex" --mathml-output "$work/pred.mml"
+.venv/bin/python -m docproof.math_compare --reference "$work/ref.tex" --candidate "$work/pred.tex"
+```
+
+The [Phase 3 replay](docs/research/phase3.md) converted 45 of 46 predictions. It distinguished 34 of 34 synthetic changes and matched 16 of 18 formatting controls. [Learn how the parser works](docs/learning/math-representation.md) or check the [supported syntax](docs/research/supported-math-grammar.md). No model or TeX installation is needed for these commands.
+
+## Can the PDF help catch OCR errors?
+
+A fraction with its numerator and denominator swapped still contains all the same symbols. DocProof compares their positions relative to a source bar, without supplying the answer to the verifier.
+
+The [Phase 4 study](docs/research/phase4.md) explicitly detected **67 of 68** deliberate changes on narrowly supported layouts. The harder automatic-crop pilot exposed a limitation. The combined checks withheld all 22 predictions and explicitly identified none of four known errors. That leaves every case for human review.
+
+[Run the experiment](docs/research/phase4.md#replay) · [Learn the algorithms](docs/learning/verification-engine.md) · [Inspect the failures](docs/research/verification-error-taxonomy.md)
 
 ## Safety and privacy
 

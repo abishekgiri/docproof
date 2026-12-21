@@ -1,0 +1,541 @@
+{
+  "changes": [
+    {
+      "checks": {
+        "completeness": "SATISFIED",
+        "integrity": "SATISFIED",
+        "inventory": "SATISFIED",
+        "order": "NOT_APPLICABLE",
+        "quality": "INCONCLUSIVE",
+        "scope": "UNSUPPORTED",
+        "spatial": "INCONCLUSIVE",
+        "syntax": "SATISFIED"
+      },
+      "correct": true,
+      "critical": null,
+      "family": "adversity",
+      "group": "format",
+      "kind": "duplicate",
+      "methods": {
+        "A": "CHECKS_SATISFIED_WITHIN_SCOPE",
+        "B": "CHECKS_SATISFIED_WITHIN_SCOPE",
+        "C": "REVIEW_REQUIRED",
+        "D": "REVIEW_REQUIRED",
+        "E": "REVIEW_REQUIRED",
+        "all_review": "REVIEW_REQUIRED",
+        "strict": "REVIEW_REQUIRED"
+      },
+      "raw": "  k=2 ",
+      "source": 49,
+      "split": "final",
+      "supported": false,
+      "tag": "44f1a72fc6e36064"
+    },
+    {
+      "checks": {
+        "completeness": "SATISFIED",
+        "integrity": "SATISFIED",
+        "inventory": "SATISFIED",
+        "order": "NOT_APPLICABLE",
+        "quality": "INCONCLUSIVE",
+        "scope": "UNSUPPORTED",
+        "spatial": "INCONCLUSIVE",
+        "syntax": "SATISFIED"
+      },
+      "correct": true,
+      "critical": null,
+      "family": "adversity",
+      "group": "control",
+      "kind": "duplicate",
+      "methods": {
+        "A": "CHECKS_SATISFIED_WITHIN_SCOPE",
+        "B": "CHECKS_SATISFIED_WITHIN_SCOPE",
+        "C": "REVIEW_REQUIRED",
+        "D": "REVIEW_REQUIRED",
+        "E": "REVIEW_REQUIRED",
+        "all_review": "REVIEW_REQUIRED",
+        "strict": "REVIEW_REQUIRED"
+      },
+      "raw": "k=2",
+      "source": 49,
+      "split": "final",
+      "supported": false,
+      "tag": "7170865292600de5"
+    },
+    {
+      "checks": {
+        "completeness": "SATISFIED",
+        "integrity": "SATISFIED",
+        "inventory": "MISMATCH",
+        "order": "NOT_APPLICABLE",
+        "quality": "INCONCLUSIVE",
+        "scope": "UNSUPPORTED",
+        "spatial": "INCONCLUSIVE",
+        "syntax": "SATISFIED"
+      },
+      "correct": false,
+      "critical": null,
+      "family": "adversity",
+      "group": "mutation",
+      "kind": "duplicate",
+      "methods": {
+        "A": "CHECKS_SATISFIED_WITHIN_SCOPE",
+        "B": "MISMATCH_DETECTED",
+        "C": "REVIEW_REQUIRED",
+        "D": "MISMATCH_DETECTED",
+        "E": "REVIEW_REQUIRED",
+        "all_review": "REVIEW_REQUIRED",
+        "strict": "REVIEW_REQUIRED"
+      },
+      "raw": "k=3",
+      "source": 49,
+      "split": "final",
+      "supported": false,
+      "tag": "9135b7ac8ecfdadc"
+    },
+    {
+      "checks": {
+        "completeness": "SATISFIED",
+        "integrity": "SATISFIED",
+        "inventory": "MISMATCH",
+        "order": "NOT_APPLICABLE",
+        "quality": "INCONCLUSIVE",
+        "scope": "UNSUPPORTED",
+        "spatial": "INCONCLUSIVE",
+        "syntax": "SATISFIED"
+      },
+      "correct": false,
+      "critical": null,
+      "family": "adversity",
+      "group": "mutation",
+      "kind": "duplicate",
+      "methods": {
+        "A": "CHECKS_SATISFIED_WITHIN_SCOPE",
+        "B": "MISMATCH_DETECTED",
+        "C": "REVIEW_REQUIRED",
+        "D": "MISMATCH_DETECTED",
+        "E": "REVIEW_REQUIRED",
+        "all_review": "REVIEW_REQUIRED",
+        "strict": "REVIEW_REQUIRED"
+      },
+      "raw": "k>2",
+      "source": 49,
+      "split": "final",
+      "supported": false,
+      "tag": "a406571d5fddfb8b"
+    },
+    {
+      "checks": {
+        "completeness": "SATISFIED",
+        "integrity": "SATISFIED",
+        "inventory": "NOT_APPLICABLE",
+        "order": "NOT_APPLICABLE",
+        "quality": "INCONCLUSIVE",
+        "scope": "UNSUPPORTED",
+        "spatial": "NOT_APPLICABLE",
+        "syntax": "UNSUPPORTED"
+      },
+      "correct": true,
+      "critical": null,
+      "family": "adversity",
+      "group": "ocr",
+      "kind": "duplicate",
+      "methods": {
+        "A": "UNSUPPORTED_SOURCE",
+        "B": "UNSUPPORTED_SOURCE",
+        "C": "UNSUPPORTED_SOURCE",
+        "D": "UNSUPPORTED_SOURCE",
+        "E": "UNSUPPORTED_SOURCE",
+        "all_review": "REVIEW_REQUIRED",
+        "strict": "UNSUPPORTED_SOURCE"
+      },
+      "raw": "\\mathrm { \\ k = 2 ~ }",
+      "source": 49,
+      "split": "final",
+      "supported": false,
+      "tag": "efe62f15cc5c6137"
+    }
+  ],
+  "metrics": {
+    "A": {
+      "correct_accept": [
+        96,
+        96
+      ],
+      "coverage": [
+        192,
+        192
+      ],
+      "critical_detection": [
+        0,
+        96
+      ],
+      "critical_intercept": [
+        0,
+        96
+      ],
+      "decisions": {
+        "CHECKS_SATISFIED_WITHIN_SCOPE": 192,
+        "MISMATCH_DETECTED": 0,
+        "PROCESSING_FAILED": 0,
+        "REVIEW_REQUIRED": 0,
+        "UNSUPPORTED_SOURCE": 0
+      },
+      "false_accept": [
+        96,
+        96
+      ],
+      "false_mismatch": [
+        0,
+        96
+      ],
+      "intercept": [
+        0,
+        96
+      ],
+      "n": 192,
+      "precision": [
+        null,
+        0
+      ],
+      "recall": [
+        0,
+        96
+      ],
+      "risk": [
+        96,
+        192
+      ],
+      "workload": [
+        0,
+        192
+      ]
+    },
+    "B": {
+      "correct_accept": [
+        86,
+        96
+      ],
+      "coverage": [
+        112,
+        192
+      ],
+      "critical_detection": [
+        68,
+        96
+      ],
+      "critical_intercept": [
+        70,
+        96
+      ],
+      "decisions": {
+        "CHECKS_SATISFIED_WITHIN_SCOPE": 112,
+        "MISMATCH_DETECTED": 76,
+        "PROCESSING_FAILED": 0,
+        "REVIEW_REQUIRED": 0,
+        "UNSUPPORTED_SOURCE": 4
+      },
+      "false_accept": [
+        26,
+        96
+      ],
+      "false_mismatch": [
+        8,
+        96
+      ],
+      "intercept": [
+        70,
+        96
+      ],
+      "n": 192,
+      "precision": [
+        68,
+        76
+      ],
+      "recall": [
+        68,
+        96
+      ],
+      "risk": [
+        26,
+        112
+      ],
+      "workload": [
+        80,
+        192
+      ]
+    },
+    "C": {
+      "correct_accept": [
+        44,
+        96
+      ],
+      "coverage": [
+        44,
+        192
+      ],
+      "critical_detection": [
+        41,
+        96
+      ],
+      "critical_intercept": [
+        96,
+        96
+      ],
+      "decisions": {
+        "CHECKS_SATISFIED_WITHIN_SCOPE": 44,
+        "MISMATCH_DETECTED": 41,
+        "PROCESSING_FAILED": 0,
+        "REVIEW_REQUIRED": 103,
+        "UNSUPPORTED_SOURCE": 4
+      },
+      "false_accept": [
+        0,
+        96
+      ],
+      "false_mismatch": [
+        0,
+        96
+      ],
+      "intercept": [
+        96,
+        96
+      ],
+      "n": 192,
+      "precision": [
+        41,
+        41
+      ],
+      "recall": [
+        41,
+        96
+      ],
+      "risk": [
+        0,
+        44
+      ],
+      "workload": [
+        148,
+        192
+      ]
+    },
+    "D": {
+      "correct_accept": [
+        72,
+        96
+      ],
+      "coverage": [
+        72,
+        192
+      ],
+      "critical_detection": [
+        90,
+        96
+      ],
+      "critical_intercept": [
+        96,
+        96
+      ],
+      "decisions": {
+        "CHECKS_SATISFIED_WITHIN_SCOPE": 72,
+        "MISMATCH_DETECTED": 98,
+        "PROCESSING_FAILED": 0,
+        "REVIEW_REQUIRED": 18,
+        "UNSUPPORTED_SOURCE": 4
+      },
+      "false_accept": [
+        0,
+        96
+      ],
+      "false_mismatch": [
+        8,
+        96
+      ],
+      "intercept": [
+        96,
+        96
+      ],
+      "n": 192,
+      "precision": [
+        90,
+        98
+      ],
+      "recall": [
+        90,
+        96
+      ],
+      "risk": [
+        0,
+        72
+      ],
+      "workload": [
+        120,
+        192
+      ]
+    },
+    "E": {
+      "correct_accept": [
+        68,
+        96
+      ],
+      "coverage": [
+        68,
+        192
+      ],
+      "critical_detection": [
+        74,
+        96
+      ],
+      "critical_intercept": [
+        96,
+        96
+      ],
+      "decisions": {
+        "CHECKS_SATISFIED_WITHIN_SCOPE": 68,
+        "MISMATCH_DETECTED": 74,
+        "PROCESSING_FAILED": 0,
+        "REVIEW_REQUIRED": 17,
+        "UNSUPPORTED_SOURCE": 33
+      },
+      "false_accept": [
+        0,
+        96
+      ],
+      "false_mismatch": [
+        0,
+        96
+      ],
+      "intercept": [
+        96,
+        96
+      ],
+      "n": 192,
+      "precision": [
+        74,
+        74
+      ],
+      "recall": [
+        74,
+        96
+      ],
+      "risk": [
+        0,
+        68
+      ],
+      "workload": [
+        124,
+        192
+      ]
+    },
+    "all_review": {
+      "correct_accept": [
+        0,
+        96
+      ],
+      "coverage": [
+        0,
+        192
+      ],
+      "critical_detection": [
+        0,
+        96
+      ],
+      "critical_intercept": [
+        96,
+        96
+      ],
+      "decisions": {
+        "CHECKS_SATISFIED_WITHIN_SCOPE": 0,
+        "MISMATCH_DETECTED": 0,
+        "PROCESSING_FAILED": 0,
+        "REVIEW_REQUIRED": 192,
+        "UNSUPPORTED_SOURCE": 0
+      },
+      "false_accept": [
+        0,
+        96
+      ],
+      "false_mismatch": [
+        0,
+        96
+      ],
+      "intercept": [
+        96,
+        96
+      ],
+      "n": 192,
+      "precision": [
+        null,
+        0
+      ],
+      "recall": [
+        0,
+        96
+      ],
+      "risk": [
+        null,
+        0
+      ],
+      "workload": [
+        192,
+        192
+      ]
+    },
+    "strict": {
+      "correct_accept": [
+        32,
+        96
+      ],
+      "coverage": [
+        32,
+        192
+      ],
+      "critical_detection": [
+        74,
+        96
+      ],
+      "critical_intercept": [
+        96,
+        96
+      ],
+      "decisions": {
+        "CHECKS_SATISFIED_WITHIN_SCOPE": 32,
+        "MISMATCH_DETECTED": 74,
+        "PROCESSING_FAILED": 0,
+        "REVIEW_REQUIRED": 53,
+        "UNSUPPORTED_SOURCE": 33
+      },
+      "false_accept": [
+        0,
+        96
+      ],
+      "false_mismatch": [
+        0,
+        96
+      ],
+      "intercept": [
+        96,
+        96
+      ],
+      "n": 192,
+      "precision": [
+        74,
+        74
+      ],
+      "recall": [
+        74,
+        96
+      ],
+      "risk": [
+        0,
+        32
+      ],
+      "workload": [
+        160,
+        192
+      ]
+    }
+  },
+  "results_sha256": "6300ade6b66d4c894db2911622d0f052fccce6c232412777e58c318a6747f8f1",
+  "status": "post-evaluation development only"
+}

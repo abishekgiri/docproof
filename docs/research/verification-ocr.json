@@ -1,0 +1,1713 @@
+{
+  "08ad10a98fb62475c3a32d76c98d1688869b475ad1740020791b27a70781d728": {
+    "correct": true,
+    "raw": "\\frac { - 7 } { k }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      277,
+      262,
+      272,
+      510,
+      261,
+      262,
+      294,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "0f70d6cac9df1a1f4b35d91f05d0d59569bbb883d3a89ed04d72e2441900edb1": {
+    "correct": true,
+    "raw": "\\begin{array} { l l } { \\mathrm { a } } & { \\mathrm { b } } \\\\ { \\mathrm { c } } & { \\mathrm { d } } \\\\ \\end{array}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      412,
+      97,
+      262,
+      323,
+      323,
+      261,
+      262,
+      263,
+      346,
+      262,
+      300,
+      261,
+      261,
+      319,
+      262,
+      263,
+      346,
+      262,
+      345,
+      261,
+      261,
+      337,
+      262,
+      263,
+      346,
+      262,
+      318,
+      261,
+      261,
+      319,
+      262,
+      263,
+      346,
+      262,
+      296,
+      261,
+      261,
+      337,
+      263,
+      420,
+      95,
+      412,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "15d7c9f28264c94acd395700a779a4ca37ee70e00d42bdb722dbe4a0d09324dc": {
+    "correct": false,
+    "raw": "\\nabla _ { j }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      490,
+      264,
+      262,
+      306,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "16b736027bddbd7b35c8e25ec926d4a18e9e75825b6ad10456fcfccc6d8376ac": {
+    "correct": true,
+    "raw": "\\mathrm { 3 w = 9 }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      312,
+      435,
+      270,
+      516,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "1df5ba6eb70a36215500dc7b0cc7e2f1ca49d4eb226f2170c0afbcb57d8cbed8": {
+    "correct": false,
+    "raw": "\\texttt { Z } ^ { 4 }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      944,
+      262,
+      470,
+      261,
+      265,
+      262,
+      333,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "1ef301591e5c85b243ba61ee2e3d90c8dca69639c5ba6cb7b46a6af253b4124c": {
+    "correct": true,
+    "raw": "\\mathrm { m } ^ { 2 }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      305,
+      261,
+      265,
+      262,
+      269,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "220393ba0f5b3c160cddce838d75b1cbc83007be0b6ab3263b2c5dd503639858": {
+    "correct": true,
+    "raw": "\\textup { d } _ { \\mathrm { k } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      758,
+      262,
+      296,
+      261,
+      264,
+      262,
+      263,
+      346,
+      262,
+      294,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "27caeec2b9ff4a51f626f4b4eb53d57f4412d84257c2705113f275491df12071": {
+    "correct": true,
+    "raw": "\\textsc { H / J }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      948,
+      262,
+      405,
+      383,
+      457,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "2b818d554e75d6953ceb323bdb3d0547b6f91154895e67299129582449b57d0d": {
+    "correct": true,
+    "raw": "\\mathrm { M - N }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      386,
+      272,
+      354,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "2bd2cf0d4a7e04e5497cc3438b80cd2d851158c923980f84ba60e384e975eddf": {
+    "correct": true,
+    "raw": "\\mathrm { F + G + H }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      399,
+      274,
+      433,
+      274,
+      405,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "30ab363fa069eacc7f7ce6e051c6a0889dd65ca8ebc34a0c2725a419b53c4a99": {
+    "correct": true,
+    "raw": "9 + 5 = 1 4",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      29,
+      274,
+      431,
+      270,
+      268,
+      333,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "349527526df419d0307da63a326c4f394ea4aab352e2aea9fe95865d0a0284a9": {
+    "correct": true,
+    "raw": "\\left( a \\! + \\! b \\right) c",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      303,
+      12,
+      300,
+      508,
+      274,
+      508,
+      345,
+      263,
+      304,
+      13,
+      318,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "394446cf34cb6a7d6d14b37e692f5bf10beb76404f134b67e6e863aa59842fd6": {
+    "correct": true,
+    "raw": "\\mathrm { u = v }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      328,
+      270,
+      372,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "44905362d4b7cd71c807204567bda851bacef7e77f7ec4a0fe12a86c48a9f01e": {
+    "correct": true,
+    "raw": "\\frac { r } { s + t }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      277,
+      262,
+      311,
+      261,
+      262,
+      310,
+      274,
+      293,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "4510757ac5e7b1f4cc70699f974f38ce3dc0d46b856336588072ad80228a0b86": {
+    "correct": true,
+    "raw": "\\mathrm { a b / c }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      300,
+      345,
+      383,
+      318,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "45e6231838193a0fa218befce218bdf6a7f50fcd95828b382efcf8cf49ef86c3": {
+    "correct": true,
+    "raw": "\\mathrm { 4 y + 8 y }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      333,
+      338,
+      274,
+      474,
+      338,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "4d6b2c476304150f3f560602c733cfd5e2695543b8b592a5858ca499843c812b": {
+    "correct": null,
+    "raw": "\\mathrm { { \\bf A } _ { n } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      262,
+      263,
+      385,
+      331,
+      261,
+      264,
+      262,
+      284,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "4e561ff327885b21472237181e0272aa32c48a9517fdfbaf04deb66b20de5801": {
+    "correct": true,
+    "raw": "\\mathtt { J } + 3",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      852,
+      262,
+      457,
+      261,
+      274,
+      312,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "522fef1d6b6134df36996988d9e50ae03b5c1d0c03e7e8a81b417f728aeb0ac7": {
+    "correct": true,
+    "raw": "5 x - 2",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      25,
+      282,
+      272,
+      269,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "5305cdc37ae7564a3054bc7e39cfd32091b93761dbe07db60a13ebb9e924d32a": {
+    "correct": true,
+    "raw": "\\mathrm { L > } 1",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      380,
+      497,
+      261,
+      268,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "5900525f7987a099e32522df0383a21be6987172067e9a6b86164b868c51b38c": {
+    "correct": false,
+    "raw": "\\sqrt { \\frac { } { x + 2 } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      418,
+      262,
+      263,
+      277,
+      262,
+      261,
+      262,
+      282,
+      274,
+      269,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "5a9a1566fa17a99561290f882db88895008b1c09053f4029707bd78c9fdd3de4": {
+    "correct": true,
+    "raw": "\\frac { \\mathrm { p } + 1 } { \\mathrm { q } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      277,
+      262,
+      263,
+      346,
+      262,
+      308,
+      261,
+      274,
+      268,
+      261,
+      262,
+      263,
+      346,
+      262,
+      349,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "5e3566cba1be11dea9c9a36d8b5b11d522bc02db3ebc3542827631eea67920b4": {
+    "correct": true,
+    "raw": "( \\mathrm { p - q } ) \\mathrm { r }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      12,
+      263,
+      346,
+      262,
+      308,
+      272,
+      349,
+      261,
+      266,
+      263,
+      346,
+      262,
+      311,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "62a0171402702d25c9f0dc8dd5a1ae1abc234c5a33cd55b1ffb1a3464a9e7d9c": {
+    "correct": null,
+    "raw": "\\textbf { y } _ { \\mathrm { i } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      645,
+      262,
+      338,
+      261,
+      264,
+      262,
+      263,
+      346,
+      262,
+      281,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "6712cc0bac83832af883da0a7c48c21ca6e7a57db84499e027dec766a784eba7": {
+    "correct": null,
+    "raw": "\\mathrm { \\boldmath ~ R ~ } _ { \\mathrm { 0 } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      263,
+      693,
+      355,
+      376,
+      355,
+      261,
+      264,
+      262,
+      263,
+      346,
+      262,
+      279,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "690592b9af9facdf3a3a02ca818dab517234164771426a65df2ab6ceb085eb5c": {
+    "correct": false,
+    "raw": "6 . 2 \\kappa",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      26,
+      290,
+      269,
+      263,
+      502,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "6dc1ea31e6682a9d11a6547a491f47f77eec00f9026975c9f1a1e54d868099ad": {
+    "correct": false,
+    "raw": "^ 3 \\sqrt { r }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      66,
+      312,
+      263,
+      418,
+      262,
+      311,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "6f05e63e7f2a9bc1b4a1b0c9b7f38580cfe11a6b7025b5e356a2ad9c0fcb1d95": {
+    "correct": true,
+    "raw": "2 \\left( \\, \\mathrm { k } + 4 \\, \\right)",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      22,
+      263,
+      303,
+      12,
+      307,
+      263,
+      346,
+      262,
+      294,
+      261,
+      274,
+      333,
+      307,
+      263,
+      304,
+      13,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "70687c7d1f79cd6a92fe572a3b95cfc00dbac5689329b98fa700be4b4f06da1e": {
+    "correct": true,
+    "raw": "\\frac { m } { n - 1 }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      277,
+      262,
+      305,
+      261,
+      262,
+      284,
+      272,
+      268,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "7a5be09eb02be8c61f386fa02324950a21a3a15f735d85a72b8673b0f3729175": {
+    "correct": true,
+    "raw": "\\begin{array} { l } { \\mathrm { v = 4 } } \\\\ { \\mathrm { w = 5 } } \\\\ \\end{array}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      412,
+      97,
+      262,
+      323,
+      261,
+      262,
+      263,
+      346,
+      262,
+      372,
+      270,
+      333,
+      261,
+      261,
+      337,
+      262,
+      263,
+      346,
+      262,
+      435,
+      270,
+      431,
+      261,
+      261,
+      337,
+      263,
+      420,
+      95,
+      412,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "80f63043f5a64657e20ce54347ed5b5ac7f7d6c0ec06b82cb8af43c6c52ff63f": {
+    "correct": true,
+    "raw": "\\begin{array} { c } { { \\mathrm { c = 7 } } } \\\\ { { \\mathrm { d = 8 } } } \\end{array}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      412,
+      97,
+      262,
+      318,
+      261,
+      262,
+      262,
+      263,
+      346,
+      262,
+      318,
+      270,
+      510,
+      261,
+      261,
+      261,
+      337,
+      262,
+      262,
+      263,
+      346,
+      262,
+      296,
+      270,
+      474,
+      261,
+      261,
+      261,
+      263,
+      420,
+      95,
+      412,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "827f9cc519511942341f27dc11a33bf95e364c1cbd624f623fb49a9d3995b3fb": {
+    "correct": true,
+    "raw": "\\begin{array} { c } { { a = b } } \\\\ { { b = c } } \\\\ \\end{array}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      412,
+      97,
+      262,
+      318,
+      261,
+      262,
+      262,
+      300,
+      270,
+      345,
+      261,
+      261,
+      337,
+      262,
+      262,
+      345,
+      270,
+      318,
+      261,
+      261,
+      337,
+      263,
+      420,
+      95,
+      412,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "86670fbe28beb387d8bb7cb612f1a7766ddb03bb409dda7107d7755eb5b4eaf1": {
+    "correct": true,
+    "raw": "\\mathrm { S = 1 2 . 5 }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      400,
+      270,
+      268,
+      269,
+      290,
+      431,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "91f41a5fbf853e3498fd5c186c11785d076cef109b63ea699f3af8c0e30259f0": {
+    "correct": false,
+    "raw": "\\sqrt { \\overline { { { \\bf p } + { \\bf q } } } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      418,
+      262,
+      263,
+      493,
+      262,
+      262,
+      262,
+      263,
+      385,
+      308,
+      261,
+      274,
+      262,
+      263,
+      385,
+      349,
+      261,
+      261,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "954bdace031ee3bc03819389faee24b91c8b3866ead661dedbbe29370ebf05a9": {
+    "correct": true,
+    "raw": "- 6 . 2 5",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      17,
+      450,
+      290,
+      269,
+      431,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "963086cc4178c5cdab0c6e9b6fa0b353ffd2ed70ccceba3d6df4091b99bccffe": {
+    "correct": null,
+    "raw": "\\begin{array} { c } { \\int _ { 0 } ^ { b } } & { \\mathbf { t } } \\\\ { \\end{array}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      412,
+      97,
+      262,
+      318,
+      261,
+      262,
+      263,
+      370,
+      264,
+      262,
+      279,
+      261,
+      265,
+      262,
+      345,
+      261,
+      261,
+      319,
+      262,
+      263,
+      448,
+      262,
+      293,
+      261,
+      261,
+      337,
+      262,
+      263,
+      420,
+      95,
+      412,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "99a6010f9fec2f5faa4c200729ba682345bae9f69493dbf02458ed0e88510e45": {
+    "correct": null,
+    "raw": "\\frac { 2 \\textsc { x } } { 3 }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      277,
+      262,
+      269,
+      263,
+      948,
+      262,
+      282,
+      261,
+      261,
+      262,
+      312,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "9c5af5c518ee5bcb52c43a608d348b6678e2754d2ff75eb292b7f5f370a18d32": {
+    "correct": true,
+    "raw": "\\mathrm { h } + 9",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      379,
+      261,
+      274,
+      516,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "a56ff5b7111a52bd0ad3287608ec0a7616663ae79e56c86cb6c28bdf47dc2d11": {
+    "correct": true,
+    "raw": "\\begin{matrix} { 1 } & { 2 } \\\\ { 3 } & { 4 } \\\\ \\end{matrix}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      472,
+      97,
+      262,
+      268,
+      261,
+      319,
+      262,
+      269,
+      261,
+      337,
+      262,
+      312,
+      261,
+      319,
+      262,
+      333,
+      261,
+      337,
+      263,
+      420,
+      95,
+      472,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "aac716e2a419b3376bed7a285e47404c8ad667b2ab38519a34cc925adfb98187": {
+    "correct": false,
+    "raw": "z _ { - } 1",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      94,
+      264,
+      262,
+      272,
+      261,
+      268,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "b1ce2496297e0446c8649354630ee4318f519a9bca816553c6b6a541f5c6e378": {
+    "correct": true,
+    "raw": "\\beta + 3",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      377,
+      274,
+      312,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "b635eb94748ac55bd3513bc4f8342c4d71dda2f9d528eee4334669e92e6e9edd": {
+    "correct": false,
+    "raw": "\\begin{array} { c } { \\mathrm { \\footnotesize ~ \\mathrm { \\footnotesize ~ 0 = 1 } ~ } } \\\\ { \\mathrm { \\footnotesize ~ \\mathrm { \\footnotesize ~ 0 = 1 ~ } } } \\\\ \\end{array}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      412,
+      97,
+      262,
+      318,
+      261,
+      262,
+      263,
+      346,
+      262,
+      263,
+      945,
+      355,
+      263,
+      346,
+      262,
+      263,
+      945,
+      355,
+      279,
+      270,
+      268,
+      261,
+      355,
+      261,
+      261,
+      337,
+      262,
+      263,
+      346,
+      262,
+      263,
+      945,
+      355,
+      263,
+      346,
+      262,
+      263,
+      945,
+      355,
+      279,
+      270,
+      268,
+      355,
+      261,
+      261,
+      261,
+      337,
+      263,
+      420,
+      95,
+      412,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "ba8a31361417b5fff49011ab5621e710c3f57980566aa084417d59274d5cfa2f": {
+    "correct": true,
+    "raw": "\\mathrm { P - Q }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      407,
+      272,
+      445,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "bb6b984ab5f9ca5d34f0fa214695a57f662492aef76bc31e258e12bb0a0b451a": {
+    "correct": true,
+    "raw": "[ x - y ]",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      63,
+      282,
+      272,
+      338,
+      361,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "c53f44ab7cdda65c7e49aff195d6e22791d83e1ed4049985b080d6445ac1d0d9": {
+    "correct": true,
+    "raw": "\\mathrm { \\ k = 2 ~ }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      263,
+      294,
+      270,
+      269,
+      355,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "c6781ac6199555d3db3c3446e5cc59d76c324355ab093c2446e79682474f55dc": {
+    "correct": null,
+    "raw": "\\mathbf { s } / \\mathbf { t }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      448,
+      262,
+      310,
+      261,
+      383,
+      263,
+      448,
+      262,
+      293,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "c9504f76ea0351f0aed8eba1ea08db89e41b4b6dc550036a066c7ad47997493b": {
+    "correct": true,
+    "raw": "\\mathrm { B = 0 . 0 3 }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      375,
+      270,
+      279,
+      290,
+      279,
+      312,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "cc86484ee05e79cc975fc6150d58e5d6718205e74e81690f2a2e2c8f02701885": {
+    "correct": false,
+    "raw": "\\begin{matrix} { \\mathrm { U < V } } \\\\ { \\end{matrix}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      472,
+      97,
+      262,
+      263,
+      346,
+      262,
+      458,
+      487,
+      429,
+      261,
+      261,
+      337,
+      262,
+      263,
+      420,
+      95,
+      472,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "cf39b6e33d51797246b67e457f1cf4b1ff667ff4647dda1a9f31df96184fb70f": {
+    "correct": false,
+    "raw": "\\mathbf { \\alpha } ^ { + \\mathbf { t } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      448,
+      262,
+      263,
+      321,
+      261,
+      265,
+      262,
+      274,
+      263,
+      448,
+      262,
+      293,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "d07bf70c22c8eab5ab7f9d5de222d7801886b1887d077b0fcedeca30c8135217": {
+    "correct": true,
+    "raw": "\\mathrm { N ^ { 6 } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      354,
+      265,
+      262,
+      450,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "d589e33f21fd54fce8d269452ac8756ac98f7a7be75cd058421880df56f3935b": {
+    "correct": null,
+    "raw": "\\frac { 3 + \\mathbf { q } } { 2 \\mathbf { q } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      277,
+      262,
+      312,
+      274,
+      263,
+      448,
+      262,
+      349,
+      261,
+      261,
+      262,
+      269,
+      263,
+      448,
+      262,
+      349,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "dade8239967bfbfe6c05adcd6f08aaa7baa9e42ffa2787ca3e2866203bd8b593": {
+    "correct": true,
+    "raw": "\\textup { g ^ { 3 } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      758,
+      262,
+      330,
+      265,
+      262,
+      312,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "dd4ece7eaecf3e6ae2342a747e302bbe651961d2621374100debb794d2912840": {
+    "correct": false,
+    "raw": "8 +",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      28,
+      274,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "e15e35ace895eabc77a81280aff7168b94b3814c54e390dfe8eefc5713b25067": {
+    "correct": true,
+    "raw": "\\mathrm { a \\! + \\! 7 \\! ~ }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      346,
+      262,
+      300,
+      508,
+      274,
+      508,
+      510,
+      508,
+      355,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "e27aa7a1f171c80dd1e21e4b9da98d66308129e05fdd120230828d34c5fdd7a1": {
+    "correct": true,
+    "raw": "\\frac { \\mathrm { d } + \\mathrm { e } } { \\mathrm { f } }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      277,
+      262,
+      263,
+      346,
+      262,
+      296,
+      261,
+      274,
+      263,
+      346,
+      262,
+      313,
+      261,
+      261,
+      262,
+      263,
+      346,
+      262,
+      329,
+      261,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "e4ab015614ee42dbf5f465fdc337154e1473cf4d9773cd4db2519891918794a1": {
+    "correct": null,
+    "raw": "\\sum _ { \\mathbf { i } = 1 } ^ { \\mathbf { n } } \\mathrm { ~ i }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      357,
+      264,
+      262,
+      263,
+      448,
+      262,
+      281,
+      261,
+      270,
+      268,
+      261,
+      265,
+      262,
+      263,
+      448,
+      262,
+      284,
+      261,
+      261,
+      263,
+      346,
+      262,
+      355,
+      281,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "ea79924c30d8d22fe89fbbf6c2d83ebfa4459255dcd8dea137015212a925fd0c": {
+    "correct": true,
+    "raw": "\\texttt { t } ^ { k }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      944,
+      262,
+      293,
+      261,
+      265,
+      262,
+      294,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "eb9e5cff84cbf26f001950635f810f898aeb0483b5a17498596aba8edcf5c72d": {
+    "correct": null,
+    "raw": "\\begin{array} { c c } { \\mathrm { a } } & { } \\\\ \\hline { \\mathrm { b } } & { } \\\\ \\end{array}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      412,
+      97,
+      262,
+      318,
+      318,
+      261,
+      262,
+      263,
+      346,
+      262,
+      300,
+      261,
+      261,
+      319,
+      262,
+      261,
+      337,
+      263,
+      840,
+      262,
+      263,
+      346,
+      262,
+      345,
+      261,
+      261,
+      319,
+      262,
+      261,
+      337,
+      263,
+      420,
+      95,
+      412,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "f950279cf3ae764dade62af5d70b9e056dca623a1cab571d6847516ddeb6b661": {
+    "correct": null,
+    "raw": "\\textsc { x + x }",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      948,
+      262,
+      282,
+      274,
+      282,
+      261,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  },
+  "fab5efe9334f7586da92131fc512028c6a8fc65c3c31a2040abd744d5cec97d6": {
+    "correct": false,
+    "raw": "\\begin{array} { c c } { \\mathrm { u } } & { } & { } \\\\ { \\mathrm { v } } & { } & { } \\\\ \\end{array}",
+    "review": "single agent symbol and layout review, uncertain cases unscored",
+    "revision": "1cef9f0bdcd6a4c63df7de1311fb0894593340cc",
+    "status": "RECOGNIZED_UNVERIFIED",
+    "token_ids": [
+      1,
+      64,
+      422,
+      95,
+      412,
+      97,
+      262,
+      318,
+      318,
+      261,
+      262,
+      263,
+      346,
+      262,
+      328,
+      261,
+      261,
+      319,
+      262,
+      261,
+      319,
+      262,
+      261,
+      337,
+      262,
+      263,
+      346,
+      262,
+      372,
+      261,
+      261,
+      319,
+      262,
+      261,
+      319,
+      262,
+      261,
+      337,
+      263,
+      420,
+      95,
+      412,
+      97,
+      2
+    ],
+    "warnings": [
+      "aspect changed"
+    ]
+  }
+}

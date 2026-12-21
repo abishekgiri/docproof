@@ -1,0 +1,1882 @@
+{
+  "counts": {
+    "A": {
+      "DIFFERENT_SUPPORTED_STRUCTURE": 4,
+      "IDENTICAL_SUPPORTED_STRUCTURE": 20,
+      "generated": 24,
+      "parsed": 24,
+      "submitted": 24,
+      "validated": 24
+    },
+    "B": {
+      "DIFFERENT_SUPPORTED_STRUCTURE": 6,
+      "IDENTICAL_SUPPORTED_STRUCTURE": 15,
+      "NOT_COMPARABLE": 1,
+      "generated": 21,
+      "missing": 2,
+      "parsed": 21,
+      "submitted": 22,
+      "validated": 21
+    },
+    "reference": {
+      "generated": 24,
+      "parsed": 24,
+      "submitted": 24,
+      "validated": 24
+    }
+  },
+  "fixtures": {
+    "controls": {
+      "Greek": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "alias": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "argument": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "brackets": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "fraction": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "function": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "group": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "less": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "limit": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "matrix": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "number": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "recursive": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "root": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "scripts": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "sign": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "space": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "thin": "IDENTICAL_SUPPORTED_STRUCTURE",
+      "unequal": "IDENTICAL_SUPPORTED_STRUCTURE"
+    },
+    "mutations": {
+      "Greek variable": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "accent": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "column": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "denominator": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "denominator scope": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "dot": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "entry": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "exponent": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "extra": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "fence": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "font": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "fraction order": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "group": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "index": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "index root": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "integral limit": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "letter": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "line": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "lost exponent": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "minus times": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "negative sign": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "negative to positive": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "operator": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "prime": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "product": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "relation": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "reorder": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "root": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "row": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "scope": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "script base": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "subscript": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "sum": "DIFFERENT_SUPPORTED_STRUCTURE",
+      "text": "DIFFERENT_SUPPORTED_STRUCTURE"
+    },
+    "reject": {
+      "argument": "NOT_COMPARABLE",
+      "closing": "NOT_COMPARABLE",
+      "fraction": "NOT_COMPARABLE",
+      "row": "NOT_COMPARABLE"
+    },
+    "structures": {
+      "A-B": {
+        "match": true,
+        "observed": "mrow(mi:A mo:\u2212 mi:B)"
+      },
+      "A\\cdot B": {
+        "match": true,
+        "observed": "mrow(mi:A mo:\u00b7 mi:B)"
+      },
+      "E=mc^2": {
+        "match": true,
+        "observed": "mrow(mi:E mo:= mi:m msup(mi:c mn:2))"
+      },
+      "\\begin{matrix}1&2\\end{matrix}": {
+        "match": true,
+        "observed": "mrow(mtable(mtr(mtd(mrow(mn:1)) mtd(mrow(mn:2)))))"
+      },
+      "\\frac{a}{b}": {
+        "match": true,
+        "observed": "mrow(mfrac(mrow(mi:a) mrow(mi:b)))"
+      },
+      "\\sqrt[3]{x}": {
+        "match": true,
+        "observed": "mrow(mroot(mrow(mi:x) mrow(mn:3)))"
+      },
+      "\\sqrt{x+1}": {
+        "match": true,
+        "observed": "mrow(msqrt(mrow(mi:x mo:+ mn:1)))"
+      },
+      "\\sum_{j=0}^{4}": {
+        "match": true,
+        "observed": "mrow(msubsup(mo:\u2211 mrow(mi:j mo:= mn:0) mrow(mn:4)))"
+      },
+      "j=0": {
+        "match": true,
+        "observed": "mrow(mi:j mo:= mn:0)"
+      },
+      "x_i^2": {
+        "match": true,
+        "observed": "mrow(msubsup(mi:x mi:i mn:2))"
+      }
+    },
+    "unsafe": {
+      "<script>": "MALFORMED_INPUT",
+      "\\catcode{dummy}": "UNSUPPORTED_COMMAND",
+      "\\csname{dummy}": "UNSUPPORTED_COMMAND",
+      "\\def{dummy}": "UNSUPPORTED_COMMAND",
+      "\\href{dummy}": "UNSUPPORTED_COMMAND",
+      "\\href{https://example.invalid}{x}": "UNSUPPORTED_COMMAND",
+      "\\htmlClass{dummy}": "UNSUPPORTED_COMMAND",
+      "\\includegraphics{dummy}": "UNSUPPORTED_COMMAND",
+      "\\include{dummy}": "UNSUPPORTED_COMMAND",
+      "\\input{dummy}": "UNSUPPORTED_COMMAND",
+      "\\newcommand{dummy}": "UNSUPPORTED_COMMAND",
+      "\\openin{dummy}": "UNSUPPORTED_COMMAND",
+      "\\openout{dummy}": "UNSUPPORTED_COMMAND",
+      "\\read{dummy}": "UNSUPPORTED_COMMAND",
+      "\\require{dummy}": "UNSUPPORTED_COMMAND",
+      "\\special{dummy}": "UNSUPPORTED_COMMAND",
+      "\\style{dummy}": "UNSUPPORTED_COMMAND",
+      "\\url{dummy}": "UNSUPPORTED_COMMAND",
+      "\\usepackage{dummy}": "UNSUPPORTED_COMMAND",
+      "\\write18{dummy}": "UNSUPPORTED_COMMAND",
+      "\\write{dummy}": "UNSUPPORTED_COMMAND"
+    }
+  },
+  "records": {
+    "chains-1-A": {
+      "bytes": 132,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "u _ { i }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "chains-1-B": {
+      "status": "MISSING_CROP"
+    },
+    "chains-1-reference": {
+      "bytes": 119,
+      "error": null,
+      "raw": "u_i",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "chains-7-A": {
+      "bytes": 310,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\prod _ { j = 1 } ^ { n } ( 1 + q w _ { j } )",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "chains-7-B": {
+      "bytes": 310,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Incomplete crop",
+          "Juxtaposition unspecified",
+          "POSSIBLE_CONTAMINATION",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "inferred font grouping"
+        ]
+      },
+      "error": null,
+      "raw": "\\prod _ { j = 1 } ^ { n } ( 1 + q w _ { j } )",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Incomplete crop",
+        "Juxtaposition unspecified",
+        "POSSIBLE_CONTAMINATION",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "inferred font grouping"
+      ]
+    },
+    "chains-7-reference": {
+      "bytes": 297,
+      "error": null,
+      "raw": "\\prod_{j=1}^{n}(1+q w_j)",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "energy-3-A": {
+      "bytes": 296,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\int _ { - 1 } ^ { 1 } u ( x ) ^ { 2 } \\, d x",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "energy-3-B": {
+      "bytes": 296,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "inferred font grouping"
+        ]
+      },
+      "error": null,
+      "raw": "\\int _ { - 1 } ^ { 1 } u ( x ) ^ { 2 } \\, d x",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "inferred font grouping"
+      ]
+    },
+    "energy-3-reference": {
+      "bytes": 283,
+      "error": null,
+      "raw": "\\int_{-1}^{1} u(x)^2\\,dx",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "errata-4-A": {
+      "bytes": 229,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "b _ { j } = b _ { j - 1 } + 2",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "errata-4-B": {
+      "bytes": 229,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "b _ { j } = b _ { j - 1 } + 2",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "errata-4-reference": {
+      "bytes": 229,
+      "error": null,
+      "raw": "b_{j}=b_{j-1}+2",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "glossary-11-A": {
+      "bytes": 96,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Source fidelity unassessed"
+        ]
+      },
+      "error": null,
+      "raw": "v",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "glossary-11-B": {
+      "status": "MISSING_CROP"
+    },
+    "glossary-11-reference": {
+      "bytes": 96,
+      "error": null,
+      "raw": "v",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "grid-4-A": {
+      "bytes": 117,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "a - r",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "grid-4-B": {
+      "bytes": 117,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "a - r",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "grid-4-reference": {
+      "bytes": 117,
+      "error": null,
+      "raw": "a-r",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "lab-1-A": {
+      "bytes": 165,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "u = - 1 . 5 ^ { 2 }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lab-1-B": {
+      "bytes": 165,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Incomplete crop",
+          "POSSIBLE_CONTAMINATION",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "u = - 1 . 5 ^ { 2 }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Incomplete crop",
+        "POSSIBLE_CONTAMINATION",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lab-1-reference": {
+      "bytes": 165,
+      "error": null,
+      "raw": "u=-1.5^{2}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "lab-4-A": {
+      "bytes": 187,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": {
+              "id": "overline@8-43",
+              "kind": "overline",
+              "role": "radicand",
+              "span": [
+                8,
+                43
+              ],
+              "value": ""
+            },
+            "description": "root/radicand changed from sequence to overline",
+            "kind": "kind",
+            "path": "root/radicand",
+            "reference": {
+              "id": "sequence@6-9",
+              "kind": "sequence",
+              "role": "radicand",
+              "span": [
+                6,
+                9
+              ],
+              "value": ""
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\sqrt { \\overline { { \\textrm { x + 1 } } } }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lab-4-B": {
+      "bytes": null,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "UNSUPPORTED_COMMAND"
+        ],
+        "schema": "comparison-1",
+        "status": "NOT_COMPARABLE",
+        "uncertainty": [
+          "Incomplete crop",
+          "POSSIBLE_CONTAMINATION",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": {
+        "category": "UNSUPPORTED_COMMAND",
+        "context": "lexer",
+        "message": "Outside allowlist",
+        "position": 18,
+        "token": "\\boldmath"
+      },
+      "raw": "\\sqrt { \\mathrm { \\boldmath ~ x + 1 ~ } }",
+      "status": "UNSUPPORTED_COMMAND",
+      "warnings": [
+        "Incomplete crop",
+        "POSSIBLE_CONTAMINATION",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lab-4-reference": {
+      "bytes": 143,
+      "error": null,
+      "raw": "\\sqrt{x+1}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "lecture-2-A": {
+      "bytes": 119,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "h > 0",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lecture-2-B": {
+      "bytes": 119,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "h > 0",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lecture-2-reference": {
+      "bytes": 119,
+      "error": null,
+      "raw": "h>0",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "lecture-5-A": {
+      "bytes": 213,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "v = 3 x ^ { 2 } - 4 x + 1",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lecture-5-B": {
+      "bytes": 213,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "v = 3 x ^ { 2 } - 4 x + 1",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lecture-5-reference": {
+      "bytes": 213,
+      "error": null,
+      "raw": "v=3x^{2}-4x+1",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "lecture-6-A": {
+      "bytes": 300,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { f ( x + h ) - f ( x ) } { h }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lecture-6-B": {
+      "bytes": 300,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Juxtaposition unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { f ( x + h ) - f ( x ) } { h }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Juxtaposition unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "lecture-6-reference": {
+      "bytes": 300,
+      "error": null,
+      "raw": "\\frac{f(x+h)-f(x)}{h}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "matrix-3-A": {
+      "bytes": 502,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "g ( x ) = \\begin{cases} { 2 x } & { x < 0 } \\\\ { x ^ { 2 } } & { x \\geq 0 } \\\\ \\end{cases}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "matrix-3-B": {
+      "bytes": 502,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "POSSIBLE_CONTAMINATION",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "inferred font grouping"
+        ]
+      },
+      "error": null,
+      "raw": "g ( x ) = \\begin{cases} { 2 x } & { x < 0 } \\\\ { x ^ { 2 } } & { x \\geq 0 } \\\\ \\end{cases}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "POSSIBLE_CONTAMINATION",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "inferred font grouping"
+      ]
+    },
+    "matrix-3-reference": {
+      "bytes": 437,
+      "error": null,
+      "raw": "g(x)=\\begin{cases}2x&x<0\\\\x^2&x\\ge0\\end{cases}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "probability-1-A": {
+      "bytes": 118,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "p = 0 . 4",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "probability-1-B": {
+      "bytes": 118,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "p = 0 . 4",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "probability-1-reference": {
+      "bytes": 118,
+      "error": null,
+      "raw": "p=0.4",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "quadrature-4-A": {
+      "bytes": 446,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { f ( x _ { 1 } ) - f ( x _ { 0 } ) } { x _ { 1 } - x _ { 0 } }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "quadrature-4-B": {
+      "bytes": 446,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { f ( x _ { 1 } ) - f ( x _ { 0 } ) } { x _ { 1 } - x _ { 0 } }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "quadrature-4-reference": {
+      "bytes": 394,
+      "error": null,
+      "raw": "\\frac{f(x_1)-f(x_0)}{x_1-x_0}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "quadrature-6-A": {
+      "bytes": 350,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\int _ { x _ { 0 } } ^ { x _ { 1 } } \\sqrt { 4 - y ^ { 2 } } \\, d y",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "quadrature-6-B": {
+      "bytes": 350,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "POSSIBLE_CONTAMINATION",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "inferred font grouping"
+        ]
+      },
+      "error": null,
+      "raw": "\\int _ { x _ { 0 } } ^ { x _ { 1 } } \\sqrt { 4 - y ^ { 2 } } \\, d y",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "POSSIBLE_CONTAMINATION",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "inferred font grouping"
+      ]
+    },
+    "quadrature-6-reference": {
+      "bytes": 311,
+      "error": null,
+      "raw": "\\int_{x_0}^{x_1}\\sqrt{4-y^2}\\,dy",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "quadrature-7-A": {
+      "bytes": 274,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\sum _ { j = 0 } ^ { 4 } h f ( j h )",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "quadrature-7-B": {
+      "bytes": 274,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": {
+              "id": "number@9-10",
+              "kind": "number",
+              "role": "item",
+              "span": [
+                9,
+                10
+              ],
+              "value": "1"
+            },
+            "description": "root/item[0]/subscript/item[0] changed from identifier to number",
+            "kind": "kind",
+            "path": "root/item[0]/subscript/item[0]",
+            "reference": {
+              "id": "identifier@6-7",
+              "kind": "identifier",
+              "role": "item",
+              "span": [
+                6,
+                7
+              ],
+              "value": "j"
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Incomplete crop",
+          "Juxtaposition unspecified",
+          "POSSIBLE_CONTAMINATION",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "inferred font grouping"
+        ]
+      },
+      "error": null,
+      "raw": "\\sum _ { 1 = 0 } ^ { 4 } h f ( j h )",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Incomplete crop",
+        "Juxtaposition unspecified",
+        "POSSIBLE_CONTAMINATION",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "inferred font grouping"
+      ]
+    },
+    "quadrature-7-reference": {
+      "bytes": 274,
+      "error": null,
+      "raw": "\\sum_{j=0}^{4} h f(jh)",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "rational-1-A": {
+      "bytes": 237,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { 1 } { 1 + \\frac { 2 } { x + 3 } }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "rational-1-B": {
+      "bytes": 237,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "POSSIBLE_CONTAMINATION",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { 1 } { 1 + \\frac { 2 } { x + 3 } }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "POSSIBLE_CONTAMINATION",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "rational-1-reference": {
+      "bytes": 237,
+      "error": null,
+      "raw": "\\frac{1}{1+\\frac{2}{x+3}}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "rational-2-A": {
+      "bytes": 191,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { \\frac a b } { c + d }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "rational-2-B": {
+      "bytes": 191,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "POSSIBLE_CONTAMINATION",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "inferred fraction membership"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { \\frac a b } { c + d }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "POSSIBLE_CONTAMINATION",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "inferred fraction membership"
+      ]
+    },
+    "rational-2-reference": {
+      "bytes": 217,
+      "error": null,
+      "raw": "\\frac{\\frac{a}{b}}{c+d}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "rational-3-A": {
+      "bytes": 286,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { x ^ { 2 } + 1 } { \\sqrt { 1 + x ^ { 4 } } }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "rational-3-B": {
+      "bytes": 286,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "POSSIBLE_CONTAMINATION",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "inferred fraction membership"
+        ]
+      },
+      "error": null,
+      "raw": "\\frac { x ^ { 2 } + 1 } { \\sqrt { 1 + x ^ { 4 } } }",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "POSSIBLE_CONTAMINATION",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "inferred fraction membership"
+      ]
+    },
+    "rational-3-reference": {
+      "bytes": 260,
+      "error": null,
+      "raw": "\\frac{x^2+1}{\\sqrt{1+x^4}}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "register-1-A": {
+      "bytes": 117,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": {
+              "id": "operator@2-7",
+              "kind": "operator",
+              "role": "item",
+              "span": [
+                2,
+                7
+              ],
+              "value": "\u00b7"
+            },
+            "description": "root/item[1] changed from \u2212 to \u00b7",
+            "kind": "operator",
+            "path": "root/item[1]",
+            "reference": {
+              "id": "operator@1-2",
+              "kind": "operator",
+              "role": "item",
+              "span": [
+                1,
+                2
+              ],
+              "value": "\u2212"
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "A \\cdot B",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "register-1-B": {
+      "bytes": 117,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": {
+              "id": "operator@2-7",
+              "kind": "operator",
+              "role": "item",
+              "span": [
+                2,
+                7
+              ],
+              "value": "\u00b7"
+            },
+            "description": "root/item[1] changed from \u2212 to \u00b7",
+            "kind": "operator",
+            "path": "root/item[1]",
+            "reference": {
+              "id": "operator@1-2",
+              "kind": "operator",
+              "role": "item",
+              "span": [
+                1,
+                2
+              ],
+              "value": "\u2212"
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "POSSIBLE_CONTAMINATION",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "identifier or subtraction"
+        ]
+      },
+      "error": null,
+      "raw": "A \\cdot B",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "POSSIBLE_CONTAMINATION",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "identifier or subtraction"
+      ]
+    },
+    "register-1-reference": {
+      "bytes": 118,
+      "error": null,
+      "raw": "A-B",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "switching-2-A": {
+      "bytes": 464,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": {
+              "id": "fenced@0-94",
+              "kind": "fenced",
+              "role": "root",
+              "span": [
+                0,
+                94
+              ],
+              "value": "[]"
+            },
+            "description": "root changed from table to fenced",
+            "kind": "kind",
+            "path": "root",
+            "reference": {
+              "id": "table@0-41",
+              "kind": "table",
+              "role": "root",
+              "span": [
+                0,
+                41
+              ],
+              "value": "bmatrix"
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\left[ \\begin{matrix} { 1 } & { - 2 } & { 4 } \\\\ { 0 } & { 3 } & { 5 } \\\\ \\end{matrix} \\right]",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "switching-2-B": {
+      "bytes": 464,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": {
+              "id": "fenced@0-94",
+              "kind": "fenced",
+              "role": "root",
+              "span": [
+                0,
+                94
+              ],
+              "value": "[]"
+            },
+            "description": "root changed from table to fenced",
+            "kind": "kind",
+            "path": "root",
+            "reference": {
+              "id": "table@0-41",
+              "kind": "table",
+              "role": "root",
+              "span": [
+                0,
+                41
+              ],
+              "value": "bmatrix"
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "inferred font grouping"
+        ]
+      },
+      "error": null,
+      "raw": "\\left[ \\begin{matrix} { 1 } & { - 2 } & { 4 } \\\\ { 0 } & { 3 } & { 5 } \\\\ \\end{matrix} \\right]",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "inferred font grouping"
+      ]
+    },
+    "switching-2-reference": {
+      "bytes": 373,
+      "error": null,
+      "raw": "\\begin{bmatrix}1&-2&4\\\\0&3&5\\end{bmatrix}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Source fidelity unassessed"
+      ]
+    },
+    "switching-3-A": {
+      "bytes": 543,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\begin{aligned} { z } & { { } = F ( 2 ) + F ( 0 ) } \\\\ { } & { { } = 4 + 0 } \\\\ { } & { { } = 4 } \\\\ \\end{aligned}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "switching-3-B": {
+      "bytes": 456,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": null,
+            "description": "root/row[2] absent on one side",
+            "kind": "missing",
+            "path": "root/row[2]",
+            "reference": {
+              "id": "row@36-39",
+              "kind": "row",
+              "role": "row[2]",
+              "span": [
+                36,
+                39
+              ],
+              "value": ""
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Incomplete crop",
+          "Juxtaposition unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\begin{aligned} { z } & { { } = F ( 2 ) + F ( 0 ) } \\\\ { } & { { } = 4 + 0 } \\\\ \\end{aligned}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Incomplete crop",
+        "Juxtaposition unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "switching-3-reference": {
+      "bytes": 491,
+      "error": null,
+      "raw": "\\begin{aligned}z&=F(2)+F(0)\\\\&=4+0\\\\&=4\\end{aligned}",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "trig-1-A": {
+      "bytes": 173,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": {
+              "id": "operatorname@4-27",
+              "kind": "operatorname",
+              "role": "item",
+              "span": [
+                4,
+                27
+              ],
+              "value": "cos"
+            },
+            "description": "root/item[2] changed from function to operatorname",
+            "kind": "kind",
+            "path": "root/item[2]",
+            "reference": {
+              "id": "function@2-6",
+              "kind": "function",
+              "role": "item",
+              "span": [
+                2,
+                6
+              ],
+              "value": "cos"
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "p = \\operatorname { c o s } ( t )",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "trig-1-B": {
+      "bytes": 173,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": {
+              "id": "operatorname@4-27",
+              "kind": "operatorname",
+              "role": "item",
+              "span": [
+                4,
+                27
+              ],
+              "value": "cos"
+            },
+            "description": "root/item[2] changed from function to operatorname",
+            "kind": "kind",
+            "path": "root/item[2]",
+            "reference": {
+              "id": "function@2-6",
+              "kind": "function",
+              "role": "item",
+              "span": [
+                2,
+                6
+              ],
+              "value": "cos"
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "AMBIGUOUS_BOUNDARY",
+          "Juxtaposition unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "p = \\operatorname { c o s } ( t )",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "AMBIGUOUS_BOUNDARY",
+        "Juxtaposition unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "trig-1-reference": {
+      "bytes": 173,
+      "error": null,
+      "raw": "p=\\cos(t)",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Source fidelity unassessed"
+      ]
+    },
+    "trig-6-A": {
+      "bytes": 297,
+      "comparison": {
+        "differences": [],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "IDENTICAL_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed"
+        ]
+      },
+      "error": null,
+      "raw": "\\int _ { 0 } ^ { 2 \\pi } \\cos ^ { 2 } ( t ) \\, d t",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed"
+      ]
+    },
+    "trig-6-B": {
+      "bytes": 297,
+      "comparison": {
+        "differences": [
+          {
+            "candidate": {
+              "id": "operatorname@25-48",
+              "kind": "operatorname",
+              "role": "base",
+              "span": [
+                25,
+                48
+              ],
+              "value": "cos"
+            },
+            "description": "root/item[1]/base changed from function to operatorname",
+            "kind": "kind",
+            "path": "root/item[1]/base",
+            "reference": {
+              "id": "function@13-17",
+              "kind": "function",
+              "role": "base",
+              "span": [
+                13,
+                17
+              ],
+              "value": "cos"
+            }
+          }
+        ],
+        "inputs": [
+          "CONVERTED_UNVERIFIED",
+          "CONVERTED_UNVERIFIED"
+        ],
+        "schema": "comparison-1",
+        "status": "DIFFERENT_SUPPORTED_STRUCTURE",
+        "uncertainty": [
+          "Juxtaposition unspecified",
+          "POSSIBLE_CONTAMINATION",
+          "Script meaning unspecified",
+          "Source fidelity unassessed",
+          "aspect changed",
+          "inferred font grouping"
+        ]
+      },
+      "error": null,
+      "raw": "\\int _ { 0 } ^ { 2 \\pi } \\operatorname { c o s } ^ { 2 } ( t ) \\, d t",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "POSSIBLE_CONTAMINATION",
+        "Script meaning unspecified",
+        "Source fidelity unassessed",
+        "aspect changed",
+        "inferred font grouping"
+      ]
+    },
+    "trig-6-reference": {
+      "bytes": 271,
+      "error": null,
+      "raw": "\\int_0^{2\\pi}\\cos^2(t)\\,dt",
+      "status": "CONVERTED_UNVERIFIED",
+      "warnings": [
+        "Juxtaposition unspecified",
+        "Script meaning unspecified",
+        "Source fidelity unassessed"
+      ]
+    }
+  },
+  "schema": "phase3-1"
+}

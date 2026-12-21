@@ -53,3 +53,11 @@ Phase 2A approved. Reproduce historical results, retire the old holdout, audit e
 ## Phase 2B review
 
 Restricted pilot approved in place of the larger preliminary baseline. Completed one CPU adapter, 24 authored references and 22 matched automatic inputs, two runs and error review. See [handoff](docs/research/phase2b.md). Stop. After approval only, plan a bounded representation study preserving notation and rejecting unsupported input.
+
+## Phase 3 review
+
+Review the [frozen pilot replay](docs/research/phase3.md), inspect the root, changed limit and missing row, and review both conservative formatting disagreements. Preserve v1 results. The next decision is whether to authorize a restricted source-evidence study with new data and workload controls. Stop here.
+
+## Phase 4 review
+
+Inspect archived routing, synthetic counterexamples, the duplicate-object failure and the [comparison with natural errors](docs/research/phase4.md). Treat all used families as development material. Future decisions require new evidence at comparable workload and independent reviewers. Phase 5 is a proposal, pending approval.

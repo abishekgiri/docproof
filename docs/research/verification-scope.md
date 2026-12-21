@@ -1,0 +1,5 @@
+# Verification scope v1
+
+Local, bounded digital PDF at 144 dpi with a known crop and a single raw prediction. Require visible source characters, stable mappings, complete geometry and no conflicting marks. Eligible source strata for primary synthetic targets are single horizontal runs, one trailing simple script and a single separated stacked fraction. Complex cases (roots, limits, multiple rows, nested layouts, styled content), damaged evidence, scans, rotation and handwriting remain exploratory or unsupported. Preserve uncertain observations and test every case. The same verifier receives no stratum indicator.
+
+Algorithmic checks are necessary conditions for fidelity. A substituted glyph with a plausible Unicode map or a wholly missed region may escape detection. No theorem checking, reconstruction, approval, or document-wide coverage inference. Human review is required for release. Keep native observations, recognition and hypotheses separate. No second recognizer or external services.

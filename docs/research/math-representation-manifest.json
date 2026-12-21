@@ -1,0 +1,323 @@
+{
+  "mutations": [
+    [
+      "exponent",
+      "x^2",
+      "x^3"
+    ],
+    [
+      "negative sign",
+      "-0.5",
+      "0.5"
+    ],
+    [
+      "operator",
+      "x+y",
+      "x-y"
+    ],
+    [
+      "denominator",
+      "\\frac{x}{a+b}",
+      "\\frac{x}{a-b}"
+    ],
+    [
+      "fraction order",
+      "\\frac{u}{v}",
+      "\\frac{v}{u}"
+    ],
+    [
+      "subscript",
+      "w_i",
+      "w"
+    ],
+    [
+      "Greek variable",
+      "\\alpha",
+      "\\beta"
+    ],
+    [
+      "row",
+      "\\begin{matrix}a&b\\\\c&d\\end{matrix}",
+      "\\begin{matrix}a&b\\end{matrix}"
+    ],
+    [
+      "integral limit",
+      "\\int_0^1 f(x)\\,dx",
+      "\\int_0^2 f(x)\\,dx"
+    ],
+    [
+      "lost exponent",
+      "x^2",
+      "x"
+    ],
+    [
+      "index",
+      "a_i",
+      "a_j"
+    ],
+    [
+      "negative to positive",
+      "-x",
+      "+x"
+    ],
+    [
+      "minus times",
+      "a-b",
+      "a\\times b"
+    ],
+    [
+      "relation",
+      "x=y",
+      "x\\le y"
+    ],
+    [
+      "scope",
+      "\\frac{a+b}{c}",
+      "a+\\frac b c"
+    ],
+    [
+      "root",
+      "\\sqrt{x+1}",
+      "\\sqrt{x}+1"
+    ],
+    [
+      "index root",
+      "\\sqrt[3]{x}",
+      "\\sqrt{x}"
+    ],
+    [
+      "sum",
+      "\\sum_{j=0}^n x",
+      "\\sum_{1=0}^n x"
+    ],
+    [
+      "dot",
+      "0.4",
+      "04"
+    ],
+    [
+      "letter",
+      "v",
+      "u"
+    ],
+    [
+      "column",
+      "\\begin{matrix}x&y\\end{matrix}",
+      "\\begin{matrix}x\\end{matrix}"
+    ],
+    [
+      "entry",
+      "\\begin{matrix}x&y\\end{matrix}",
+      "\\begin{matrix}x&z\\end{matrix}"
+    ],
+    [
+      "group",
+      "(a+b)c",
+      "a+bc"
+    ],
+    [
+      "extra",
+      "x",
+      "xy"
+    ],
+    [
+      "line",
+      "\\begin{aligned}a&=b\\\\&=c\\end{aligned}",
+      "\\begin{aligned}a&=b\\end{aligned}"
+    ],
+    [
+      "text",
+      "\\text{a b}",
+      "\\text{ab}"
+    ],
+    [
+      "font",
+      "\\mathrm{x}",
+      "x"
+    ],
+    [
+      "reorder",
+      "x+y",
+      "y+x"
+    ],
+    [
+      "product",
+      "xy",
+      "x\\cdot y"
+    ],
+    [
+      "script base",
+      "{xy}^2",
+      "xy^2"
+    ],
+    [
+      "prime",
+      "x'",
+      "x"
+    ],
+    [
+      "accent",
+      "\\overline{x}",
+      "x"
+    ],
+    [
+      "fence",
+      "[a]",
+      "(a)"
+    ],
+    [
+      "denominator scope",
+      "\\frac a{bc}",
+      "\\frac a b c"
+    ]
+  ],
+  "controls": [
+    [
+      "space",
+      "a + b",
+      "a+b"
+    ],
+    [
+      "thin",
+      "xy",
+      "x\\,y"
+    ],
+    [
+      "argument",
+      "x^2",
+      "x^{2}"
+    ],
+    [
+      "group",
+      "{x}",
+      "x"
+    ],
+    [
+      "fraction",
+      "\\frac{a}{b}",
+      "\\frac a b"
+    ],
+    [
+      "recursive",
+      "\\frac{1}{1+\\frac{2}{x+3}}",
+      "\\frac { 1 } { 1 + \\frac { 2 } { x + 3 } }"
+    ],
+    [
+      "alias",
+      "x\\ge y",
+      "x\\geq y"
+    ],
+    [
+      "less",
+      "x\\le y",
+      "x\\leq y"
+    ],
+    [
+      "unequal",
+      "x\\ne y",
+      "x\\neq y"
+    ],
+    [
+      "Greek",
+      "π",
+      "\\pi"
+    ],
+    [
+      "number",
+      "0.4",
+      "0 . 4"
+    ],
+    [
+      "scripts",
+      "x_i^2",
+      "x^2_i"
+    ],
+    [
+      "root",
+      "\\sqrt x",
+      "\\sqrt{x}"
+    ],
+    [
+      "matrix",
+      "\\begin{matrix}1&2\\end{matrix}",
+      "\\begin{matrix}{1}&{2}\\\\\\end{matrix}"
+    ],
+    [
+      "function",
+      "\\cos(t)",
+      "\\operatorname{cos}(t)"
+    ],
+    [
+      "brackets",
+      "\\begin{bmatrix}1\\end{bmatrix}",
+      "\\left[\\begin{matrix}1\\end{matrix}\\right]"
+    ],
+    [
+      "sign",
+      "-1",
+      "−1"
+    ],
+    [
+      "limit",
+      "\\int_0^1",
+      "\\int_{0}^{1}"
+    ]
+  ],
+  "reject": [
+    [
+      "closing",
+      "(x)",
+      "(x"
+    ],
+    [
+      "argument",
+      "x^2",
+      "x^"
+    ],
+    [
+      "fraction",
+      "\\frac a b",
+      "\\frac a"
+    ],
+    [
+      "row",
+      "\\begin{matrix}a\\end{matrix}",
+      "\\begin{matrix}a&b\\\\c\\end{matrix}"
+    ]
+  ],
+  "unsafe": [
+    "\\input{dummy}",
+    "\\include{dummy}",
+    "\\write{dummy}",
+    "\\read{dummy}",
+    "\\openin{dummy}",
+    "\\openout{dummy}",
+    "\\catcode{dummy}",
+    "\\def{dummy}",
+    "\\newcommand{dummy}",
+    "\\csname{dummy}",
+    "\\require{dummy}",
+    "\\href{dummy}",
+    "\\url{dummy}",
+    "\\style{dummy}",
+    "\\htmlClass{dummy}",
+    "\\usepackage{dummy}",
+    "\\includegraphics{dummy}",
+    "\\write18{dummy}",
+    "\\special{dummy}",
+    "\\href{https://example.invalid}{x}",
+    "<script>"
+  ],
+  "expected": {
+    "E=mc^2": "mrow(mi:E mo:= mi:m msup(mi:c mn:2))",
+    "\\frac{a}{b}": "mrow(mfrac(mrow(mi:a) mrow(mi:b)))",
+    "\\sqrt[3]{x}": "mrow(mroot(mrow(mi:x) mrow(mn:3)))",
+    "x_i^2": "mrow(msubsup(mi:x mi:i mn:2))",
+    "\\begin{matrix}1&2\\end{matrix}": "mrow(mtable(mtr(mtd(mrow(mn:1)) mtd(mrow(mn:2)))))",
+    "\\sqrt{x+1}": "mrow(msqrt(mrow(mi:x mo:+ mn:1)))",
+    "A-B": "mrow(mi:A mo:− mi:B)",
+    "A\\cdot B": "mrow(mi:A mo:· mi:B)",
+    "j=0": "mrow(mi:j mo:= mn:0)",
+    "\\sum_{j=0}^{4}": "mrow(msubsup(mo:∑ mrow(mi:j mo:= mn:0) mrow(mn:4)))"
+  }
+}

@@ -57,3 +57,11 @@ Preserve v1 code, version and CLI defaults. Identify opt-in experiments by schem
 ## Phase 2B
 
 Select the MIT-labelled Pix2Text MFR 1.5 ONNX artifacts. Keep the frozen main CLI and package metadata byte-compatible. Use the separate docproof.recognize module and a hashed optional wheel environment. Direct CPU sessions avoid a PyTorch stack. ONNX Runtime is MIT, NumPy BSD-3-Clause, tokenizers Apache-2.0 and Pillow MIT-CMU. Review accompanying binary and transitive notices before redistribution. No model files in Git. Defer UniMERNet Tiny and official CDM. See [selection and supply-chain analysis](docs/research/math-recognition-literature.md). Transcript review is separate from exact string comparison. Preserve omissions and uncertainty.
+
+## Phase 3
+
+Use Python 3.12 standard library dataclasses, regular expressions, JSON and ElementTree. A single restricted recursive-descent parser preserves spans and observed notation. XML layout reuses the resulting ordered roles. The first converter tested, MIT latex2mathml 3.81.1, accepted a one-argument fraction and unknown commands. Its second parsing pass would require reconciliation. Defer pylatexenc context adaptation, avoid SymPy simplification and leave MathJax to later access testing. See the [probe and sources](docs/research/math-representation-literature.md). No dependency or package version change. Keep the conservative v1 differences for operator names and bracketed matrices visible, including the missed formatting target. Make no decision about source fidelity from canonical agreement.
+
+## Phase 4
+
+Reuse PDFium, Pillow and the locked parser. Use an independently pinned evidence receipt, ordered dynamic programming on single baselines, multiset contrasts and explicitly bounded spatial hypotheses. Keep the labels outside the child. Use abstention and case counts instead of a numerical confidence score. Skip render similarity and a second OCR engine. The pilot does not support unattended deployment. After the v1 study a repeated text-object test exposed duplicate suppression. Preserve the original source adapter and results, flag exact coincident text bounds in region-1.1 and retire the final split. No dependency changes.
