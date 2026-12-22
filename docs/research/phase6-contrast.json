@@ -1,0 +1,382 @@
+{
+  "chrome": "159.0.8154.113",
+  "axe": "4.14.1",
+  "pages": {
+    "baseline": {
+      "passes": 34,
+      "violations": [],
+      "incomplete": [],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 1
+    },
+    "baseline-error": {
+      "passes": 38,
+      "violations": [],
+      "incomplete": [],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 0
+    },
+    "baseline-corrected": {
+      "passes": 38,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 1
+    },
+    "queue": {
+      "passes": 23,
+      "violations": [],
+      "incomplete": [],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 0
+    },
+    "assisted": {
+      "passes": 34,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 1
+    },
+    "assisted-error": {
+      "passes": 38,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 0
+    },
+    "assisted-corrected": {
+      "passes": 38,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 1
+    },
+    "algebra-draft": {
+      "passes": 23,
+      "violations": [],
+      "incomplete": [],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 5
+    },
+    "algebra-simulation": {
+      "passes": 23,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 5
+    },
+    "series-draft": {
+      "passes": 23,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 5
+    },
+    "series-unresolved": {
+      "passes": 23,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 5
+    },
+    "register-draft": {
+      "passes": 23,
+      "violations": [],
+      "incomplete": [],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 1
+    },
+    "bulletin-draft": {
+      "passes": 22,
+      "violations": [],
+      "incomplete": [],
+      "overflow": false,
+      "zoomOverflow": false,
+      "math": 0
+    }
+  },
+  "styles": {
+    "baseline": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(66, 91, 96)/rgb(255, 255, 255)": "7.25",
+        "rgb(7, 78, 84)/rgb(255, 255, 255)": "9.43",
+        "rgb(255, 255, 255)/rgb(7, 91, 85)": "7.96"
+      },
+      "incomplete": []
+    },
+    "baseline-error": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(66, 91, 96)/rgb(255, 255, 255)": "7.25",
+        "rgb(7, 78, 84)/rgb(255, 255, 255)": "9.43",
+        "rgb(255, 255, 255)/rgb(7, 91, 85)": "7.96"
+      },
+      "incomplete": []
+    },
+    "baseline-corrected": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(18, 72, 59)/rgb(216, 243, 234)": "8.89",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(66, 91, 96)/rgb(255, 255, 255)": "7.25",
+        "rgb(7, 78, 84)/rgb(255, 255, 255)": "9.43",
+        "rgb(255, 255, 255)/rgb(7, 91, 85)": "7.96"
+      },
+      "incomplete": [
+        [
+          "mo"
+        ]
+      ]
+    },
+    "queue": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(7, 91, 97)/rgb(255, 255, 255)": "7.84"
+      },
+      "incomplete": []
+    },
+    "assisted": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(7, 91, 97)/rgb(255, 240, 205)": "6.94",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(66, 91, 96)/rgb(255, 255, 255)": "7.25",
+        "rgb(7, 78, 84)/rgb(255, 255, 255)": "9.43",
+        "rgb(255, 255, 255)/rgb(7, 91, 85)": "7.96"
+      },
+      "incomplete": [
+        [
+          ".notice:nth-child(5) > strong:nth-child(1)"
+        ]
+      ]
+    },
+    "assisted-error": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(7, 91, 97)/rgb(255, 240, 205)": "6.94",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(66, 91, 96)/rgb(255, 255, 255)": "7.25",
+        "rgb(7, 78, 84)/rgb(255, 255, 255)": "9.43",
+        "rgb(255, 255, 255)/rgb(7, 91, 85)": "7.96"
+      },
+      "incomplete": [
+        [
+          ".notice:nth-child(6) > strong:nth-child(1)"
+        ]
+      ]
+    },
+    "assisted-corrected": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(18, 72, 59)/rgb(216, 243, 234)": "8.89",
+        "rgb(7, 91, 97)/rgb(255, 240, 205)": "6.94",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(66, 91, 96)/rgb(255, 255, 255)": "7.25",
+        "rgb(7, 78, 84)/rgb(255, 255, 255)": "9.43",
+        "rgb(255, 255, 255)/rgb(7, 91, 85)": "7.96"
+      },
+      "incomplete": [
+        [
+          ".notice:nth-child(6) > strong:nth-child(1)"
+        ],
+        [
+          "mo"
+        ]
+      ]
+    },
+    "algebra-draft": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(7, 78, 84)/rgb(245, 246, 243)": "8.69",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(7, 91, 97)/rgb(255, 255, 255)": "7.84"
+      },
+      "incomplete": []
+    },
+    "algebra-simulation": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(7, 78, 84)/rgb(245, 246, 243)": "8.69",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(7, 91, 97)/rgb(255, 255, 255)": "7.84"
+      },
+      "incomplete": [
+        [
+          "math[display=\"inline\"] > mrow > mo"
+        ]
+      ]
+    },
+    "series-draft": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(7, 78, 84)/rgb(245, 246, 243)": "8.69",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(7, 91, 97)/rgb(255, 255, 255)": "7.84"
+      },
+      "incomplete": [
+        [
+          "msubsup > mo"
+        ],
+        [
+          "munderover > mo"
+        ]
+      ]
+    },
+    "series-unresolved": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(7, 78, 84)/rgb(245, 246, 243)": "8.69",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(7, 91, 97)/rgb(255, 255, 255)": "7.84"
+      },
+      "incomplete": [
+        [
+          "msubsup > mo"
+        ],
+        [
+          "munderover > mo"
+        ]
+      ]
+    },
+    "register-draft": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(7, 78, 84)/rgb(245, 246, 243)": "8.69",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(7, 91, 97)/rgb(255, 255, 255)": "7.84",
+        "rgb(7, 78, 84)/rgb(255, 255, 255)": "9.43"
+      },
+      "incomplete": []
+    },
+    "bulletin-draft": {
+      "pairs": {
+        "rgb(7, 91, 97)/rgb(245, 246, 243)": "7.23",
+        "rgb(23, 74, 80)/rgb(245, 246, 243)": "9.08",
+        "rgb(21, 46, 50)/rgb(245, 246, 243)": "13.18",
+        "rgb(89, 57, 0)/rgb(255, 240, 205)": "9.25",
+        "rgb(7, 78, 84)/rgb(245, 246, 243)": "8.69",
+        "rgb(21, 46, 50)/rgb(255, 255, 255)": "14.30",
+        "rgb(7, 91, 97)/rgb(255, 255, 255)": "7.84"
+      },
+      "incomplete": []
+    }
+  },
+  "tab": [
+    [
+      "SELECT",
+      "page",
+      "3px solid rgb(142, 54, 171)"
+    ],
+    [
+      "SELECT",
+      "kind",
+      "3px solid rgb(142, 54, 171)"
+    ],
+    [
+      "SELECT",
+      "progress",
+      "3px solid rgb(142, 54, 171)"
+    ],
+    [
+      "SELECT",
+      "machine",
+      "3px solid rgb(142, 54, 171)"
+    ],
+    [
+      "SELECT",
+      "flag",
+      "3px solid rgb(142, 54, 171)"
+    ],
+    [
+      "BUTTON",
+      "Filter",
+      "3px solid rgb(142, 54, 171)"
+    ],
+    [
+      "A",
+      "Reset filters",
+      "3px solid rgb(142, 54, 171)"
+    ],
+    [
+      "A",
+      "Page 1 · inline · p1-c1",
+      "3px solid rgb(142, 54, 171)"
+    ],
+    [
+      "A",
+      "Page 1 · inline · p1-c2",
+      "3px solid rgb(142, 54, 171)"
+    ],
+    [
+      "A",
+      "Page 1 · inline · p1-c3",
+      "3px solid rgb(142, 54, 171)"
+    ]
+  ]
+}

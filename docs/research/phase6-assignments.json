@@ -1,0 +1,3053 @@
+{
+  "seed": 62026,
+  "slots": {
+    "P01": [
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 1,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 2,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 3,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 4,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 5,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 6,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 7,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 8,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 9,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 10,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 11,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 12,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 13,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 14,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 15,
+        "task": "T20"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 16,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 17,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 18,
+        "task": "T11"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 19,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 20,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 21,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 22,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 23,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 24,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 25,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 26,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 27,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 28,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 29,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 30,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 31,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 32,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 33,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 34,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 35,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 36,
+        "task": "T13"
+      }
+    ],
+    "P02": [
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 1,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 2,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 3,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 4,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 5,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 6,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 7,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 8,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 9,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 10,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 11,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 12,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 13,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 14,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 15,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 16,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 17,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 18,
+        "task": "T03"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 19,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 20,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 21,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 22,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 23,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 24,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 25,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 26,
+        "task": "T20"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 27,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 28,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 29,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 30,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 31,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 32,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 33,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 34,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 35,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 36,
+        "task": "T24"
+      }
+    ],
+    "P03": [
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 1,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 2,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 3,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 4,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 5,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 6,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 7,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 8,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 9,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 10,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 11,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 12,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 13,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 14,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 15,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 16,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 17,
+        "task": "T20"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 18,
+        "task": "T17"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 19,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 20,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 21,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 22,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 23,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 24,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 25,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 26,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 27,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 28,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 29,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 30,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 31,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 32,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 33,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 34,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 35,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 36,
+        "task": "T25"
+      }
+    ],
+    "P04": [
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 1,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 2,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 3,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 4,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 5,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 6,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 7,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 8,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 9,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 10,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 11,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 12,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 13,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 14,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 15,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 16,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 17,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 18,
+        "task": "T12"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 19,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 20,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 21,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 22,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 23,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 24,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 25,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 26,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 27,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 28,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 29,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 30,
+        "task": "T20"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 31,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 32,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 33,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 34,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 35,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 36,
+        "task": "T35"
+      }
+    ],
+    "P05": [
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 1,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 2,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 3,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 4,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 5,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 6,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 7,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 8,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 9,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 10,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 11,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 12,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 13,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 14,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 15,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 16,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 17,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 18,
+        "task": "T20"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 19,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 20,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 21,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 22,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 23,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 24,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 25,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 26,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 27,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 28,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 29,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 30,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 31,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 32,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 33,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 34,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 35,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 36,
+        "task": "T02"
+      }
+    ],
+    "P06": [
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 1,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 2,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 3,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 4,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 5,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 6,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 7,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 8,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 9,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 10,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 11,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 12,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 13,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 14,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 15,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 16,
+        "task": "T20"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 17,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 18,
+        "task": "T27"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 19,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 20,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 21,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 22,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 23,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 24,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 25,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 26,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 27,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 28,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 29,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 30,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 31,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 32,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 33,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 34,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 35,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 36,
+        "task": "T18"
+      }
+    ],
+    "P07": [
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 1,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 2,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 3,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 4,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 5,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 6,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 7,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 8,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 9,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 10,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 11,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 12,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 13,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 14,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 15,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 16,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 17,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 18,
+        "task": "T18"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 19,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 20,
+        "task": "T20"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 21,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 22,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 23,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 24,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 25,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 26,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 27,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 28,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 29,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 30,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 31,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 32,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 33,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 34,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 35,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 36,
+        "task": "T05"
+      }
+    ],
+    "P08": [
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 1,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 2,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 3,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 4,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 5,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 6,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 7,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 8,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 9,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 10,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 11,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 12,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 13,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 14,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 15,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 16,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 17,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 18,
+        "task": "T19"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 19,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 20,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 21,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 22,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 23,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 24,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 25,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 26,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 27,
+        "task": "T20"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 28,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 29,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 30,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 31,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 32,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 33,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 34,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 35,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 36,
+        "task": "T27"
+      }
+    ],
+    "P09": [
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 1,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 2,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 3,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 4,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 5,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 6,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 7,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 8,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 9,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 10,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 11,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 12,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 13,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 14,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 15,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 16,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 17,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 18,
+        "task": "T12"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 19,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 20,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 21,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 22,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 23,
+        "task": "T20"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 24,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 25,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 26,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 27,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 28,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 29,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 30,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 31,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 32,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 33,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 34,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 35,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 36,
+        "task": "T29"
+      }
+    ],
+    "P10": [
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 1,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 2,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 3,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 4,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 5,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 6,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 7,
+        "task": "T20"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 8,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 9,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 10,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 11,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 12,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 13,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 14,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 15,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 16,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 17,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 18,
+        "task": "T17"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 19,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 20,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 21,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 22,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 23,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 24,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 25,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 26,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 27,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 28,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 29,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 30,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 31,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 32,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 33,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 34,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 35,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 36,
+        "task": "T14"
+      }
+    ],
+    "P11": [
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 1,
+        "task": "T22"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 2,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 3,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 4,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 5,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 6,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 7,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 8,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 9,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 10,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 11,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 12,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 13,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 14,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 15,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 16,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 17,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 18,
+        "task": "T23"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 19,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 20,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 21,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 22,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 23,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 24,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 25,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 26,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 27,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 28,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 29,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 30,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 31,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 32,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 33,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 34,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 35,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 36,
+        "task": "T20"
+      }
+    ],
+    "P12": [
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 1,
+        "task": "T06"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 2,
+        "task": "T34"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 3,
+        "task": "T05"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 4,
+        "task": "T17"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 5,
+        "task": "T21"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 6,
+        "task": "T24"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 7,
+        "task": "T29"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 8,
+        "task": "T04"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 9,
+        "task": "T33"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 10,
+        "task": "T27"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 11,
+        "task": "T11"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 12,
+        "task": "T30"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 13,
+        "task": "T07"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 14,
+        "task": "T01"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 15,
+        "task": "T35"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 16,
+        "task": "T10"
+      },
+      {
+        "arm": 0,
+        "cohort": "natural",
+        "condition": "baseline",
+        "order": 17,
+        "task": "T09"
+      },
+      {
+        "arm": 0,
+        "cohort": "synthetic",
+        "condition": "baseline",
+        "order": 18,
+        "task": "T20"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 19,
+        "task": "T18"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 20,
+        "task": "T16"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 21,
+        "task": "T25"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 22,
+        "task": "T03"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 23,
+        "task": "T23"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 24,
+        "task": "T26"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 25,
+        "task": "T00"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 26,
+        "task": "T32"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 27,
+        "task": "T15"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 28,
+        "task": "T08"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 29,
+        "task": "T14"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 30,
+        "task": "T02"
+      },
+      {
+        "arm": 1,
+        "cohort": "synthetic",
+        "condition": "assisted",
+        "order": 31,
+        "task": "T19"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 32,
+        "task": "T28"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 33,
+        "task": "T13"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 34,
+        "task": "T31"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 35,
+        "task": "T12"
+      },
+      {
+        "arm": 1,
+        "cohort": "natural",
+        "condition": "assisted",
+        "order": 36,
+        "task": "T22"
+      }
+    ]
+  }
+}

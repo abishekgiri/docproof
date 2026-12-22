@@ -1,0 +1,563 @@
+{
+  "artifacts": {
+    "release": {
+      "files": 463,
+      "selected": {
+        "algebra/draft.html": "5b59e60e3030577998e4b8c8bfac543874e03d78eeb9055e2cc90ac2f2498b15",
+        "algebra/events.json": "f5ff56c901500d631401443d64248c4d95bef03e0c2851d3c34d23c2a124e3dc",
+        "algebra/manifest.json": "7931aaad99c9fd6de4e201775ff5b380d3354284b3b7e45e66a07e49e27cd09f",
+        "algebra/simulation.html": "73a5ca13f1a1ccc787508a95e3b0f626dcdf025c0f1e1a0e989c57acfd038620",
+        "bulletin/draft.html": "0cf2efb77aa105a98e3f3c99885a24c06a67ac3d968cb978e6bc229bc691a0e8",
+        "bulletin/events.json": "e298b785fb0d025c1ef5bbf913e25a61b9d6f9d3888e12b31255ba2dba96c8e0",
+        "bulletin/manifest.json": "cc374afb8e7f95bb56db0c1079055e3c1db0b129ddf78cc72f47be93eb7e4a4f",
+        "grid/draft.html": "c6f75993361e3b7819e28fff052ea2b51064c0cf7a021273796ee38aabf21602",
+        "grid/events.json": "3adfdef66178a74d0f154b0d35464923e69c12c9fef7c3b526e7a91c2a16e7e7",
+        "grid/manifest.json": "e0d11ccf2a98df10cea2f8ff544303d471f003cb913e6dd60103e56ff439d677",
+        "lecture/draft.html": "32d490a3e8f419d7495897d055485f4a2076f4c6a9d5ce38b5a958ca16cbb224",
+        "lecture/events.json": "9a4c59673c48244400a6c8795f9de487ca3987ff63679ecd2d1118ac8bc959ae",
+        "lecture/manifest.json": "da1ef1e37bd09cd07b1d7810055cb9a30d909ae7ff6c783850b9f832fe1f7425",
+        "quadrature/draft.html": "87606760ee05e8a8ae2367f145b491b954a13691c7b76728810b6cc3825b1376",
+        "quadrature/events.json": "834989dee286b6f4720123cb287dcc7777b49f728815ddd1e134b4461985270f",
+        "quadrature/manifest.json": "54a34268acf1932c7a2598c5206d8a4e39216fb913737b4090a2c3530ba3e5ea",
+        "rational/draft.html": "10debd9e6647ec258acea07083c997293851cd1c9b3e536d831a2e5e24bc0bd9",
+        "rational/events.json": "66326a486a0b4dfd9322fabbaf5685f5ba50150bfc35937a59f16d9b0ded70d9",
+        "rational/manifest.json": "95e7f4befbe764ba814f0df28da79ba09b68aa29bdf1d771638fcacf82d30af0",
+        "register/draft.html": "677bb036679254445d83ee67ab14edfaf8f6a2d3a517c2bd3bab4393247a1e24",
+        "register/events.json": "33293947f9c5361bf6994dfa648d30e59f45bdcd8ffc38382c95d8a7d863dc05",
+        "register/manifest.json": "bd59d5b6ba7934958f2332e59a60c52a6b116a15dc2fac952d68c7ce0d3d294a",
+        "series/draft.html": "788e9bf3419dcb1820f38013dd9b1fbaa322309a1221e89ef4321d728a981ac5",
+        "series/events.json": "994e6995986f01cdf5473663d98be501ff6177b8a1f0cd39d4b14e03a803a895",
+        "series/manifest.json": "acb70b4a25f027868ffb9ec751dda7e776bf71acabaec455ca6b4e045f55ae50",
+        "series/unresolved.html": "bb5f2fbf6c3c4963f0d90c43fb912a2897f323b3d45f80519e71482e2632edab",
+        "switching/draft.html": "a8d88b17c1c19b79c981edb5fa2c1bc510276589adf97ce646674b5489d72862",
+        "switching/events.json": "a599b175e031bd1b19bd2322521ca017f6c19f36f460c66bc74cd20caba0f152",
+        "switching/manifest.json": "aec0131901d10c071b247efb4df0a4f4f6d4178999e57739edb79dcc8707c608"
+      },
+      "sha256_of_sorted_entries": "890b8a1ef51f04ecdb63789018bce4f08863715f672fa0cb9d0cd229fd6e659d"
+    },
+    "study": {
+      "files": 435,
+      "selected": {
+        "facilitator.json": "d5ec0aad0760104fce67b1d6aba2c25637abaf746179438a6622a1289fae4ce9",
+        "order0.json": "5f4f7ab5d80707ccda5f5019bde4c487d392d80563f3ce0a8f8998c6f482fb90",
+        "order1.json": "71435e8f12d04628485586eb9e201c4087458abdd279a501a218ea472a850f0a"
+      },
+      "sha256_of_sorted_entries": "4eb472a70d9cc50603d51f65fd2566725227711daa92e200fc281457764e6c9c"
+    }
+  },
+  "baseline": "4e6b113",
+  "browser": {
+    "axe": "4.14.1",
+    "chrome": "159.0.8154.113",
+    "pages": {
+      "algebra-draft": {
+        "incomplete": [],
+        "math": 5,
+        "overflow": false,
+        "passes": 23,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "algebra-simulation": {
+        "incomplete": [
+          "color-contrast"
+        ],
+        "math": 5,
+        "overflow": false,
+        "passes": 23,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "assisted": {
+        "incomplete": [
+          "color-contrast"
+        ],
+        "math": 1,
+        "overflow": false,
+        "passes": 34,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "assisted-corrected": {
+        "incomplete": [
+          "color-contrast"
+        ],
+        "math": 1,
+        "overflow": false,
+        "passes": 38,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "assisted-error": {
+        "incomplete": [
+          "color-contrast"
+        ],
+        "math": 0,
+        "overflow": false,
+        "passes": 38,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "baseline": {
+        "incomplete": [],
+        "math": 1,
+        "overflow": false,
+        "passes": 34,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "baseline-corrected": {
+        "incomplete": [
+          "color-contrast"
+        ],
+        "math": 1,
+        "overflow": false,
+        "passes": 38,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "baseline-error": {
+        "incomplete": [],
+        "math": 0,
+        "overflow": false,
+        "passes": 38,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "bulletin-draft": {
+        "incomplete": [],
+        "math": 0,
+        "overflow": false,
+        "passes": 22,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "queue": {
+        "incomplete": [],
+        "math": 0,
+        "overflow": false,
+        "passes": 23,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "register-draft": {
+        "incomplete": [],
+        "math": 1,
+        "overflow": false,
+        "passes": 23,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "series-draft": {
+        "incomplete": [
+          "color-contrast"
+        ],
+        "math": 5,
+        "overflow": false,
+        "passes": 23,
+        "violations": [],
+        "zoomOverflow": false
+      },
+      "series-unresolved": {
+        "incomplete": [
+          "color-contrast"
+        ],
+        "math": 5,
+        "overflow": false,
+        "passes": 23,
+        "violations": [],
+        "zoomOverflow": false
+      }
+    }
+  },
+  "engineering": {
+    "clean_replay": true,
+    "historical": 117,
+    "simulated_reviewed_exports_blocked": 9,
+    "tests": 123,
+    "transform": 12,
+    "validated_manifests": 45
+  },
+  "phase4": {
+    "additional_final_pass": [
+      8,
+      48
+    ],
+    "auto_ambiguous": 1,
+    "auto_critical": 3,
+    "historical_auto_pass": [
+      0,
+      22
+    ],
+    "historical_manual_pass": [
+      2,
+      24
+    ],
+    "supported_mutation_detection": [
+      67,
+      68
+    ],
+    "uncertain_withheld": [
+      10,
+      10
+    ]
+  },
+  "policy": "region-1.1 development replay",
+  "schema": "phase5-results-1",
+  "simulation": {
+    "algebra": {
+      "awaiting": [],
+      "confirmed": 5,
+      "detected_candidates": 5,
+      "partial": 0,
+      "processed": 1,
+      "reading_order": "supplied map",
+      "recognition_records": 0,
+      "reviewed": 5,
+      "simulation": true,
+      "source_pages": 1,
+      "supplied_manual": 5,
+      "tables_and_figures": "none declared",
+      "unresolved_regions": [],
+      "unsupported": [],
+      "unsupported_pages": 0,
+      "warnings": [
+        [
+          "bounded_text_differs",
+          "two_columns_inferred"
+        ]
+      ]
+    },
+    "bulletin": {
+      "awaiting": [],
+      "confirmed": 0,
+      "detected_candidates": 0,
+      "partial": 1,
+      "processed": 0,
+      "reading_order": "uncertain",
+      "recognition_records": 0,
+      "reviewed": 0,
+      "simulation": true,
+      "source_pages": 1,
+      "supplied_manual": 0,
+      "tables_and_figures": "unassessed, inspect source",
+      "unresolved_regions": [
+        "Order and placement uncertain. Check mixed lines on page.",
+        "Figures, tables, paths and undetected mathematics require page review."
+      ],
+      "unsupported": [],
+      "unsupported_pages": 0,
+      "warnings": [
+        []
+      ]
+    },
+    "grid": {
+      "awaiting": [
+        "p1-c1",
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8"
+      ],
+      "confirmed": 0,
+      "detected_candidates": 8,
+      "partial": 1,
+      "processed": 0,
+      "reading_order": "uncertain",
+      "recognition_records": 1,
+      "reviewed": 0,
+      "simulation": true,
+      "source_pages": 1,
+      "supplied_manual": 0,
+      "tables_and_figures": "unassessed, inspect source",
+      "unresolved_regions": [
+        "Order and placement uncertain. Check mixed lines on page.",
+        "Figures, tables, paths and undetected mathematics require page review."
+      ],
+      "unsupported": [
+        "p1-c1",
+        "p1-c2",
+        "p1-c3",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8"
+      ],
+      "unsupported_pages": 0,
+      "warnings": [
+        [
+          "two_columns_inferred"
+        ]
+      ]
+    },
+    "lecture": {
+      "awaiting": [
+        "p1-c1",
+        "p1-c10",
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8",
+        "p1-c9"
+      ],
+      "confirmed": 0,
+      "detected_candidates": 10,
+      "partial": 1,
+      "processed": 0,
+      "reading_order": "uncertain",
+      "recognition_records": 3,
+      "reviewed": 0,
+      "simulation": true,
+      "source_pages": 1,
+      "supplied_manual": 0,
+      "tables_and_figures": "unassessed, inspect source",
+      "unresolved_regions": [
+        "Order and placement uncertain. Check mixed lines on page.",
+        "Figures, tables, paths and undetected mathematics require page review."
+      ],
+      "unsupported": [
+        "p1-c1",
+        "p1-c10",
+        "p1-c2",
+        "p1-c4",
+        "p1-c5",
+        "p1-c7",
+        "p1-c8",
+        "p1-c9"
+      ],
+      "unsupported_pages": 0,
+      "warnings": [
+        [
+          "incomplete_mapping"
+        ]
+      ]
+    },
+    "quadrature": {
+      "awaiting": [
+        "p1-c1",
+        "p1-c10",
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8",
+        "p1-c9"
+      ],
+      "confirmed": 0,
+      "detected_candidates": 10,
+      "partial": 1,
+      "processed": 0,
+      "reading_order": "uncertain",
+      "recognition_records": 3,
+      "reviewed": 0,
+      "simulation": true,
+      "source_pages": 1,
+      "supplied_manual": 0,
+      "tables_and_figures": "unassessed, inspect source",
+      "unresolved_regions": [
+        "Order and placement uncertain. Check mixed lines on page.",
+        "Figures, tables, paths and undetected mathematics require page review."
+      ],
+      "unsupported": [
+        "p1-c1",
+        "p1-c10",
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8",
+        "p1-c9"
+      ],
+      "unsupported_pages": 0,
+      "warnings": [
+        [
+          "incomplete_mapping"
+        ]
+      ]
+    },
+    "rational": {
+      "awaiting": [
+        "p1-c1",
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8",
+        "p1-c9"
+      ],
+      "confirmed": 0,
+      "detected_candidates": 9,
+      "partial": 1,
+      "processed": 0,
+      "reading_order": "uncertain",
+      "recognition_records": 3,
+      "reviewed": 0,
+      "simulation": true,
+      "source_pages": 1,
+      "supplied_manual": 0,
+      "tables_and_figures": "unassessed, inspect source",
+      "unresolved_regions": [
+        "Order and placement uncertain. Check mixed lines on page.",
+        "Figures, tables, paths and undetected mathematics require page review."
+      ],
+      "unsupported": [
+        "p1-c1",
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8",
+        "p1-c9"
+      ],
+      "unsupported_pages": 0,
+      "warnings": [
+        []
+      ]
+    },
+    "register": {
+      "awaiting": [
+        "p1-c1",
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8"
+      ],
+      "confirmed": 0,
+      "detected_candidates": 8,
+      "partial": 1,
+      "processed": 0,
+      "reading_order": "uncertain",
+      "recognition_records": 1,
+      "reviewed": 0,
+      "simulation": true,
+      "source_pages": 1,
+      "supplied_manual": 0,
+      "tables_and_figures": "unassessed, inspect source",
+      "unresolved_regions": [
+        "Order and placement uncertain. Check mixed lines on page.",
+        "Figures, tables, paths and undetected mathematics require page review."
+      ],
+      "unsupported": [
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8"
+      ],
+      "unsupported_pages": 0,
+      "warnings": [
+        []
+      ]
+    },
+    "series": {
+      "awaiting": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5"
+      ],
+      "confirmed": 0,
+      "detected_candidates": 5,
+      "partial": 0,
+      "processed": 1,
+      "reading_order": "supplied map",
+      "recognition_records": 0,
+      "reviewed": 1,
+      "simulation": true,
+      "source_pages": 1,
+      "supplied_manual": 5,
+      "tables_and_figures": "none declared",
+      "unresolved_regions": [],
+      "unsupported": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5"
+      ],
+      "unsupported_pages": 0,
+      "warnings": [
+        [
+          "two_columns_inferred"
+        ]
+      ]
+    },
+    "switching": {
+      "awaiting": [
+        "p1-c1",
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8",
+        "p1-c9"
+      ],
+      "confirmed": 0,
+      "detected_candidates": 9,
+      "partial": 1,
+      "processed": 0,
+      "reading_order": "uncertain",
+      "recognition_records": 2,
+      "reviewed": 0,
+      "simulation": true,
+      "source_pages": 1,
+      "supplied_manual": 0,
+      "tables_and_figures": "unassessed, inspect source",
+      "unresolved_regions": [
+        "Order and placement uncertain. Check mixed lines on page.",
+        "Figures, tables, paths and undetected mathematics require page review."
+      ],
+      "unsupported": [
+        "p1-c1",
+        "p1-c2",
+        "p1-c3",
+        "p1-c4",
+        "p1-c5",
+        "p1-c6",
+        "p1-c7",
+        "p1-c8",
+        "p1-c9"
+      ],
+      "unsupported_pages": 0,
+      "warnings": [
+        [
+          "incomplete_mapping",
+          "ambiguous_columns"
+        ]
+      ]
+    }
+  },
+  "spent_usd": 0,
+  "study": {
+    "assistive_technology": "pending",
+    "controlled": 12,
+    "human_duration": null,
+    "human_reviewed_exports": 0,
+    "independent_accuracy": null,
+    "natural": 24,
+    "participants": 0,
+    "tasks": 36
+  }
+}

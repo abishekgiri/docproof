@@ -1,0 +1,135 @@
+{
+  "chrome": "159.0.8154.113",
+  "axe": "4.14.1",
+  "files": {
+    "replica/1-1/partial.html": {
+      "bad": 0,
+      "math": 12,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "replica/1-2/partial.html": {
+      "bad": 0,
+      "math": 6,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "replica/2-1/partial.html": {
+      "bad": 0,
+      "math": 7,
+      "violations": [],
+      "pending": [],
+      "overflow": false
+    },
+    "replica/3-1/partial.html": {
+      "bad": 0,
+      "math": 1,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "replica/4-1/partial.html": {
+      "bad": 0,
+      "math": 11,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "replica/5-1/partial.html": {
+      "bad": 0,
+      "math": 1,
+      "violations": [],
+      "pending": [],
+      "overflow": false
+    },
+    "replica/6-1/partial.html": {
+      "bad": 0,
+      "math": 4,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "replica/7-1/partial.html": {
+      "bad": 0,
+      "math": 7,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "replica/8-1/partial.html": {
+      "bad": 0,
+      "math": 0,
+      "violations": [],
+      "pending": [],
+      "overflow": false
+    },
+    "replica/9-1/partial.html": {
+      "bad": 0,
+      "math": 0,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "replica/10-1/partial.html": {
+      "bad": 0,
+      "math": 1,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "replica/11-1/partial.html": {
+      "bad": 0,
+      "math": 1,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "replica/12-1/partial.html": {
+      "bad": 0,
+      "math": 1,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "navigation/inline.html": {
+      "bad": 0,
+      "math": 11,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    },
+    "navigation/display.html": {
+      "bad": 0,
+      "math": 11,
+      "violations": [],
+      "pending": [
+        "color-contrast"
+      ],
+      "overflow": false
+    }
+  }
+}

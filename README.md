@@ -106,9 +106,19 @@ The [Phase 3 replay](docs/research/phase3.md) converted 45 of 46 predictions. It
 
 A fraction with its numerator and denominator swapped still contains all the same symbols. DocProof compares their positions relative to a source bar, without supplying the answer to the verifier.
 
-The [Phase 4 study](docs/research/phase4.md) explicitly detected **67 of 68** deliberate changes on narrowly supported layouts. The harder automatic-crop pilot exposed a limitation. The combined checks withheld all 22 predictions and explicitly identified none of four known errors. That leaves every case for human review.
+The [Phase 4 study](docs/research/phase4.md) explicitly detected **67 of 68** deliberate changes on narrowly supported layouts. The harder automatic-crop pilot exposed a limitation. The combined checks withheld all 22 predictions and explicitly flagged none of the three critical errors. A fourth prediction was ambiguous and received no credit in the archived score. See the [label audit](docs/research/phase4-result-audit.md). That leaves every case for human review.
 
 [Run the experiment](docs/research/phase4.md#replay) · [Learn the algorithms](docs/learning/verification-engine.md) · [Inspect the failures](docs/research/verification-error-taxonomy.md)
+
+## Try the local review workflow
+
+The [Phase 5 guide](docs/research/phase5.md) walks through the minus-sign example. Inspect the page, compare a candidate with native PDF symbols, validate a correction and save a separate decision. Export an experimental HTML draft with native MathML and links to the original regions. A supplied reading map supports two controlled pages. Seven other pages stay explicitly partial.
+
+The examples use simulated records. Independent correctness, time savings and screen-reader usability remain open questions. See the [accessibility checks](docs/research/accessibility-test-matrix.md) and [study design](docs/research/human-review-study-protocol.md).
+
+## External evaluation
+
+In the [Phase 6A benchmark](docs/research/phase6a.md), 38 of 177 agent-marked regions matched at IoU 0.50. None of the matched automatic crops passed the full verification policy. The study uses external documents with provisional labels. Human usefulness and screen-reader navigation are still open questions. See the [evidence matrix](docs/research/research-claim-evidence-matrix.md).
 
 ## Safety and privacy
 

@@ -1,0 +1,100 @@
+{
+  "pages": {
+    "1-1": {
+      "absent": 1,
+      "anchors": 41,
+      "inversions": 0,
+      "words": 77
+    },
+    "1-2": {
+      "absent": 2,
+      "anchors": 60,
+      "inversions": 0,
+      "words": 150
+    },
+    "10-1": {
+      "absent": 3,
+      "anchors": 138,
+      "inversions": 1,
+      "words": 255
+    },
+    "11-1": {
+      "absent": 0,
+      "anchors": 148,
+      "inversions": 0,
+      "words": 294
+    },
+    "12-1": {
+      "absent": 2,
+      "anchors": 180,
+      "inversions": 0,
+      "words": 305
+    },
+    "2-1": {
+      "absent": 1,
+      "anchors": 16,
+      "inversions": 0,
+      "words": 24
+    },
+    "3-1": {
+      "absent": 0,
+      "anchors": 16,
+      "inversions": 0,
+      "words": 32
+    },
+    "4-1": {
+      "absent": 1,
+      "anchors": 33,
+      "inversions": 0,
+      "words": 57
+    },
+    "5-1": {
+      "absent": 0,
+      "anchors": 39,
+      "inversions": 0,
+      "words": 54
+    },
+    "6-1": {
+      "absent": 0,
+      "anchors": 19,
+      "inversions": 0,
+      "words": 32
+    },
+    "7-1": {
+      "absent": 3,
+      "anchors": 95,
+      "inversions": 0,
+      "words": 167
+    },
+    "8-1": {
+      "absent": 0,
+      "anchors": 18,
+      "inversions": 0,
+      "words": 38
+    },
+    "9-1": {
+      "absent": 12,
+      "anchors": 34,
+      "inversions": 0,
+      "words": 98
+    }
+  },
+  "tesseract": {
+    "A": {
+      "literal": 34,
+      "n": 177,
+      "nonempty": 162,
+      "pix_simple": 15,
+      "simple": 29,
+      "simple_exact": 17
+    },
+    "B": {
+      "literal": 6,
+      "n": 38,
+      "nonempty": 34,
+      "pix_simple": 0,
+      "simple": 1,
+      "simple_exact": 0
+    }
+  }
+}

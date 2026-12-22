@@ -65,3 +65,11 @@ Use Python 3.12 standard library dataclasses, regular expressions, JSON and Elem
 ## Phase 4
 
 Reuse PDFium, Pillow and the locked parser. Use an independently pinned evidence receipt, ordered dynamic programming on single baselines, multiset contrasts and explicitly bounded spatial hypotheses. Keep the labels outside the child. Use abstention and case counts instead of a numerical confidence score. Skip render similarity and a second OCR engine. The pilot does not support unattended deployment. After the v1 study a repeated text-object test exposed duplicate suppression. Preserve the original source adapter and results, flag exact coincident text bounds in region-1.1 and retire the final split. No dependency changes.
+
+## Phase 5
+
+Keep region-1.1 frozen. Show discrepancies even when uncertainty governs routing. Require a separate explicit decision after a changed valid proposal. Replay source-bound events and regenerate math at export. Use a supplied reading map for the narrow complete examples and partial drafts for unknown placement. Separate simulation at the package and export boundaries. Keep human outcomes unknown until independent review. Use optional offline browser tooling and a matched baseline. See [Phase 5](docs/research/phase5.md).
+
+## Phase 6A decision
+
+Keep the frozen system as an error-analysis benchmark. The external sample showed sparse localization and no explicit natural-error detections. No automatic approval, commercialization, effectiveness claims or participant work. Separate the cost of review from comprehension, and source provenance from label independence. Require fresh data after any repair. See [progression gates](docs/research/phase6a.md).

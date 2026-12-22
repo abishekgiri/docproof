@@ -1,6 +1,6 @@
 # Roadmap
 
-Phase 3 reviewed. Phase 4 verification is ready for review. Accessible output remains proposed. Each subsequent phase requires review and explicit approval. Dates are decision points, never automatic transitions.
+Phase 5 reviewed. [Phase 6A](docs/research/phase6a.md) is ready for technical review. Phase 6B requires separate permission and institutional clearance. Independent human and assistive technology testing remain pending. Each subsequent phase requires review and explicit approval. Dates are decision points, never automatic transitions.
 
 |Phase|Depends on|Evidence to review|
 |---|---|---|
@@ -12,8 +12,9 @@ Phase 3 reviewed. Phase 4 verification is ready for review. Accessible output re
 |2B Restricted recognition|2A.1 review|24 labels, 46 CPU inferences, paired crop errors. Independent review pending.|
 |3 Conversion|2|[56 pairs, 21 unsafe inputs, 10 layout checks, Chrome smoke](docs/research/phase3.md). Formatting goal missed.|
 |4 Verification|3|[Source checks and selective routing](docs/research/phase4.md). No automatic-pilot workload reduction or calibration.|
-|5 Accessible review export|4|HTML and JSON, explicit gaps, keyboard and assistive technology results|
-|6 Evaluation|5|Day 90 held-out comparison at equal workload and documented failures|
+|5 Accessible review export|4|[Experimental HTML, JSON and keyboard checks](docs/research/phase5.md). Screen-reader testing pending|
+|6A External benchmark|5|External pilot completed with provisional annotations. No evidence of useful automatic routing.|
+|6B Independent human study|6A and written clearance|Independent references, comparable effort and AT tasks pending.|
 |7 MVP|6 and demonstrated benefit|Months 4–6, approved accessible correction workflow, local API and storage if needed|
 |8 Production preparation|7 and pilot authorization|Months 7–12, isolation, authorization, retention, security review, support costs and pilot evidence|
 

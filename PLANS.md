@@ -60,4 +60,12 @@ Review the [frozen pilot replay](docs/research/phase3.md), inspect the root, cha
 
 ## Phase 4 review
 
-Inspect archived routing, synthetic counterexamples, the duplicate-object failure and the [comparison with natural errors](docs/research/phase4.md). Treat all used families as development material. Future decisions require new evidence at comparable workload and independent reviewers. Phase 5 is a proposal, pending approval.
+Inspect archived routing, synthetic counterexamples, the duplicate-object failure and the [comparison with natural errors](docs/research/phase4.md). Treat all used families as development material. Future decisions require new evidence at comparable workload and independent reviewers. Phase 5 received separate authorization.
+
+## Phase 5 review
+
+Inspect the [handoff](docs/research/phase5.md), compare register in both arms, trace the algebra events and check the unresolved radical. Review the draft ethics and accessibility procedures. Stop for review before any participant work, publishing or independent evaluation.
+
+## Phase 6A gate
+
+Review the [technical findings](docs/research/phase6a.md), independent reference gaps and sponsor packet. Consider a new benchmark before a reviewer trial. Stop for review. No recruitment, deployment or automatic Phase 6B transition.

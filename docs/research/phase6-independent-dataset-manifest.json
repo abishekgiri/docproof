@@ -1,0 +1,2338 @@
+{
+  "schema": "external-1",
+  "system": "f5b88b93bec00bf474ae968bbd03e2bac3fd03c3a5ff68f8ab02f1a4922a8ab4",
+  "annotation": "agent",
+  "references": "f732c72a9d01944d6c0545b056cb0cd9253d1b5d217200621d182bf598496cea",
+  "pages": [
+    {
+      "id": "1-1",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/1557acc7f3cd5d1538b71fe77bcf9ec0_MIT18_01SC_pset1prb.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "Jerison / MIT",
+      "family": "math",
+      "source": "e95d9b5f6ae501fb003e17ee9b79c13825aa0b721477e6faa1ac995497a1e34c",
+      "pdf": "a89b93709839271b5f7368c6278d9f973c987f6cc47a082685985315bcca9222",
+      "order": "Graphing then inverse then periods",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 0,
+          "pixels": [
+            318,
+            541,
+            453,
+            562
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 1,
+          "pixels": [
+            527,
+            541,
+            673,
+            562
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 2,
+          "pixels": [
+            318,
+            600,
+            443,
+            620
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 3,
+          "pixels": [
+            527,
+            588,
+            636,
+            634
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 4,
+          "pixels": [
+            320,
+            657,
+            386,
+            704
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 5,
+          "pixels": [
+            527,
+            670,
+            571,
+            687
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 6,
+          "pixels": [
+            319,
+            704,
+            373,
+            746
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 7,
+          "pixels": [
+            529,
+            712,
+            595,
+            733
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 8,
+          "pixels": [
+            317,
+            742,
+            370,
+            765
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 9,
+          "pixels": [
+            443,
+            745,
+            487,
+            765
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 10,
+          "pixels": [
+            711,
+            872,
+            747,
+            892
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 11,
+          "pixels": [
+            446,
+            907,
+            777,
+            949
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 12,
+          "pixels": [
+            515,
+            1044,
+            561,
+            1086
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 13,
+          "pixels": [
+            826,
+            1137,
+            862,
+            1157
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 14,
+          "pixels": [
+            397,
+            1161,
+            432,
+            1181
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 15,
+          "pixels": [
+            806,
+            1161,
+            879,
+            1181
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 16,
+          "pixels": [
+            284,
+            1191,
+            298,
+            1204
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 17,
+          "pixels": [
+            459,
+            1191,
+            469,
+            1200
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 18,
+          "pixels": [
+            515,
+            1191,
+            525,
+            1204
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 19,
+          "pixels": [
+            315,
+            1207,
+            376,
+            1252
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 20,
+          "pixels": [
+            490,
+            1217,
+            555,
+            1235
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 21,
+          "pixels": [
+            494,
+            1250,
+            597,
+            1270
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 22,
+          "pixels": [
+            318,
+            1273,
+            451,
+            1293
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 23,
+          "pixels": [
+            490,
+            1278,
+            594,
+            1291
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 24,
+          "pixels": [
+            318,
+            1318,
+            430,
+            1344
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 25,
+          "pixels": [
+            492,
+            1324,
+            630,
+            1344
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a652031323832202f4944205b280c7337fad8b39b5b17568b3a01668f4e2920280c7337fad8b39b5b17568b3a01668f4e29205d202f526f6f74203132373920302052202f496e666f2031303120302052203e3e200d0a7374617274787265660d0a3132393733300d0a2525454f460d0a"
+    },
+    {
+      "id": "1-2",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/1557acc7f3cd5d1538b71fe77bcf9ec0_MIT18_01SC_pset1prb.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "Jerison / MIT",
+      "family": "math",
+      "source": "e95d9b5f6ae501fb003e17ee9b79c13825aa0b721477e6faa1ac995497a1e34c",
+      "pdf": "825b70e0fbf38c08abb73e9303ccde5b8a0aa8cc575bf89c9449d146f68f7354",
+      "order": "Graphing continuation then velocity",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 26,
+          "pixels": [
+            394,
+            237,
+            430,
+            257
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 27,
+          "pixels": [
+            832,
+            237,
+            868,
+            257
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 28,
+          "pixels": [
+            254,
+            266,
+            266,
+            275
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 29,
+          "pixels": [
+            522,
+            327,
+            532,
+            345
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 30,
+          "pixels": [
+            313,
+            350,
+            385,
+            370
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 31,
+          "pixels": [
+            400,
+            350,
+            440,
+            370
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 32,
+          "pixels": [
+            455,
+            350,
+            511,
+            370
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 33,
+          "pixels": [
+            563,
+            350,
+            604,
+            370
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 34,
+          "pixels": [
+            513,
+            410,
+            523,
+            428
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 35,
+          "pixels": [
+            502,
+            469,
+            717,
+            489
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 36,
+          "pixels": [
+            542,
+            655,
+            574,
+            672
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 37,
+          "pixels": [
+            644,
+            658,
+            651,
+            671
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 38,
+          "pixels": [
+            889,
+            902,
+            897,
+            916
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 39,
+          "pixels": [
+            416,
+            931,
+            423,
+            940
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 40,
+          "pixels": [
+            563,
+            927,
+            569,
+            940
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 41,
+          "pixels": [
+            762,
+            924,
+            871,
+            941
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 42,
+          "pixels": [
+            484,
+            985,
+            567,
+            1005
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 43,
+          "pixels": [
+            644,
+            987,
+            654,
+            1000
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 44,
+          "pixels": [
+            476,
+            1171,
+            485,
+            1180
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 45,
+          "pixels": [
+            772,
+            1171,
+            780,
+            1180
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 46,
+          "pixels": [
+            552,
+            1195,
+            559,
+            1204
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 47,
+          "pixels": [
+            646,
+            1279,
+            654,
+            1288
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 48,
+          "pixels": [
+            726,
+            1279,
+            735,
+            1288
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a652031323832202f4944205b28ab8fc820e545d7f33ca91c4af36436d0292028ab8fc820e545d7f33ca91c4af36436d029205d202f526f6f74203132373920302052202f496e666f2031303120302052203e3e200d0a7374617274787265660d0a39353938330d0a2525454f460d0a"
+    },
+    {
+      "id": "2-1",
+      "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/66d48ec2069664661fd3da96a7333c76_MIT18_02SC_pb_25_comb.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "MIT OCW 18.02SC",
+      "family": "math",
+      "source": "15c6b3b9d587d97d9c2baaeebbd9662f95a0f115d1bd55bda9f134fb11e29c80",
+      "pdf": "85e7ea46d7c1bae8edf1a1199ca69e68d00dc41c5e8796c02a334acb05a20b94",
+      "order": "Partial derivatives then answer",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 49,
+          "pixels": [
+            222,
+            205,
+            622,
+            233
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 50,
+          "pixels": [
+            268,
+            244,
+            293,
+            290
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 51,
+          "pixels": [
+            370,
+            244,
+            396,
+            294
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 52,
+          "pixels": [
+            506,
+            350,
+            639,
+            404
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 53,
+          "pixels": [
+            224,
+            435,
+            298,
+            482
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 54,
+          "pixels": [
+            274,
+            491,
+            514,
+            538
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 55,
+          "pixels": [
+            552,
+            492,
+            834,
+            542
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 56,
+          "pixels": [
+            295,
+            552,
+            344,
+            606
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 57,
+          "pixels": [
+            734,
+            576,
+            745,
+            586
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 58,
+          "pixels": [
+            781,
+            555,
+            807,
+            606
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 59,
+          "pixels": [
+            244,
+            628,
+            903,
+            683
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 60,
+          "pixels": [
+            263,
+            745,
+            883,
+            800
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 61,
+          "pixels": [
+            282,
+            849,
+            463,
+            896
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520313631202f4944205b28777110768963f4ef27fa753dc7782f42292028777110768963f4ef27fa753dc7782f4229205d202f526f6f742031353820302052202f496e666f20323020302052203e3e200d0a7374617274787265660d0a39333335350d0a2525454f460d0a"
+    },
+    {
+      "id": "3-1",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/562c31026033b44a05491b57834a5a0e_MIT18_06SCF11_Ses1.9prob.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "Strang / MIT",
+      "family": "math",
+      "source": "ec35794d03e054f376cfb3050048a372adb83535cfdd7e959c94dfce865dd399",
+      "pdf": "7336bd2a28e1c0c2f63b7786ac994b0a8aac93245aabf3bbc65b7486608e302b",
+      "order": "Independence exercises then plane",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 62,
+          "pixels": [
+            379,
+            422,
+            512,
+            536
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 63,
+          "pixels": [
+            535,
+            422,
+            668,
+            536
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 64,
+          "pixels": [
+            691,
+            422,
+            823,
+            536
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 65,
+          "pixels": [
+            357,
+            563,
+            490,
+            678
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 66,
+          "pixels": [
+            513,
+            563,
+            646,
+            678
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 67,
+          "pixels": [
+            712,
+            563,
+            845,
+            678
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 68,
+          "pixels": [
+            756,
+            727,
+            927,
+            750
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 69,
+          "pixels": [
+            964,
+            722,
+            991,
+            744
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 70,
+          "pixels": [
+            842,
+            761,
+            866,
+            780
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520323032202f4944205b286848ca1b307c1be96bc42a3d58c037db2920286848ca1b307c1be96bc42a3d58c037db29205d202f526f6f742031393920302052202f496e666f20313920302052203e3e200d0a7374617274787265660d0a38323632370d0a2525454f460d0a"
+    },
+    {
+      "id": "4-1",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/f1c8291c19f0b0636e4f11522014c44f_MIT6_042JF10_assn08.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "Leighton and van Dijk / MIT",
+      "family": "CS",
+      "source": "8c8a8075349f31d17799fe7b60b5d298633645a92a247f05fbe711c4c41ab7c4",
+      "pdf": "ba660b759ed0d2fa5579ca67e0bec5d2b63c5e5b2c880c58f72a41142f6b3849",
+      "order": "Recurrences then false induction",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 71,
+          "pixels": [
+            477,
+            479,
+            493,
+            497
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 72,
+          "pixels": [
+            231,
+            507,
+            319,
+            531
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 73,
+          "pixels": [
+            266,
+            581,
+            493,
+            605
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 74,
+          "pixels": [
+            266,
+            636,
+            560,
+            660
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 75,
+          "pixels": [
+            266,
+            690,
+            639,
+            714
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 76,
+          "pixels": [
+            266,
+            742,
+            560,
+            768
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 77,
+          "pixels": [
+            266,
+            796,
+            561,
+            825
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 78,
+          "pixels": [
+            544,
+            999,
+            632,
+            1023
+          ],
+          "display": true,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 79,
+          "pixels": [
+            508,
+            1044,
+            715,
+            1068
+          ],
+          "display": true,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 80,
+          "pixels": [
+            206,
+            1100,
+            334,
+            1124
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 81,
+          "pixels": [
+            619,
+            1142,
+            666,
+            1166
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 82,
+          "pixels": [
+            923,
+            1142,
+            1051,
+            1166
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 83,
+          "pixels": [
+            281,
+            1184,
+            326,
+            1208
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 84,
+          "pixels": [
+            496,
+            1184,
+            664,
+            1208
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 85,
+          "pixels": [
+            378,
+            1228,
+            433,
+            1248
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 86,
+          "pixels": [
+            582,
+            1226,
+            770,
+            1250
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 87,
+          "pixels": [
+            387,
+            1280,
+            835,
+            1304
+          ],
+          "display": true,
+          "complex": false,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520333534202f4944205b2835d04b865052950bdc46ef5bc360d73529202835d04b865052950bdc46ef5bc360d73529205d202f526f6f742033353120302052202f496e666f2031323820302052203e3e200d0a7374617274787265660d0a3134353038350d0a2525454f460d0a"
+    },
+    {
+      "id": "5-1",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/1ebafbf9c9cca8e1ab191ad5ad9026e0_MIT8_01F16_pset2.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "MIT OCW 8.01",
+      "family": "physics",
+      "source": "f356c0f3d04020445ea3d8e713fef1e1e323e65e1cc84c9b9bd508b8d8008779",
+      "pdf": "66edd4d7f178f00f0759a3137395b5ee226e81ef7fa902231b450a359915cd18",
+      "order": "Stacked blocks figure then two paragraphs",
+      "figures": 1,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 88,
+          "pixels": [
+            502,
+            356,
+            529,
+            384
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 89,
+          "pixels": [
+            605,
+            391,
+            647,
+            421
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 90,
+          "pixels": [
+            758,
+            375,
+            793,
+            408
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 91,
+          "pixels": [
+            605,
+            488,
+            648,
+            518
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 92,
+          "pixels": [
+            203,
+            713,
+            294,
+            732
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 93,
+          "pixels": [
+            988,
+            713,
+            1079,
+            732
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 94,
+          "pixels": [
+            1031,
+            747,
+            1079,
+            763
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": true
+        },
+        {
+          "id": 95,
+          "pixels": [
+            203,
+            771,
+            231,
+            788
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": true
+        },
+        {
+          "id": 96,
+          "pixels": [
+            435,
+            832,
+            452,
+            849
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 97,
+          "pixels": [
+            781,
+            832,
+            832,
+            853
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 98,
+          "pixels": [
+            204,
+            861,
+            220,
+            878
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520333531202f4944205b28dcd3a75c28c9a57c45313989094efabf9b292028dcd3a75c28c9a57c45313989094efabf9b29205d202f526f6f742033343820302052202f496e666f2033313020302052203e3e200d0a7374617274787265660d0a38333239370d0a2525454f460d0a"
+    },
+    {
+      "id": "6-1",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/360809ca9fc9cb15a1e3caf6596c772e_MIT18_03SCF11_ps7_s30q.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "MIT OCW 18.03SC",
+      "family": "math",
+      "source": "7d7d11aefb212b2afeffb00dcde07f54bccac5aee3134c3105a4662e64fd9f1c",
+      "pdf": "ad74258394355876b1e2c2a8abc7d4b8d2cf33e8a843d0626f239ae8b9ae63f7",
+      "order": "System equation numbered 1 then problem 1 and 2",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 1,
+      "regions": [
+        {
+          "id": 99,
+          "pixels": [
+            512,
+            373,
+            639,
+            396
+          ],
+          "display": true,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 100,
+          "pixels": [
+            427,
+            422,
+            465,
+            445
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 101,
+          "pixels": [
+            632,
+            471,
+            679,
+            494
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 102,
+          "pixels": [
+            785,
+            471,
+            825,
+            493
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 103,
+          "pixels": [
+            185,
+            540,
+            292,
+            564
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 104,
+          "pixels": [
+            375,
+            528,
+            560,
+            574
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 105,
+          "pixels": [
+            634,
+            541,
+            720,
+            564
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 106,
+          "pixels": [
+            314,
+            615,
+            457,
+            640
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 107,
+          "pixels": [
+            430,
+            649,
+            480,
+            672
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 108,
+          "pixels": [
+            431,
+            681,
+            471,
+            704
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520313334202f4944205b28a182ca62d2795bd989d95e9c0e965c725d292028a182ca62d2795bd989d95e9c0e965c725d29205d202f526f6f742031333120302052202f496e666f20343120302052203e3e200d0a7374617274787265660d0a3132323332380d0a2525454f460d0a"
+    },
+    {
+      "id": "7-1",
+      "url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/990c6484e418bf09b8d7412550a00769_MIT18_100AF12_Assign_1.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "MIT OCW 18.100A",
+      "family": "math",
+      "source": "57eff94c3117a3f1d2b1f542104867cdb886ecc8357209daeae4098c69b1141f",
+      "pdf": "1be244786cc703e2a5060db567af42af4540f9119907720affc97a55309c6e05",
+      "order": "Assignment instructions reading problem theorem",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 109,
+          "pixels": [
+            634,
+            553,
+            672,
+            573
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 110,
+          "pixels": [
+            426,
+            590,
+            580,
+            612
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 111,
+          "pixels": [
+            607,
+            598,
+            666,
+            610
+          ],
+          "display": true,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 112,
+          "pixels": [
+            737,
+            594,
+            782,
+            608
+          ],
+          "display": true,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 113,
+          "pixels": [
+            414,
+            629,
+            440,
+            651
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 114,
+          "pixels": [
+            479,
+            633,
+            523,
+            648
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 115,
+          "pixels": [
+            584,
+            694,
+            641,
+            710
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 116,
+          "pixels": [
+            708,
+            694,
+            760,
+            710
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 117,
+          "pixels": [
+            363,
+            716,
+            401,
+            736
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 118,
+          "pixels": [
+            511,
+            765,
+            556,
+            779
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 119,
+          "pixels": [
+            565,
+            800,
+            582,
+            817
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 120,
+          "pixels": [
+            215,
+            826,
+            232,
+            844
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 121,
+          "pixels": [
+            287,
+            823,
+            322,
+            843
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 122,
+          "pixels": [
+            447,
+            822,
+            480,
+            842
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 123,
+          "pixels": [
+            374,
+            875,
+            385,
+            888
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 124,
+          "pixels": [
+            545,
+            879,
+            564,
+            891
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 125,
+          "pixels": [
+            575,
+            874,
+            592,
+            891
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 126,
+          "pixels": [
+            604,
+            874,
+            642,
+            891
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 127,
+          "pixels": [
+            653,
+            874,
+            709,
+            891
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 128,
+          "pixels": [
+            500,
+            912,
+            685,
+            938
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 129,
+          "pixels": [
+            493,
+            948,
+            752,
+            974
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 130,
+          "pixels": [
+            457,
+            984,
+            758,
+            1011
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520313435202f4944205b28a31584f98e1939610f0855363f5c2891b1292028a31584f98e1939610f0855363f5c2891b129205d202f526f6f742031343220302052202f496e666f20383020302052203e3e200d0a7374617274787265660d0a3439363335310d0a2525454f460d0a"
+    },
+    {
+      "id": "8-1",
+      "url": "https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/318daf0446ed3151c72a9c12c29830c6_MIT18_701F10_pset1.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "MIT OCW 18.701",
+      "family": "math",
+      "source": "422352b334a75b1cce8e956c55529df86a79112dd97938b9cad46bd484d164e6",
+      "pdf": "4dfa459d532af0c51658adb6eb62d9d9c10d40ee2e4c4a93a712d3d8e0498f77",
+      "order": "Assignment policies then six exercise pointers",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 131,
+          "pixels": [
+            574,
+            640,
+            656,
+            664
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 132,
+          "pixels": [
+            586,
+            698,
+            618,
+            721
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a65203830202f4944205b28181839933cfff5a61061f1d6b65d9f7f292028181839933cfff5a61061f1d6b65d9f7f29205d202f526f6f7420373720302052202f496e666f20323020302052203e3e200d0a7374617274787265660d0a32363233350d0a2525454f460d0a"
+    },
+    {
+      "id": "9-1",
+      "url": "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/1aea12bd54eb19c821501f730cc247d9_MIT18_650F16_PSet1.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "credit": "MIT OCW 18.650",
+      "family": "statistics",
+      "source": "b4c8c653ff5bb30e18a5f6af96295f5b18d745231f25d30683fbde2aa2515b70",
+      "pdf": "416567292af82df5b4f9335d14690e205c639bfe8718eb6b7266a1eab10f2b20",
+      "order": "Convergence then true false then confidence interval",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 133,
+          "pixels": [
+            244,
+            434,
+            322,
+            452
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 134,
+          "pixels": [
+            378,
+            434,
+            406,
+            455
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 135,
+          "pixels": [
+            759,
+            416,
+            987,
+            474
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 136,
+          "pixels": [
+            201,
+            475,
+            377,
+            524
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 137,
+          "pixels": [
+            448,
+            490,
+            476,
+            511
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 138,
+          "pixels": [
+            772,
+            488,
+            795,
+            507
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 139,
+          "pixels": [
+            245,
+            532,
+            334,
+            556
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 140,
+          "pixels": [
+            199,
+            579,
+            285,
+            603
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 141,
+          "pixels": [
+            347,
+            580,
+            419,
+            598
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 142,
+          "pixels": [
+            470,
+            560,
+            617,
+            629
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 143,
+          "pixels": [
+            531,
+            637,
+            543,
+            648
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 144,
+          "pixels": [
+            550,
+            628,
+            573,
+            652
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 145,
+          "pixels": [
+            364,
+            657,
+            392,
+            681
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 146,
+          "pixels": [
+            535,
+            666,
+            547,
+            682
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 147,
+          "pixels": [
+            583,
+            657,
+            610,
+            677
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 148,
+          "pixels": [
+            242,
+            695,
+            314,
+            713
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 149,
+          "pixels": [
+            365,
+            695,
+            393,
+            715
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 150,
+          "pixels": [
+            879,
+            694,
+            918,
+            718
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 151,
+          "pixels": [
+            364,
+            722,
+            480,
+            761
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 152,
+          "pixels": [
+            364,
+            768,
+            489,
+            807
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 153,
+          "pixels": [
+            224,
+            957,
+            344,
+            996
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 154,
+          "pixels": [
+            400,
+            957,
+            512,
+            996
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 155,
+          "pixels": [
+            582,
+            957,
+            803,
+            996
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 156,
+          "pixels": [
+            224,
+            1008,
+            344,
+            1047
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 157,
+          "pixels": [
+            400,
+            1008,
+            512,
+            1047
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 158,
+          "pixels": [
+            582,
+            1008,
+            803,
+            1047
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 159,
+          "pixels": [
+            224,
+            1060,
+            344,
+            1109
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 160,
+          "pixels": [
+            400,
+            1060,
+            512,
+            1109
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 161,
+          "pixels": [
+            582,
+            1060,
+            803,
+            1109
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 162,
+          "pixels": [
+            909,
+            1125,
+            921,
+            1141
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 163,
+          "pixels": [
+            411,
+            1183,
+            423,
+            1199
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 164,
+          "pixels": [
+            716,
+            1176,
+            794,
+            1200
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 165,
+          "pixels": [
+            978,
+            1176,
+            1024,
+            1195
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 166,
+          "pixels": [
+            205,
+            1288,
+            315,
+            1309
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 167,
+          "pixels": [
+            943,
+            1287,
+            1034,
+            1311
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 168,
+          "pixels": [
+            278,
+            1308,
+            312,
+            1337
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 169,
+          "pixels": [
+            505,
+            1353,
+            653,
+            1417
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520353732202f4944205b2875e3d8b45c72c58a4b67b05f016a42933329202875e3d8b45c72c58a4b67b05f016a42933329205d202f526f6f742035363920302052202f496e666f2034393120302052203e3e200d0a7374617274787265660d0a3136393632320d0a2525454f460d0a"
+    },
+    {
+      "id": "10-1",
+      "url": "https://www.theoj.org/joss-papers/joss.00490/10.21105.joss.00490.pdf",
+      "license": "CC BY 4.0",
+      "credit": "Dahlgren",
+      "family": "JOSS",
+      "source": "1e471efccd966cf89b1a31077d3c8e7d2410a25fe40f7ee9dd02c7256c0ed592",
+      "pdf": "abfd1c93fb49541b5d13288afd5ee10c9506f6264026b1938ff670273daff5bf",
+      "order": "DOI sidebar and summary then features",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520313032202f4944205b286f6e2c76f1b6b12e4d53d3acabcbcb402920286f6e2c76f1b6b12e4d53d3acabcbcb4029205d202f526f6f7420393920302052202f496e666f203220302052203e3e200d0a7374617274787265660d0a3133303630390d0a2525454f460d0a"
+    },
+    {
+      "id": "11-1",
+      "url": "https://www.theoj.org/joss-papers/joss.03882/10.21105.joss.03882.pdf",
+      "license": "CC BY 4.0",
+      "credit": "Stammler and Birnstiel",
+      "family": "JOSS",
+      "source": "825116abc5b49bbeb96f6852aa1f36272cfe2cb94aa2c40caa94c998bd2b964b",
+      "pdf": "38f995f8fd7f2ead8af9a0c71b762315c0d1d5855077d57d2ff6b0c59b80b8e3",
+      "order": "DOI sidebar summary then statement of need",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520313334202f4944205b2839fd8c0938cb311d2ec7ca6a33fd84e429202839fd8c0938cb311d2ec7ca6a33fd84e429205d202f526f6f742031333120302052202f496e666f203220302052203e3e200d0a7374617274787265660d0a3134313130350d0a2525454f460d0a"
+    },
+    {
+      "id": "12-1",
+      "url": "https://www.theoj.org/joss-papers/joss.02158/10.21105.joss.02158.pdf",
+      "license": "CC BY 4.0",
+      "credit": "Zwicker",
+      "family": "JOSS",
+      "source": "f8e1e59798d991d525b38808115905bf196942f11d09a0e351035242f9de7b4d",
+      "pdf": "20f27e521943b0fe457c017248358c379e091462f3771b1995b31f4ef571b75c",
+      "order": "DOI sidebar summary equation and methods then code",
+      "figures": 0,
+      "tables": 0,
+      "numbered": 0,
+      "regions": [
+        {
+          "id": 170,
+          "pixels": [
+            573,
+            761,
+            854,
+            781
+          ],
+          "display": true,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 171,
+          "pixels": [
+            390,
+            802,
+            405,
+            816
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        },
+        {
+          "id": 172,
+          "pixels": [
+            454,
+            831,
+            465,
+            840
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 173,
+          "pixels": [
+            1056,
+            831,
+            1068,
+            840
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 174,
+          "pixels": [
+            376,
+            852,
+            387,
+            864
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 175,
+          "pixels": [
+            568,
+            879,
+            577,
+            892
+          ],
+          "display": false,
+          "complex": false,
+          "uncertain": false
+        },
+        {
+          "id": 176,
+          "pixels": [
+            429,
+            1369,
+            595,
+            1396
+          ],
+          "display": false,
+          "complex": true,
+          "uncertain": false
+        }
+      ],
+      "poppler_trailer_hex": "0d0a3c3c2f53697a6520313534202f4944205b284379fc401fe0ae10703d2f48845c72b7d82920284379fc401fe0ae10703d2f48845c72b7d829205d202f526f6f742031353120302052202f496e666f203220302052203e3e200d0a7374617274787265660d0a3135383639300d0a2525454f460d0a"
+    }
+  ]
+}
