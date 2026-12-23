@@ -73,3 +73,11 @@ Keep region-1.1 frozen. Show discrepancies even when uncertainty governs routing
 ## Phase 6A decision
 
 Keep the frozen system as an error-analysis benchmark. The external sample showed sparse localization and no explicit natural-error detections. No automatic approval, commercialization, effectiveness claims or participant work. Separate the cost of review from comprehension, and source provenance from label independence. Require fresh data after any repair. See [progression gates](docs/research/phase6a.md).
+
+## Phase 6A.1 decision
+
+Stop the tested visual verification approach. Rendering added zero true warnings over a leading-script rule on the fixed retrospective split. Independent reference truth remains unavailable. Preserve production routing and the existing benchmark unchanged. [Evidence and limitations](docs/research/phase6a1.md).
+
+## Final research closeout
+
+The owner approved the NO-GO. Stop the current visual mathematical verification approach. No Phase 6B or human study. Preserve the existing software and evidence. [Final summary](docs/research/final-research-summary.md).

@@ -69,3 +69,11 @@ Inspect the [handoff](docs/research/phase5.md), compare register in both arms, t
 ## Phase 6A gate
 
 Review the [technical findings](docs/research/phase6a.md), independent reference gaps and sponsor packet. Consider a new benchmark before a reviewer trial. Stop for review. No recruitment, deployment or automatic Phase 6B transition.
+
+## Phase 6A.1 gate
+
+[Investigation complete](docs/research/phase6a1.md). NO-GO for the tested visual verifier. Preserve the negative result and stop. No successor phase is scheduled.
+
+## Closed
+
+No active development phase. Refer to the [closeout and restore guide](docs/research/final-research-summary.md) for preservation and historical reproduction.

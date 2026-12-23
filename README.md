@@ -129,3 +129,9 @@ Use permitted documents in a trusted local folder. Extracted text can include hi
 Found a formula that loses an exponent, merges with prose or changes a symbol? [Open an issue](https://github.com/abishekgiri/docproof/issues/new) with a small self-authored example, the command you ran and the result you expected. Keep private documents and identifying details out of public issues.
 
 If you’re interested in reproducible math OCR and accessible STEM documents, **star DocProof** to bookmark the project.
+
+### Technical feasibility update
+
+The [Phase 6A.1 evaluation](docs/research/phase6a1.md) found no additional errors through visual alignment beyond a simple syntax check. Only one provisionally incorrect expression could be rendered. Work on this approach has stopped.
+
+[Final research summary and recovery instructions](docs/research/final-research-summary.md) · Research closed after Phase 6A.1 with the NO-GO decision approved.
